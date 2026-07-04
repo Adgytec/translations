@@ -86,5 +86,25 @@
     "validation_is_ssn": "Must be a valid Social Security number.",
     "validation_is_semver": "Must be a valid semantic version.",
 
-    "unknown-error": "An unexpected error occurred."
+    "unknown-error": "An unexpected error occurred.",
+
+    "invalid_type": "Expected {{expected}}, but received {{received}}.",
+
+    "too_big": "Must be no greater than {{maximum, number}}.",
+    "too_small": "Must be at least {{minimum, number}}.",
+
+    "date_too_big": "Must not be later than {{maximum, datetime}}.",
+    "date_too_small": "Must not be earlier than {{minimum, datetime}}.",
+
+    "string_too_long": "Must contain no more than {{maximum, number}} characters.",
+    "string_too_short": "Must contain at least {{minimum, number}} characters.",
+
+    "invalid_format": "Must be a valid {{format}}.",
+    "not_multiple_of": "Must be a multiple of {{divisor, number}}.",
+    "unrecognized_keys": "Contains unrecognized keys: {{keys, list}}.",
+    "invalid_union": "Value does not match any of the allowed types.",
+    "invalid_key": "Contains an invalid key.",
+    "invalid_element": "Contains an invalid element.",
+    "invalid_value": "Must be one of: {{values, list}}.",
+    "custom": "Invalid value."
 }

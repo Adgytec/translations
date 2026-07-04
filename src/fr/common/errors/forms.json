@@ -86,5 +86,25 @@
     "validation_is_ssn": "Doit être un numéro de sécurité sociale valide.",
     "validation_is_semver": "Doit être une version sémantique valide.",
 
-    "unknown-error": "Une erreur inattendue s'est produite."
+    "unknown-error": "Une erreur inattendue s'est produite.",
+
+    "invalid_type": "Type invalide : {{expected}} attendu, {{received}} reçu.",
+
+    "too_big": "Doit être inférieur ou égal à {{maximum, number}}.",
+    "too_small": "Doit être supérieur ou égal à {{minimum, number}}.",
+
+    "date_too_big": "Ne doit pas être postérieur au {{maximum, datetime}}.",
+    "date_too_small": "Ne doit pas être antérieur au {{minimum, datetime}}.",
+
+    "string_too_long": "Ne doit pas dépasser {{maximum, number}} caractères.",
+    "string_too_short": "Doit contenir au moins {{minimum, number}} caractères.",
+
+    "invalid_format": "Doit être un(e) {{format}} valide.",
+    "not_multiple_of": "Doit être un multiple de {{divisor, number}}.",
+    "unrecognized_keys": "Contient des clés non reconnues : {{keys, list}}.",
+    "invalid_union": "La valeur ne correspond à aucun des types autorisés.",
+    "invalid_key": "Contient une clé invalide.",
+    "invalid_element": "Contient un élément invalide.",
+    "invalid_value": "Doit être l'une des valeurs suivantes : {{values, list}}.",
+    "custom": "Valeur invalide."
 }

@@ -165,6 +165,21 @@ export interface I18nResources {
         validation_is_ssn: string;
         validation_is_semver: string;
         "unknown-error": string;
+        invalid_type: string;
+        too_big: string;
+        too_small: string;
+        date_too_big: string;
+        date_too_small: string;
+        string_too_long: string;
+        string_too_short: string;
+        invalid_format: string;
+        not_multiple_of: string;
+        unrecognized_keys: string;
+        invalid_union: string;
+        invalid_key: string;
+        invalid_element: string;
+        invalid_value: string;
+        custom: string;
     };
     "common/labels": {
         email: string;
