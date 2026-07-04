@@ -1,16 +1,9 @@
 {
-    "email": "E-mail",
+    "email": "Adresse e-mail",
     "code": "Code",
-    "birthday": {
-        "heading": "Date de naissance",
-        "empty": "Date de naissance non renseignée"
-    },
-    "about": {
-        "heading": "À propos",
-        "empty": "À propos non renseigné"
-    },
-    "name": {
-        "heading": "Nom",
-        "empty": "Nom non renseigné"
-    }
+    "back": "Retour",
+    "signout": "Se déconnecter",
+    "name": "Nom",
+    "about": "À propos",
+    "dob": "Date de naissance"
 }

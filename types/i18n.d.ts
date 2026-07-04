@@ -169,18 +169,11 @@ export interface I18nResources {
     "common/labels": {
         email: string;
         code: string;
-        birthday: {
-            heading: string;
-            empty: string;
-        };
-        about: {
-            heading: string;
-            empty: string;
-        };
-        name: {
-            heading: string;
-            empty: string;
-        };
+        back: string;
+        signout: string;
+        name: string;
+        about: string;
+        dob: string;
     };
     "common/settings": {
         heading: string;
@@ -210,11 +203,5 @@ export interface I18nResources {
                 fr: string;
             };
         };
-    };
-    "common/utils": {
-        unexpectedError: string;
-        back: string;
-        user: string;
-        signout: string;
     };
 }
