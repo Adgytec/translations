@@ -20,6 +20,7 @@
     "method-not-allowed": "The HTTP method is not allowed for this route.",
     "network-error": "A network error occurred. Please try again.",
     "zod-error": "Validation failed for the provided data.",
+    "validation-failed": "Validation failed for the provided data.",
 
     "self-permission-mismatch": "Permission mismatch for '{{permission}}' on '{{key}}'. Required: '{{required}}', but got: '{{got}}'.",
     "invalid-actor": "The actor '{{currentActor}}' is not supported. Supported actors are: {{supportedActors}}.",

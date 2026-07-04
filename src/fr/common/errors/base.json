@@ -20,6 +20,7 @@
     "method-not-allowed": "La méthode HTTP n'est pas autorisée pour cette route.",
     "network-error": "Une erreur réseau s'est produite. Veuillez réessayer.",
     "zod-error": "La validation des données a échoué.",
+    "validation-failed": "La validation des données fournies a échoué.",
 
     "self-permission-mismatch": "Incohérence de permission pour '{{permission}}' sur '{{key}}'. Requis : '{{required}}', obtenu : '{{got}}'.",
     "invalid-actor": "L'acteur '{{currentActor}}' n'est pas pris en charge. Acteurs supportés : {{supportedActors}}.",
