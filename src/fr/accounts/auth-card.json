@@ -5,6 +5,7 @@
     "authStartButton": "Continuer",
     "authConfirmButton": "Vérifier le code",
     "authResendButton": "Renvoyer le code",
+    "authResendSuccess": "Un nouveau code de vérification a été envoyé.",
     "resendCooldown": {
         "remaining_one": "dans {{count}} seconde.",
         "remaining_other": "dans {{count}} secondes."

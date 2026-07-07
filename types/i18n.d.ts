@@ -16,6 +16,7 @@ export interface I18nResources {
         authStartButton: string;
         authConfirmButton: string;
         authResendButton: string;
+        authResendSuccess: string;
         resendCooldown: {
             remaining_one: string;
             remaining_other: string;

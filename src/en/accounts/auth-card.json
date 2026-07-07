@@ -5,6 +5,7 @@
     "authStartButton": "Continue",
     "authConfirmButton": "Verify code",
     "authResendButton": "Resend code",
+    "authResendSuccess": "A new verification code has been sent.",
     "resendCooldown": {
         "remaining_one": "in {{ count }} second.",
         "remaining_other": "in {{ count }} seconds."
