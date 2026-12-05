@@ -175,20 +175,16 @@ export interface I18nResources {
         theme: {
             heading: string;
             description: string;
-            system: string;
-            light: string;
-            dark: string;
-        };
-        contrast: {
-            heading: string;
-            description: string;
-            standard: string;
-            medium: string;
-            high: string;
-        };
-        monochrome: {
-            heading: string;
-            description: string;
+            mode: {
+                heading: string;
+                system: string;
+                light: string;
+                dark: string;
+            };
+            contrast: string;
+            variant: string;
+            colors: string;
+            customColor: string;
         };
         language: {
             heading: string;

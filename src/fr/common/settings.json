@@ -3,20 +3,16 @@
     "theme": {
         "heading": "Thème",
         "description": "Ajustez le schéma de couleurs global de l'application.",
-        "system": "Système",
-        "light": "Clair",
-        "dark": "Sombre"
-    },
-    "contrast": {
-        "heading": "Contraste",
-        "description": "Ajustez le contraste des couleurs de l'application.",
-        "standard": "Standard",
-        "medium": "Moyen",
-        "high": "Élevé"
-    },
-    "monochrome": {
-        "heading": "Monochrome",
-        "description": "Applique un schéma de couleurs monochromatique à l’interface."
+        "mode": {
+            "heading": "Mode",
+            "system": "Système",
+            "light": "Clair",
+            "dark": "Sombre"
+        },
+        "contrast": "Contraste",
+        "variant": "Variante",
+        "colors": "Couleurs",
+        "customColor": "Couleur personnalisée"
     },
     "language": {
         "heading": "Langue",

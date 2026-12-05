@@ -3,20 +3,16 @@
     "theme": {
         "heading": "Theme",
         "description": "Adjust the app's overall color scheme.",
-        "system": "System",
-        "light": "Light",
-        "dark": "Dark"
-    },
-    "contrast": {
-        "heading": "Contrast",
-        "description": "Adjust the color contrast of the application.",
-        "standard": "Standard",
-        "medium": "Medium",
-        "high": "High"
-    },
-    "monochrome": {
-        "heading": "Monochrome",
-        "description": "Applies a monochromatic color scheme across the interface."
+        "mode": {
+            "heading": "Mode",
+            "system": "System",
+            "light": "Light",
+            "dark": "Dark"
+        },
+        "contrast": "Contrast",
+        "variant": "Variant",
+        "colors": "Colors",
+        "customColor": "Custom Color"
     },
     "language": {
         "heading": "Language",
