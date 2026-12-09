@@ -1,0 +1,4 @@
+{
+    "user-not-found": "The requested user profile could not be found.",
+    "user-already-exists": "A user account with this email already exists."
+}

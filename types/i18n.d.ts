@@ -208,6 +208,10 @@ export interface I18nResources {
             removedSuccess: string;
         };
     };
+    "accounts/user-action-errors": {
+        "user-not-found": string;
+        "user-already-exists": string;
+    };
     "common/do-auth": {
         heading: string;
     };
