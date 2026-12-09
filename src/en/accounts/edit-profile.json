@@ -1,0 +1,32 @@
+{
+    "title": "Edit Profile",
+    "description": "Update your profile picture and personal details.",
+    "avatar": {
+        "title": "Profile Picture",
+        "description": "Upload an image file up to 10 MB.",
+        "chooseButton": "Choose photo",
+        "changeButton": "Change photo",
+        "uploadButton": "Upload",
+        "clearButton": "Clear",
+        "removeButton": "Remove photo",
+        "uploadingProgressAriaLabel": "Uploading profile picture",
+        "uploadSuccess": "Profile picture uploaded. Processing may take a moment.",
+        "removedSuccess": "Profile picture removed.",
+        "invalidFileType": "Please select an image file.",
+        "deleteModal": {
+            "title": "Remove profile picture?",
+            "confirmDescription": "Are you sure you want to remove your profile picture?",
+            "cancel": "Cancel",
+            "remove": "Remove"
+        }
+    },
+    "details": {
+        "title": "Profile Details",
+        "description": "Your name, date of birth, and bio appear on your account profile.",
+        "nameDescription": "Between 2 and 128 characters.",
+        "dobDescription": "Must be at least 13 years old.",
+        "aboutPlaceholder": "Tell others a little about yourself...",
+        "saveButton": "Save changes",
+        "updatedSuccess": "Profile updated successfully."
+    }
+}

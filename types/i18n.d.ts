@@ -84,6 +84,38 @@ export interface I18nResources {
             idTokenCopyFailed: string;
         };
     };
+    "accounts/edit-profile": {
+        title: string;
+        description: string;
+        avatar: {
+            title: string;
+            description: string;
+            chooseButton: string;
+            changeButton: string;
+            uploadButton: string;
+            clearButton: string;
+            removeButton: string;
+            uploadingProgressAriaLabel: string;
+            uploadSuccess: string;
+            removedSuccess: string;
+            invalidFileType: string;
+            deleteModal: {
+                title: string;
+                confirmDescription: string;
+                cancel: string;
+                remove: string;
+            };
+        };
+        details: {
+            title: string;
+            description: string;
+            nameDescription: string;
+            dobDescription: string;
+            aboutPlaceholder: string;
+            saveButton: string;
+            updatedSuccess: string;
+        };
+    };
     "accounts/security": {
         common: {
             loading: string;

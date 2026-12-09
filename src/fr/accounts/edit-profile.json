@@ -1,0 +1,32 @@
+{
+    "title": "Modifier le profil",
+    "description": "Mettez à jour votre photo de profil et vos informations personnelles.",
+    "avatar": {
+        "title": "Photo de profil",
+        "description": "Téléversez un fichier image jusqu'à 10 Mo.",
+        "chooseButton": "Choisir une photo",
+        "changeButton": "Changer de photo",
+        "uploadButton": "Téléverser",
+        "clearButton": "Effacer",
+        "removeButton": "Supprimer la photo",
+        "uploadingProgressAriaLabel": "Téléversement de la photo de profil",
+        "uploadSuccess": "Photo de profil téléversée. Le traitement peut prendre un moment.",
+        "removedSuccess": "Photo de profil supprimée.",
+        "invalidFileType": "Veuillez sélectionner un fichier image.",
+        "deleteModal": {
+            "title": "Supprimer la photo de profil ?",
+            "confirmDescription": "Voulez-vous vraiment supprimer votre photo de profil ?",
+            "cancel": "Annuler",
+            "remove": "Supprimer"
+        }
+    },
+    "details": {
+        "title": "Détails du profil",
+        "description": "Votre nom, votre date de naissance et votre biographie apparaissent sur votre profil.",
+        "nameDescription": "Entre 2 et 128 caractères.",
+        "dobDescription": "Vous devez avoir au moins 13 ans.",
+        "aboutPlaceholder": "Parlez un peu de vous...",
+        "saveButton": "Enregistrer",
+        "updatedSuccess": "Profil mis à jour avec succès."
+    }
+}
