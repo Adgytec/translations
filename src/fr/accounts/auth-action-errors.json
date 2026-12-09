@@ -4,5 +4,18 @@
     "code-mismatch": "Le code de vérification est incorrect.",
     "code-expired": "Le code de vérification a expiré.",
     "auth-session-expired": "Votre session d'authentification a expiré. Veuillez recommencer.",
-    "user-already-confirmed": "Cette adresse e-mail a déjà été vérifiée."
+    "user-already-confirmed": "Cette adresse e-mail a déjà été vérifiée.",
+    "invalid-password": "Le mot de passe ne respecte pas la politique de mot de passe requise.",
+    "not-authorized": "Vous n'êtes pas autorisé à effectuer cette action ou les identifiants actuels sont incorrects.",
+    "password-reset-required": "Une réinitialisation du mot de passe est requise avant de continuer.",
+    "user-not-confirmed": "Votre compte doit être confirmé avant d'effectuer cette action.",
+    "code-delivery-failed": "Échec de l'envoi du code de vérification. Veuillez vérifier le destinataire et réessayer.",
+    "totp-enable-failed": "Impossible d'activer l'application d'authentification pour ce compte.",
+    "totp-not-configured": "La configuration de l'application d'authentification n'a pas commencé ou a expiré.",
+    "alias-exists": "Un compte avec cette adresse e-mail existe déjà.",
+    "invalid-parameter": "Une ou plusieurs valeurs soumises sont invalides.",
+    "forbidden": "Cette requête est interdite.",
+    "too-many-failed-attempts": "Trop de tentatives échouées. Veuillez patienter et réessayer.",
+    "passkey-cancelled": "L'action avec la clé d'accès a été annulée ou a expiré.",
+    "passkey-not-supported": "Les clés d'accès ne sont pas prises en charge sur cet appareil ou ce navigateur."
 }

@@ -4,5 +4,45 @@
         "heading": "Liens sociaux",
         "empty": "Aucun lien social ajouté"
     },
-    "user-info": "Informations utilisateur"
+    "user-info": "Informations utilisateur",
+    "appName": "Comptes Adgytec",
+    "nav": {
+        "primaryAriaLabel": "Navigation principale",
+        "sections": {
+            "profile": "Profil",
+            "security": "Sécurité"
+        },
+        "items": {
+            "profile": "Profil",
+            "edit": "Modifier",
+            "email": "E-mail",
+            "password": "Mot de passe",
+            "mfa": "AMF",
+            "passkeys": "Clés d'accès"
+        },
+        "openMenuAriaLabel": "Ouvrir la navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Ouvrir les paramètres",
+        "settingsTooltip": "Paramètres"
+    },
+    "requireAuth": {
+        "eyebrow": "Authentification requise",
+        "heading": "Connectez-vous à Comptes Adgytec",
+        "description": "Vérifiez votre identité pour accéder à votre profil, à l'authentification multifacteur et aux paramètres de sécurité du compte.",
+        "highlights": {
+            "email": "Connexion sans mot de passe par e-mail et connexion Cognito standard",
+            "passwordAndMfa": "Gérer les mots de passe et l'AMF par e-mail ou application d'authentification (TOTP)",
+            "passkeys": "Enregistrer et gérer les clés d'accès de l'appareil (WebAuthn)"
+        },
+        "actionNote": "Vous serez redirigé vers la connexion sécurisée.",
+        "signIn": "Se connecter"
+    },
+    "authActions": {
+        "signIn": "Se connecter",
+        "signOut": "Se déconnecter",
+        "copyIdToken": "Copier le jeton d'ID",
+        "idTokenMissing": "Aucun jeton d'ID disponible.",
+        "idTokenCopied": "Jeton d'ID copié.",
+        "idTokenCopyFailed": "Échec de la copie du jeton d'ID."
+    }
 }

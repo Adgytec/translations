@@ -1,0 +1,125 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "retry": "Retry",
+        "cancel": "Cancel",
+        "remove": "Remove",
+        "copied": "Copied",
+        "showField": "Show {{label}}",
+        "hideField": "Hide {{label}}"
+    },
+    "routes": {
+        "titles": {
+            "email": "Adgytec Accounts: Email",
+            "password": "Adgytec Accounts: Password",
+            "mfa": "Adgytec Accounts: MFA",
+            "passkeys": "Adgytec Accounts: Passkeys"
+        }
+    },
+    "email": {
+        "title": "Email & Passwordless Readiness",
+        "description": "View your account email and verify it for email OTP sign-in and email MFA.",
+        "loading": "Loading email status...",
+        "status": {
+            "noEmail": "No email set",
+            "verified": "Verified",
+            "unverified": "Unverified",
+            "ready": "Ready",
+            "verificationRequired": "Verification required"
+        },
+        "passwordlessHeading": "Email-based passwordless sign-in",
+        "verifiedDescription": "Verified email ({{email}}) can receive one-time sign-in and MFA codes.",
+        "unverifiedDescription": "Verify {{email}} so Cognito can send passwordless and MFA codes to your inbox.",
+        "missingEmailDescription": "No email address is currently configured on this account.",
+        "fieldLabel": "Account email",
+        "fieldPlaceholder": "No email configured",
+        "sendCode": "Send verification code",
+        "codePromptWithDestination": "Enter the verification code sent to {{destination}}.",
+        "codePromptGeneric": "Enter the verification code sent to your email address.",
+        "codePlaceholder": "123456",
+        "verifyEmail": "Verify email",
+        "resendCode": "Resend code",
+        "codeSentWithDestination": "Verification code sent to {{destination}}.",
+        "codeSentGeneric": "Verification code sent to your email.",
+        "verifiedSuccess": "Email address verified."
+    },
+    "password": {
+        "title": "Password",
+        "description": "Update your account password.",
+        "oldPasswordLabel": "Current password",
+        "newPasswordLabel": "New password",
+        "newPasswordDescription": "Must be at least 8 characters and match your Cognito password policy.",
+        "confirmPasswordLabel": "Confirm new password",
+        "submit": "Update password",
+        "updatedSuccess": "Password updated successfully."
+    },
+    "mfa": {
+        "title": "Multi-Factor Authentication (MFA)",
+        "description": "Configure Email OTP and Authenticator App (TOTP) verification methods.",
+        "loading": "Loading MFA preferences...",
+        "status": {
+            "off": "Off",
+            "preferred": "Preferred: {{method}}",
+            "active_one": "{{count}} active",
+            "active_other": "{{count}} active"
+        },
+        "types": {
+            "EMAIL": "Email OTP",
+            "TOTP": "Authenticator App (TOTP)",
+            "SMS": "SMS"
+        },
+        "passwordlessNote": "Note: If you enable MFA, you cannot use the passwordless flow.",
+        "emailOtp": {
+            "heading": "Email OTP MFA",
+            "readyDescription": "Send second-factor verification codes to {{email}}.",
+            "verifyFirstDescription": "Verify your email address first to enable Email OTP MFA.",
+            "toggleAriaLabel": "Enable Email OTP MFA"
+        },
+        "totp": {
+            "heading": "Authenticator App (TOTP)",
+            "description": "Use an authenticator app such as 1Password, Authy, or Google Authenticator.",
+            "toggleAriaLabel": "Enable Authenticator App TOTP MFA",
+            "reconfigure": "Reconfigure authenticator",
+            "step1Title": "1. Scan QR code or enter key",
+            "step1Description": "Scan this QR code with your authenticator app, or copy the setup key below.",
+            "qrAlt": "TOTP authenticator setup QR code",
+            "manualSecretLabel": "Manual setup secret",
+            "copyKey": "Copy key",
+            "setupUriLabel": "Setup URI",
+            "copyUri": "Copy URI",
+            "step2Title": "2. Confirm 6-digit code",
+            "codeLabel": "Authenticator code",
+            "codePlaceholder": "123456",
+            "verifyAndEnable": "Verify & enable TOTP",
+            "enabledSuccess": "Authenticator app (TOTP) enabled."
+        },
+        "preferred": {
+            "label": "Preferred MFA method",
+            "description": "Choose which enabled factor Cognito prompts first during sign-in."
+        },
+        "preferencesUpdatedSuccess": "MFA preferences updated."
+    },
+    "passkeys": {
+        "title": "Passkeys (WebAuthn)",
+        "description": "Register and manage device passkeys for passwordless sign-in.",
+        "loading": "Loading passkeys...",
+        "count_one": "{{count}} passkey",
+        "count_other": "{{count}} passkeys",
+        "intro": "Use Face ID, Touch ID, Windows Hello, or a hardware security key via Cognito Managed Login.",
+        "addButton": "Add passkey",
+        "emptyDescription": "No passkeys registered yet. Add a passkey to sign in without a password on supported devices.",
+        "listAriaLabel": "Registered passkeys",
+        "defaultTitle": "Passkey {{index}}",
+        "addedMeta": "Added {{date, datetime}}",
+        "idMeta": "ID: {{id}}",
+        "defaultMeta": "WebAuthn passkey",
+        "removeTooltip": "Remove passkey",
+        "removeAriaLabel": "Remove {{title}}",
+        "deleteModal": {
+            "title": "Remove passkey?",
+            "confirmDescription": "Are you sure you want to remove {{name}}? You will no longer be able to use it to sign in.",
+            "fallbackName": "this passkey"
+        },
+        "removedSuccess": "Passkey removed."
+    }
+}

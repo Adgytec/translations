@@ -8,6 +8,19 @@ export interface I18nResources {
         "code-expired": string;
         "auth-session-expired": string;
         "user-already-confirmed": string;
+        "invalid-password": string;
+        "not-authorized": string;
+        "password-reset-required": string;
+        "user-not-confirmed": string;
+        "code-delivery-failed": string;
+        "totp-enable-failed": string;
+        "totp-not-configured": string;
+        "alias-exists": string;
+        "invalid-parameter": string;
+        forbidden: string;
+        "too-many-failed-attempts": string;
+        "passkey-cancelled": string;
+        "passkey-not-supported": string;
     };
     "accounts/auth-card": {
         authStartHeading: string;
@@ -29,6 +42,171 @@ export interface I18nResources {
             empty: string;
         };
         "user-info": string;
+        appName: string;
+        nav: {
+            primaryAriaLabel: string;
+            sections: {
+                profile: string;
+                security: string;
+            };
+            items: {
+                profile: string;
+                edit: string;
+                email: string;
+                password: string;
+                mfa: string;
+                passkeys: string;
+            };
+            openMenuAriaLabel: string;
+            menuTooltip: string;
+            openSettingsAriaLabel: string;
+            settingsTooltip: string;
+        };
+        requireAuth: {
+            eyebrow: string;
+            heading: string;
+            description: string;
+            highlights: {
+                email: string;
+                passwordAndMfa: string;
+                passkeys: string;
+            };
+            actionNote: string;
+            signIn: string;
+        };
+        authActions: {
+            signIn: string;
+            signOut: string;
+            copyIdToken: string;
+            idTokenMissing: string;
+            idTokenCopied: string;
+            idTokenCopyFailed: string;
+        };
+    };
+    "accounts/security": {
+        common: {
+            loading: string;
+            retry: string;
+            cancel: string;
+            remove: string;
+            copied: string;
+            showField: string;
+            hideField: string;
+        };
+        routes: {
+            titles: {
+                email: string;
+                password: string;
+                mfa: string;
+                passkeys: string;
+            };
+        };
+        email: {
+            title: string;
+            description: string;
+            loading: string;
+            status: {
+                noEmail: string;
+                verified: string;
+                unverified: string;
+                ready: string;
+                verificationRequired: string;
+            };
+            passwordlessHeading: string;
+            verifiedDescription: string;
+            unverifiedDescription: string;
+            missingEmailDescription: string;
+            fieldLabel: string;
+            fieldPlaceholder: string;
+            sendCode: string;
+            codePromptWithDestination: string;
+            codePromptGeneric: string;
+            codePlaceholder: string;
+            verifyEmail: string;
+            resendCode: string;
+            codeSentWithDestination: string;
+            codeSentGeneric: string;
+            verifiedSuccess: string;
+        };
+        password: {
+            title: string;
+            description: string;
+            oldPasswordLabel: string;
+            newPasswordLabel: string;
+            newPasswordDescription: string;
+            confirmPasswordLabel: string;
+            submit: string;
+            updatedSuccess: string;
+        };
+        mfa: {
+            title: string;
+            description: string;
+            loading: string;
+            status: {
+                off: string;
+                preferred: string;
+                active_one: string;
+                active_other: string;
+            };
+            types: {
+                EMAIL: string;
+                TOTP: string;
+                SMS: string;
+            };
+            passwordlessNote: string;
+            emailOtp: {
+                heading: string;
+                readyDescription: string;
+                verifyFirstDescription: string;
+                toggleAriaLabel: string;
+            };
+            totp: {
+                heading: string;
+                description: string;
+                toggleAriaLabel: string;
+                reconfigure: string;
+                step1Title: string;
+                step1Description: string;
+                qrAlt: string;
+                manualSecretLabel: string;
+                copyKey: string;
+                setupUriLabel: string;
+                copyUri: string;
+                step2Title: string;
+                codeLabel: string;
+                codePlaceholder: string;
+                verifyAndEnable: string;
+                enabledSuccess: string;
+            };
+            preferred: {
+                label: string;
+                description: string;
+            };
+            preferencesUpdatedSuccess: string;
+        };
+        passkeys: {
+            title: string;
+            description: string;
+            loading: string;
+            count_one: string;
+            count_other: string;
+            intro: string;
+            addButton: string;
+            emptyDescription: string;
+            listAriaLabel: string;
+            defaultTitle: string;
+            addedMeta: string;
+            idMeta: string;
+            defaultMeta: string;
+            removeTooltip: string;
+            removeAriaLabel: string;
+            deleteModal: {
+                title: string;
+                confirmDescription: string;
+                fallbackName: string;
+            };
+            removedSuccess: string;
+        };
     };
     "common/do-auth": {
         heading: string;

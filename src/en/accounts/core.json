@@ -4,5 +4,45 @@
         "heading": "Social Links",
         "empty": "No social links added"
     },
-    "user-info": "User Info"
+    "user-info": "User Info",
+    "appName": "Adgytec Accounts",
+    "nav": {
+        "primaryAriaLabel": "Primary",
+        "sections": {
+            "profile": "Profile",
+            "security": "Security"
+        },
+        "items": {
+            "profile": "Profile",
+            "edit": "Edit",
+            "email": "Email",
+            "password": "Password",
+            "mfa": "MFA",
+            "passkeys": "Passkeys"
+        },
+        "openMenuAriaLabel": "Open navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Open settings",
+        "settingsTooltip": "Settings"
+    },
+    "requireAuth": {
+        "eyebrow": "Authentication required",
+        "heading": "Sign in to Adgytec Accounts",
+        "description": "Verify your identity to access your profile, multi-factor authentication, and account security settings.",
+        "highlights": {
+            "email": "Email-based passwordless and standard Cognito sign-in",
+            "passwordAndMfa": "Manage passwords and email or authenticator app (TOTP) MFA",
+            "passkeys": "Register and manage device passkeys (WebAuthn)"
+        },
+        "actionNote": "You will be redirected to secure sign-in.",
+        "signIn": "Sign in"
+    },
+    "authActions": {
+        "signIn": "Sign In",
+        "signOut": "Sign Out",
+        "copyIdToken": "Copy ID Token",
+        "idTokenMissing": "No ID token available.",
+        "idTokenCopied": "ID token copied.",
+        "idTokenCopyFailed": "Failed to copy ID token."
+    }
 }

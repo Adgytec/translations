@@ -4,5 +4,18 @@
     "code-mismatch": "The verification code is incorrect.",
     "code-expired": "The verification code has expired.",
     "auth-session-expired": "Your authentication session has expired. Please start again.",
-    "user-already-confirmed": "This email address has already been verified."
+    "user-already-confirmed": "This email address has already been verified.",
+    "invalid-password": "The password does not meet the required password policy.",
+    "not-authorized": "You are not authorized to perform this action, or the current credentials are incorrect.",
+    "password-reset-required": "A password reset is required before you can continue.",
+    "user-not-confirmed": "Your account must be confirmed before performing this action.",
+    "code-delivery-failed": "Failed to send the verification code. Please verify your destination and try again.",
+    "totp-enable-failed": "Unable to enable the authenticator app for this account.",
+    "totp-not-configured": "Authenticator app setup has not been started or has expired.",
+    "alias-exists": "An account with this email address already exists.",
+    "invalid-parameter": "One or more submitted values are invalid.",
+    "forbidden": "This request is forbidden.",
+    "too-many-failed-attempts": "Too many failed attempts. Please wait and try again.",
+    "passkey-cancelled": "Passkey action was cancelled or timed out.",
+    "passkey-not-supported": "Passkeys are not supported on this device or browser."
 }

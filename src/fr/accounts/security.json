@@ -1,0 +1,125 @@
+{
+    "common": {
+        "loading": "Chargement...",
+        "retry": "Réessayer",
+        "cancel": "Annuler",
+        "remove": "Supprimer",
+        "copied": "Copié",
+        "showField": "Afficher {{label}}",
+        "hideField": "Masquer {{label}}"
+    },
+    "routes": {
+        "titles": {
+            "email": "Comptes Adgytec : E-mail",
+            "password": "Comptes Adgytec : Mot de passe",
+            "mfa": "Comptes Adgytec : AMF",
+            "passkeys": "Comptes Adgytec : Clés d'accès"
+        }
+    },
+    "email": {
+        "title": "E-mail et connexion sans mot de passe",
+        "description": "Consultez l'adresse e-mail de votre compte et vérifiez-la pour la connexion par code OTP et l'AMF par e-mail.",
+        "loading": "Chargement du statut de l'e-mail...",
+        "status": {
+            "noEmail": "Aucun e-mail défini",
+            "verified": "Vérifié",
+            "unverified": "Non vérifié",
+            "ready": "Prêt",
+            "verificationRequired": "Vérification requise"
+        },
+        "passwordlessHeading": "Connexion sans mot de passe par e-mail",
+        "verifiedDescription": "L'adresse e-mail vérifiée ({{email}}) peut recevoir des codes de connexion et d'AMF à usage unique.",
+        "unverifiedDescription": "Vérifiez {{email}} afin que Cognito puisse envoyer des codes sans mot de passe et d'AMF dans votre boîte de réception.",
+        "missingEmailDescription": "Aucune adresse e-mail n'est actuellement configurée sur ce compte.",
+        "fieldLabel": "Adresse e-mail du compte",
+        "fieldPlaceholder": "Aucun e-mail configuré",
+        "sendCode": "Envoyer le code de vérification",
+        "codePromptWithDestination": "Saisissez le code de vérification envoyé à {{destination}}.",
+        "codePromptGeneric": "Saisissez le code de vérification envoyé à votre adresse e-mail.",
+        "codePlaceholder": "123456",
+        "verifyEmail": "Vérifier l'e-mail",
+        "resendCode": "Renvoyer le code",
+        "codeSentWithDestination": "Code de vérification envoyé à {{destination}}.",
+        "codeSentGeneric": "Code de vérification envoyé à votre adresse e-mail.",
+        "verifiedSuccess": "Adresse e-mail vérifiée."
+    },
+    "password": {
+        "title": "Mot de passe",
+        "description": "Mettre à jour le mot de passe de votre compte.",
+        "oldPasswordLabel": "Mot de passe actuel",
+        "newPasswordLabel": "Nouveau mot de passe",
+        "newPasswordDescription": "Doit contenir au moins 8 caractères et respecter la politique de mot de passe Cognito.",
+        "confirmPasswordLabel": "Confirmer le nouveau mot de passe",
+        "submit": "Mettre à jour le mot de passe",
+        "updatedSuccess": "Mot de passe mis à jour avec succès."
+    },
+    "mfa": {
+        "title": "Authentification multifacteur (AMF)",
+        "description": "Configurez les méthodes de vérification par code OTP par e-mail et application d'authentification (TOTP).",
+        "loading": "Chargement des préférences AMF...",
+        "status": {
+            "off": "Désactivée",
+            "preferred": "Préférée : {{method}}",
+            "active_one": "{{count}} active",
+            "active_other": "{{count}} actives"
+        },
+        "types": {
+            "EMAIL": "Code OTP par e-mail",
+            "TOTP": "Application d'authentification (TOTP)",
+            "SMS": "SMS"
+        },
+        "passwordlessNote": "Remarque : si vous activez l'AMF, vous ne pouvez pas utiliser le flux sans mot de passe.",
+        "emailOtp": {
+            "heading": "AMF par code OTP par e-mail",
+            "readyDescription": "Envoyer les codes de vérification du second facteur à {{email}}.",
+            "verifyFirstDescription": "Vérifiez d'abord votre adresse e-mail pour activer l'AMF par code OTP par e-mail.",
+            "toggleAriaLabel": "Activer l'AMF par code OTP par e-mail"
+        },
+        "totp": {
+            "heading": "Application d'authentification (TOTP)",
+            "description": "Utilisez une application d'authentification telle que 1Password, Authy ou Google Authenticator.",
+            "toggleAriaLabel": "Activer l'AMF par application d'authentification TOTP",
+            "reconfigure": "Reconfigurer l'authentificateur",
+            "step1Title": "1. Scannez le code QR ou saisissez la clé",
+            "step1Description": "Scannez ce code QR avec votre application d'authentification ou copiez la clé de configuration ci-dessous.",
+            "qrAlt": "Code QR de configuration de l'authentificateur TOTP",
+            "manualSecretLabel": "Secret de configuration manuelle",
+            "copyKey": "Copier la clé",
+            "setupUriLabel": "URI de configuration",
+            "copyUri": "Copier l'URI",
+            "step2Title": "2. Confirmez le code à 6 chiffres",
+            "codeLabel": "Code de l'authentificateur",
+            "codePlaceholder": "123456",
+            "verifyAndEnable": "Vérifier et activer le TOTP",
+            "enabledSuccess": "Application d'authentification (TOTP) activée."
+        },
+        "preferred": {
+            "label": "Méthode AMF préférée",
+            "description": "Choisissez le facteur activé que Cognito demande en premier lors de la connexion."
+        },
+        "preferencesUpdatedSuccess": "Préférences AMF mises à jour."
+    },
+    "passkeys": {
+        "title": "Clés d'accès (WebAuthn)",
+        "description": "Enregistrez et gérez les clés d'accès de vos appareils pour une connexion sans mot de passe.",
+        "loading": "Chargement des clés d'accès...",
+        "count_one": "{{count}} clé d'accès",
+        "count_other": "{{count}} clés d'accès",
+        "intro": "Utilisez Face ID, Touch ID, Windows Hello ou une clé de sécurité matérielle via Cognito Managed Login.",
+        "addButton": "Ajouter une clé d'accès",
+        "emptyDescription": "Aucune clé d'accès enregistrée pour le moment. Ajoutez une clé d'accès pour vous connecter sans mot de passe sur les appareils pris en charge.",
+        "listAriaLabel": "Clés d'accès enregistrées",
+        "defaultTitle": "Clé d'accès {{index}}",
+        "addedMeta": "Ajoutée le {{date, datetime}}",
+        "idMeta": "ID : {{id}}",
+        "defaultMeta": "Clé d'accès WebAuthn",
+        "removeTooltip": "Supprimer la clé d'accès",
+        "removeAriaLabel": "Supprimer {{title}}",
+        "deleteModal": {
+            "title": "Supprimer la clé d'accès ?",
+            "confirmDescription": "Voulez-vous vraiment supprimer {{name}} ? Vous ne pourrez plus l'utiliser pour vous connecter.",
+            "fallbackName": "cette clé d'accès"
+        },
+        "removedSuccess": "Clé d'accès supprimée."
+    }
+}
