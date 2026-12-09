@@ -23,7 +23,8 @@
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Open settings",
-        "settingsTooltip": "Settings"
+        "settingsTooltip": "Settings",
+        "accountMenuAriaLabel": "Account menu"
     },
     "requireAuth": {
         "eyebrow": "Authentication required",

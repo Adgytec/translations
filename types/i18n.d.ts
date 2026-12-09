@@ -61,6 +61,7 @@ export interface I18nResources {
             menuTooltip: string;
             openSettingsAriaLabel: string;
             settingsTooltip: string;
+            accountMenuAriaLabel: string;
         };
         requireAuth: {
             eyebrow: string;
