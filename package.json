@@ -6,6 +6,8 @@
     "scripts": {
         "gen-types": "tsx src/gen-types.ts",
         "purge": "tsx src/purge.ts",
+        "purge:individual": "tsx src/purge-individual.ts",
+        "purge:types": "npm run purge:individual -- types/i18n.d.ts",
         "lint": "biome check .",
         "lint:fix": "biome check --write .",
         "format": "biome format --write ."
