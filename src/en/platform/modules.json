@@ -1,0 +1,91 @@
+{
+    "routes": {
+        "titles": {
+            "platform": "Adgytec Platform: Platform Modules",
+            "workspace": "Adgytec Platform: Workspace Modules",
+            "permissions": "Adgytec Platform: Module Permissions",
+            "constraints": "Adgytec Platform: Module Constraints"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "retry": "Retry",
+        "loadMore": "Load more",
+        "close": "Close",
+        "orderLabel": "Sort order",
+        "order": {
+            "desc": "Newest first",
+            "asc": "Oldest first"
+        }
+    },
+    "catalog": {
+        "title": "Modules",
+        "description": "Inspect registered platform-scoped and workspace-scoped modules, along with their permissions and constraints.",
+        "tabsAriaLabel": "Module scopes",
+        "tabs": {
+            "platform": "Platform-scoped",
+            "workspace": "Workspace-scoped"
+        },
+        "listAriaLabel": "Modules",
+        "emptyTitle": "No modules found",
+        "emptyDescription": "No modules are registered for this scope."
+    },
+    "detail": {
+        "title": "Module Details",
+        "tabsAriaLabel": "Module sections",
+        "tabs": {
+            "permissions": "Permissions",
+            "constraints": "Constraints"
+        },
+        "permissions": {
+            "listAriaLabel": "Module permissions",
+            "searchAriaLabel": "Search module permissions",
+            "searchPlaceholder": "Search by permission key",
+            "scopeLabel": "Scope",
+            "scope": {
+                "platform": "Platform",
+                "workspace": "Workspace"
+            },
+            "keyDisplayLabel": "Key: {{key}}",
+            "codeLabel": "Code: {{code}}",
+            "keyLabel": "Permission key",
+            "copyKeyAriaLabel": "Copy permission key",
+            "copyKeyTooltip": "Copy key",
+            "keyCopied": "Permission key copied.",
+            "keyCopyFailed": "Failed to copy permission key.",
+            "codeInputLabel": "Permission code",
+            "copyCodeAriaLabel": "Copy permission code",
+            "copyCodeTooltip": "Copy code",
+            "codeCopied": "Permission code copied.",
+            "codeCopyFailed": "Failed to copy permission code.",
+            "resourcesLabel": "Required resources",
+            "noRequiredResources": "No required resources.",
+            "infoActionAriaLabel": "View details for {{permission}}",
+            "infoActionTooltip": "Permission details",
+            "emptyTitle": "No permissions found",
+            "emptyDescription": "This module has no registered permissions for the selected scope.",
+            "emptySearchTitle": "No matching permissions",
+            "emptySearchDescription": "Try adjusting your search query.",
+            "clearSearch": "Clear search"
+        },
+        "constraints": {
+            "listAriaLabel": "Module constraints",
+            "keyDisplayLabel": "Key: {{key}}",
+            "codeLabel": "Code: {{code}}",
+            "keyLabel": "Constraint key",
+            "copyKeyAriaLabel": "Copy constraint key",
+            "copyKeyTooltip": "Copy key",
+            "keyCopied": "Constraint key copied.",
+            "keyCopyFailed": "Failed to copy constraint key.",
+            "codeInputLabel": "Constraint code",
+            "copyCodeAriaLabel": "Copy constraint code",
+            "copyCodeTooltip": "Copy code",
+            "codeCopied": "Constraint code copied.",
+            "codeCopyFailed": "Failed to copy constraint code.",
+            "infoActionAriaLabel": "View details for {{constraint}}",
+            "infoActionTooltip": "Constraint details",
+            "emptyTitle": "No constraints found",
+            "emptyDescription": "This module has no registered constraints."
+        }
+    }
+}

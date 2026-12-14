@@ -1,0 +1,87 @@
+{
+    "routes": {
+        "titles": {
+            "list": "Adgytec Platform: Users",
+            "new": "Adgytec Platform: Create User",
+            "detail": "Adgytec Platform: User Profile",
+            "edit": "Adgytec Platform: Edit User"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "retry": "Retry",
+        "cancel": "Cancel",
+        "remove": "Remove",
+        "notAvailable": "—"
+    },
+    "list": {
+        "title": "Users",
+        "description": "Browse, create, and manage platform user accounts.",
+        "createButton": "Create user",
+        "listAriaLabel": "Users",
+        "searchPlaceholder": "Search by {{field}}",
+        "searchAriaLabel": "Search users",
+        "searchByLabel": "Search by",
+        "searchBy": {
+            "name": "Name",
+            "email": "E-mail"
+        },
+        "orderLabel": "Sort order",
+        "order": {
+            "desc": "Newest first",
+            "asc": "Oldest first"
+        },
+        "emptyTitle": "No users yet",
+        "emptyDescription": "Create a user account to get started.",
+        "emptySearchTitle": "No matching users",
+        "emptySearchDescription": "Try adjusting your search query or filter.",
+        "clearFilters": "Clear search",
+        "loadMore": "Load more",
+        "joinedMeta": "Joined {{date, datetime}}"
+    },
+    "new": {
+        "title": "Create User",
+        "description": "Register a new user account in the platform.",
+        "cardTitle": "User Details",
+        "cardDescription": "Enter the user's email address and full name.",
+        "emailDescription": "A valid email address for the new user.",
+        "nameDescription": "Between 2 and 128 characters.",
+        "submitButton": "Create user",
+        "createdSuccess": "User created successfully."
+    },
+    "detail": {
+        "editButton": "Edit user",
+        "infoHeading": "User Info",
+        "joinedLabel": "Joined"
+    },
+    "edit": {
+        "title": "Edit User",
+        "description": "Update the user's profile picture and account details.",
+        "avatar": {
+            "title": "Profile Picture",
+            "description": "Upload an image file up to 10 MB.",
+            "chooseButton": "Choose photo",
+            "changeButton": "Change photo",
+            "uploadButton": "Upload",
+            "clearButton": "Clear",
+            "removeButton": "Remove photo",
+            "uploadingProgressAriaLabel": "Uploading profile picture",
+            "uploadSuccess": "Profile picture uploaded. Processing may take a moment.",
+            "removedSuccess": "Profile picture removed.",
+            "invalidFileType": "Please select an image file.",
+            "deleteModal": {
+                "title": "Remove profile picture?",
+                "confirmDescription": "Are you sure you want to remove this user's profile picture?"
+            }
+        },
+        "details": {
+            "title": "Profile Details",
+            "description": "Update the user's display name, date of birth, and bio.",
+            "nameDescription": "Between 2 and 128 characters.",
+            "dobDescription": "Must be at least 13 years old.",
+            "aboutPlaceholder": "Add a short bio for this user...",
+            "saveButton": "Save changes",
+            "updatedSuccess": "User profile updated successfully."
+        }
+    }
+}

@@ -1,0 +1,87 @@
+{
+    "routes": {
+        "titles": {
+            "list": "Plateforme Adgytec : Utilisateurs",
+            "new": "Plateforme Adgytec : Créer un utilisateur",
+            "detail": "Plateforme Adgytec : Profil utilisateur",
+            "edit": "Plateforme Adgytec : Modifier l'utilisateur"
+        }
+    },
+    "common": {
+        "loading": "Chargement...",
+        "retry": "Réessayer",
+        "cancel": "Annuler",
+        "remove": "Supprimer",
+        "notAvailable": "—"
+    },
+    "list": {
+        "title": "Utilisateurs",
+        "description": "Parcourez, créez et gérez les comptes utilisateurs de la plateforme.",
+        "createButton": "Créer un utilisateur",
+        "listAriaLabel": "Utilisateurs",
+        "searchPlaceholder": "Rechercher par {{field}}",
+        "searchAriaLabel": "Rechercher des utilisateurs",
+        "searchByLabel": "Rechercher par",
+        "searchBy": {
+            "name": "Nom",
+            "email": "E-mail"
+        },
+        "orderLabel": "Ordre de tri",
+        "order": {
+            "desc": "Plus récents d'abord",
+            "asc": "Plus anciens d'abord"
+        },
+        "emptyTitle": "Aucun utilisateur pour le moment",
+        "emptyDescription": "Créez un compte utilisateur pour commencer.",
+        "emptySearchTitle": "Aucun utilisateur correspondant",
+        "emptySearchDescription": "Essayez d'ajuster votre recherche ou vos filtres.",
+        "clearFilters": "Effacer la recherche",
+        "loadMore": "Charger plus",
+        "joinedMeta": "Inscrit le {{date, datetime}}"
+    },
+    "new": {
+        "title": "Créer un utilisateur",
+        "description": "Enregistrer un nouveau compte utilisateur sur la plateforme.",
+        "cardTitle": "Détails de l'utilisateur",
+        "cardDescription": "Saisissez l'adresse e-mail et le nom complet de l'utilisateur.",
+        "emailDescription": "Une adresse e-mail valide pour le nouvel utilisateur.",
+        "nameDescription": "Entre 2 et 128 caractères.",
+        "submitButton": "Créer un utilisateur",
+        "createdSuccess": "Utilisateur créé avec succès."
+    },
+    "detail": {
+        "editButton": "Modifier l'utilisateur",
+        "infoHeading": "Informations utilisateur",
+        "joinedLabel": "Inscrit le"
+    },
+    "edit": {
+        "title": "Modifier l'utilisateur",
+        "description": "Mettre à jour la photo de profil et les détails du compte de l'utilisateur.",
+        "avatar": {
+            "title": "Photo de profil",
+            "description": "Téléversez un fichier image jusqu'à 10 Mo.",
+            "chooseButton": "Choisir une photo",
+            "changeButton": "Changer de photo",
+            "uploadButton": "Téléverser",
+            "clearButton": "Effacer",
+            "removeButton": "Supprimer la photo",
+            "uploadingProgressAriaLabel": "Téléversement de la photo de profil",
+            "uploadSuccess": "Photo de profil téléversée. Le traitement peut prendre un instant.",
+            "removedSuccess": "Photo de profil supprimée.",
+            "invalidFileType": "Veuillez sélectionner un fichier image.",
+            "deleteModal": {
+                "title": "Supprimer la photo de profil ?",
+                "confirmDescription": "Voulez-vous vraiment supprimer la photo de profil de cet utilisateur ?"
+            }
+        },
+        "details": {
+            "title": "Détails du profil",
+            "description": "Mettez à jour le nom affiché, la date de naissance et la biographie de l'utilisateur.",
+            "nameDescription": "Entre 2 et 128 caractères.",
+            "dobDescription": "Doit avoir au moins 13 ans.",
+            "aboutPlaceholder": "Ajoutez une courte biographie pour cet utilisateur...",
+            "saveButton": "Enregistrer les modifications",
+            "updatedSuccess": "Profil utilisateur mis à jour avec succès."
+        }
+    }
+}

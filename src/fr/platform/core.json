@@ -1,0 +1,70 @@
+{
+    "user-info": "Informations utilisateur",
+    "appName": "Plateforme Adgytec",
+    "nav": {
+        "primaryAriaLabel": "Navigation principale",
+        "items": {
+            "home": "Accueil",
+            "users": "Utilisateurs",
+            "cors": "CORS",
+            "modules": "Modules",
+            "workspaces": "Espaces de travail"
+        },
+        "openMenuAriaLabel": "Ouvrir la navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Ouvrir les paramètres",
+        "settingsTooltip": "Paramètres",
+        "accountMenuAriaLabel": "Menu du compte",
+        "accountProfile": "Profil du compte"
+    },
+    "routes": {
+        "titles": {
+            "home": "Plateforme Adgytec : Accueil"
+        }
+    },
+    "home": {
+        "welcome": "Plateforme Adgytec",
+        "welcomeUser": "Bon retour, {{name}}",
+        "subtitle": "Gérez les espaces de travail, les utilisateurs, les catalogues de modules et les origines CORS autorisées depuis un seul endroit.",
+        "sectionsTitle": "Sections de la plateforme",
+        "quickActions": {
+            "newWorkspace": "Nouvel espace de travail",
+            "newUser": "Nouvel utilisateur",
+            "newCors": "Ajouter une origine CORS"
+        },
+        "cards": {
+            "workspaces": {
+                "description": "Créez et gérez les espaces de travail, les images de couverture, les administrateurs racines et les contraintes des modules activés."
+            },
+            "users": {
+                "description": "Parcourez, recherchez, enregistrez et mettez à jour les comptes utilisateurs et les profils de la plateforme."
+            },
+            "modules": {
+                "description": "Consultez les modules de plateforme et d’espace de travail, leurs permissions et leurs contraintes configurables."
+            },
+            "cors": {
+                "description": "Configurez les origines HTTP et HTTPS autorisées pour les requêtes multi-origines de la plateforme."
+            }
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentification requise",
+        "heading": "Connectez-vous à la plateforme Adgytec",
+        "description": "Connectez-vous avec votre compte Adgytec pour accéder à vos espaces de travail, outils et paramètres de la plateforme.",
+        "highlights": {
+            "identity": "Connexion unifiée propulsée par Comptes Adgytec",
+            "workspaces": "Accéder et gérer vos espaces de travail Adgytec",
+            "preferences": "Préférences de thème et de langue synchronisées entre les applications"
+        },
+        "actionNote": "Vous serez redirigé vers la connexion sécurisée.",
+        "signIn": "Se connecter"
+    },
+    "authActions": {
+        "signIn": "Se connecter",
+        "signOut": "Se déconnecter",
+        "copyIdToken": "Copier le jeton d'ID",
+        "idTokenMissing": "Aucun jeton d'ID disponible.",
+        "idTokenCopied": "Jeton d'ID copié.",
+        "idTokenCopyFailed": "Échec de la copie du jeton d'ID."
+    }
+}

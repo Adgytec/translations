@@ -1,0 +1,91 @@
+{
+    "routes": {
+        "titles": {
+            "platform": "Plateforme Adgytec : Modules de plateforme",
+            "workspace": "Plateforme Adgytec : Modules d'espace de travail",
+            "permissions": "Plateforme Adgytec : Permissions du module",
+            "constraints": "Plateforme Adgytec : Contraintes du module"
+        }
+    },
+    "common": {
+        "loading": "Chargement...",
+        "retry": "Réessayer",
+        "loadMore": "Charger plus",
+        "close": "Fermer",
+        "orderLabel": "Ordre de tri",
+        "order": {
+            "desc": "Plus récents d'abord",
+            "asc": "Plus anciens d'abord"
+        }
+    },
+    "catalog": {
+        "title": "Modules",
+        "description": "Inspectez les modules enregistrés au niveau de la plateforme et des espaces de travail, ainsi que leurs permissions et contraintes.",
+        "tabsAriaLabel": "Portées des modules",
+        "tabs": {
+            "platform": "Niveau plateforme",
+            "workspace": "Niveau espace de travail"
+        },
+        "listAriaLabel": "Modules",
+        "emptyTitle": "Aucun module trouvé",
+        "emptyDescription": "Aucun module n'est enregistré pour cette portée."
+    },
+    "detail": {
+        "title": "Détails du module",
+        "tabsAriaLabel": "Sections du module",
+        "tabs": {
+            "permissions": "Permissions",
+            "constraints": "Contraintes"
+        },
+        "permissions": {
+            "listAriaLabel": "Permissions du module",
+            "searchAriaLabel": "Rechercher des permissions du module",
+            "searchPlaceholder": "Rechercher par clé de permission",
+            "scopeLabel": "Portée",
+            "scope": {
+                "platform": "Plateforme",
+                "workspace": "Espace de travail"
+            },
+            "keyDisplayLabel": "Clé : {{key}}",
+            "codeLabel": "Code : {{code}}",
+            "keyLabel": "Clé de permission",
+            "copyKeyAriaLabel": "Copier la clé de permission",
+            "copyKeyTooltip": "Copier la clé",
+            "keyCopied": "Clé de permission copiée.",
+            "keyCopyFailed": "Échec de la copie de la clé de permission.",
+            "codeInputLabel": "Code de permission",
+            "copyCodeAriaLabel": "Copier le code de permission",
+            "copyCodeTooltip": "Copier le code",
+            "codeCopied": "Code de permission copié.",
+            "codeCopyFailed": "Échec de la copie du code de permission.",
+            "resourcesLabel": "Ressources requises",
+            "noRequiredResources": "Aucune ressource requise.",
+            "infoActionAriaLabel": "Voir les détails de {{permission}}",
+            "infoActionTooltip": "Détails de la permission",
+            "emptyTitle": "Aucune permission trouvée",
+            "emptyDescription": "Ce module ne possède aucune permission enregistrée pour la portée sélectionnée.",
+            "emptySearchTitle": "Aucune permission correspondante",
+            "emptySearchDescription": "Essayez d'ajuster votre requête de recherche.",
+            "clearSearch": "Effacer la recherche"
+        },
+        "constraints": {
+            "listAriaLabel": "Contraintes du module",
+            "keyDisplayLabel": "Clé : {{key}}",
+            "codeLabel": "Code : {{code}}",
+            "keyLabel": "Clé de contrainte",
+            "copyKeyAriaLabel": "Copier la clé de contrainte",
+            "copyKeyTooltip": "Copier la clé",
+            "keyCopied": "Clé de contrainte copiée.",
+            "keyCopyFailed": "Échec de la copie de la clé de contrainte.",
+            "codeInputLabel": "Code de contrainte",
+            "copyCodeAriaLabel": "Copier le code de contrainte",
+            "copyCodeTooltip": "Copier le code",
+            "codeCopied": "Code de contrainte copié.",
+            "codeCopyFailed": "Échec de la copie du code de contrainte.",
+            "infoActionAriaLabel": "Voir les détails de {{constraint}}",
+            "infoActionTooltip": "Détails de la contrainte",
+            "emptyTitle": "Aucune contrainte trouvée",
+            "emptyDescription": "Ce module ne possède aucune contrainte enregistrée."
+        }
+    }
+}

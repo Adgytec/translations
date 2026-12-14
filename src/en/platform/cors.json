@@ -1,0 +1,52 @@
+{
+    "routes": {
+        "titles": {
+            "list": "Adgytec Platform: CORS Origins",
+            "new": "Adgytec Platform: Add CORS Origin"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "retry": "Retry",
+        "cancel": "Cancel",
+        "delete": "Delete"
+    },
+    "list": {
+        "title": "CORS Origins",
+        "description": "Manage allowed cross-origin request domains for the platform.",
+        "createButton": "Add origin",
+        "listAriaLabel": "CORS origins",
+        "searchPlaceholder": "Search by origin",
+        "searchAriaLabel": "Search CORS origins",
+        "orderLabel": "Sort order",
+        "order": {
+            "desc": "Newest first",
+            "asc": "Oldest first"
+        },
+        "addedMeta": "Added {{date, datetime}}",
+        "deleteActionAriaLabel": "Delete {{origin}}",
+        "deleteActionTooltip": "Delete origin",
+        "emptyTitle": "No CORS origins yet",
+        "emptyDescription": "Register an allowed origin URL to get started.",
+        "emptySearchTitle": "No matching CORS origins",
+        "emptySearchDescription": "Try adjusting your search query.",
+        "clearFilters": "Clear search",
+        "loadMore": "Load more",
+        "deleteModal": {
+            "title": "Delete CORS origin?",
+            "confirmDescription": "Are you sure you want to remove \"{{origin}}\" from allowed CORS origins?"
+        },
+        "deletedSuccess": "CORS origin deleted."
+    },
+    "new": {
+        "title": "Add CORS Origin",
+        "description": "Register a new allowed cross-origin URL for the platform.",
+        "cardTitle": "Origin Details",
+        "cardDescription": "Enter a valid HTTP or HTTPS origin URL. Only scheme, host, and port are stored.",
+        "originLabel": "Origin URL",
+        "originPlaceholder": "https://app.example.com",
+        "originDescription": "Include the scheme and host (for example, https://example.com or http://localhost:3000).",
+        "submitButton": "Add origin",
+        "createdSuccess": "CORS origin added."
+    }
+}

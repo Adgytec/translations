@@ -1,0 +1,4 @@
+{
+    "cors-origin-exists": "The CORS origin \"{{origin}}\" is already registered.",
+    "cors-origin-not-found": "The requested CORS origin could not be found."
+}

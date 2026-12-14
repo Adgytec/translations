@@ -1,0 +1,70 @@
+{
+    "user-info": "User Info",
+    "appName": "Adgytec Platform",
+    "nav": {
+        "primaryAriaLabel": "Primary",
+        "items": {
+            "home": "Home",
+            "users": "Users",
+            "cors": "CORS",
+            "modules": "Modules",
+            "workspaces": "Workspaces"
+        },
+        "openMenuAriaLabel": "Open navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Open settings",
+        "settingsTooltip": "Settings",
+        "accountMenuAriaLabel": "Account menu",
+        "accountProfile": "Account profile"
+    },
+    "routes": {
+        "titles": {
+            "home": "Adgytec Platform: Home"
+        }
+    },
+    "home": {
+        "welcome": "Adgytec Platform",
+        "welcomeUser": "Welcome back, {{name}}",
+        "subtitle": "Manage workspaces, users, module catalogs, and allowed CORS origins from one place.",
+        "sectionsTitle": "Platform sections",
+        "quickActions": {
+            "newWorkspace": "New workspace",
+            "newUser": "New user",
+            "newCors": "Add CORS origin"
+        },
+        "cards": {
+            "workspaces": {
+                "description": "Create and manage workspaces, cover images, root administrators, and enabled module constraints."
+            },
+            "users": {
+                "description": "Browse, search, register, and update platform user accounts and profile details."
+            },
+            "modules": {
+                "description": "Inspect platform-scoped and workspace-scoped modules, permissions, and configurable constraints."
+            },
+            "cors": {
+                "description": "Configure allowed HTTP and HTTPS origins for cross-origin platform requests."
+            }
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentication required",
+        "heading": "Sign in to Adgytec Platform",
+        "description": "Sign in with your Adgytec account to access your workspaces, tools, and platform settings.",
+        "highlights": {
+            "identity": "Unified sign-in powered by Adgytec Accounts",
+            "workspaces": "Access and manage your Adgytec workspaces",
+            "preferences": "Synced theme and language preferences across apps"
+        },
+        "actionNote": "You will be redirected to secure sign-in.",
+        "signIn": "Sign in"
+    },
+    "authActions": {
+        "signIn": "Sign In",
+        "signOut": "Sign Out",
+        "copyIdToken": "Copy ID Token",
+        "idTokenMissing": "No ID token available.",
+        "idTokenCopied": "ID token copied.",
+        "idTokenCopyFailed": "Failed to copy ID token."
+    }
+}

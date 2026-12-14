@@ -1,0 +1,4 @@
+{
+    "cors-origin-exists": "L'origine CORS « {{origin}} » est déjà enregistrée.",
+    "cors-origin-not-found": "L'origine CORS demandée est introuvable."
+}

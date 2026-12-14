@@ -95,7 +95,8 @@
         },
         "preferred": {
             "label": "Méthode AMF préférée",
-            "description": "Choisissez le facteur activé que Cognito demande en premier lors de la connexion."
+            "description": "Choisissez le facteur activé que Cognito demande en premier lors de la connexion.",
+            "none": "Aucune préférence"
         },
         "preferencesUpdatedSuccess": "Préférences AMF mises à jour."
     },

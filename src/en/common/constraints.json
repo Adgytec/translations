@@ -1,0 +1,5 @@
+{
+    "max-user-groups": "Maximum user groups",
+    "max-user-group-users": "Maximum users per user group",
+    "max-user-group-roles": "Maximum roles per user group"
+}

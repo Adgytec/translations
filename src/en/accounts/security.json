@@ -95,7 +95,8 @@
         },
         "preferred": {
             "label": "Preferred MFA method",
-            "description": "Choose which enabled factor Cognito prompts first during sign-in."
+            "description": "Choose which enabled factor Cognito prompts first during sign-in.",
+            "none": "No preference"
         },
         "preferencesUpdatedSuccess": "MFA preferences updated."
     },

@@ -1,0 +1,52 @@
+{
+    "routes": {
+        "titles": {
+            "list": "Plateforme Adgytec : Origines CORS",
+            "new": "Plateforme Adgytec : Ajouter une origine CORS"
+        }
+    },
+    "common": {
+        "loading": "Chargement...",
+        "retry": "Réessayer",
+        "cancel": "Annuler",
+        "delete": "Supprimer"
+    },
+    "list": {
+        "title": "Origines CORS",
+        "description": "Gérez les domaines autorisés pour les requêtes cross-origin sur la plateforme.",
+        "createButton": "Ajouter une origine",
+        "listAriaLabel": "Origines CORS",
+        "searchPlaceholder": "Rechercher par origine",
+        "searchAriaLabel": "Rechercher des origines CORS",
+        "orderLabel": "Ordre de tri",
+        "order": {
+            "desc": "Plus récentes d'abord",
+            "asc": "Plus anciennes d'abord"
+        },
+        "addedMeta": "Ajoutée le {{date, datetime}}",
+        "deleteActionAriaLabel": "Supprimer {{origin}}",
+        "deleteActionTooltip": "Supprimer l'origine",
+        "emptyTitle": "Aucune origine CORS pour le moment",
+        "emptyDescription": "Enregistrez une URL d'origine autorisée pour commencer.",
+        "emptySearchTitle": "Aucune origine CORS correspondante",
+        "emptySearchDescription": "Essayez d'ajuster votre requête de recherche.",
+        "clearFilters": "Effacer la recherche",
+        "loadMore": "Charger plus",
+        "deleteModal": {
+            "title": "Supprimer l'origine CORS ?",
+            "confirmDescription": "Voulez-vous vraiment supprimer « {{origin}} » des origines CORS autorisées ?"
+        },
+        "deletedSuccess": "Origine CORS supprimée."
+    },
+    "new": {
+        "title": "Ajouter une origine CORS",
+        "description": "Enregistrez une nouvelle URL cross-origin autorisée pour la plateforme.",
+        "cardTitle": "Détails de l'origine",
+        "cardDescription": "Saisissez une URL HTTP ou HTTPS valide. Seuls le schéma, l'hôte et le port sont enregistrés.",
+        "originLabel": "URL d'origine",
+        "originPlaceholder": "https://app.example.com",
+        "originDescription": "Incluez le schéma et l'hôte (par exemple, https://example.com ou http://localhost:3000).",
+        "submitButton": "Ajouter une origine",
+        "createdSuccess": "Origine CORS ajoutée."
+    }
+}
