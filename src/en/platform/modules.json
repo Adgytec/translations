@@ -46,6 +46,10 @@
                 "platform": "Platform",
                 "workspace": "Workspace"
             },
+            "order": {
+                "keyDesc": "Permission key (Z–A)",
+                "keyAsc": "Permission key (A–Z)"
+            },
             "keyDisplayLabel": "Key: {{key}}",
             "codeLabel": "Code: {{code}}",
             "keyLabel": "Permission key",

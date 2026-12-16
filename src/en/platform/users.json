@@ -29,7 +29,11 @@
         "orderLabel": "Sort order",
         "order": {
             "desc": "Newest first",
-            "asc": "Oldest first"
+            "asc": "Oldest first",
+            "nameDesc": "Name (Z–A)",
+            "nameAsc": "Name (A–Z)",
+            "emailDesc": "E-mail (Z–A)",
+            "emailAsc": "E-mail (A–Z)"
         },
         "emptyTitle": "No users yet",
         "emptyDescription": "Create a user account to get started.",

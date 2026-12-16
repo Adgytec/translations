@@ -29,7 +29,11 @@
         "orderLabel": "Ordre de tri",
         "order": {
             "desc": "Plus récents d'abord",
-            "asc": "Plus anciens d'abord"
+            "asc": "Plus anciens d'abord",
+            "nameDesc": "Nom (Z–A)",
+            "nameAsc": "Nom (A–Z)",
+            "emailDesc": "E-mail (Z–A)",
+            "emailAsc": "E-mail (A–Z)"
         },
         "emptyTitle": "Aucun utilisateur pour le moment",
         "emptyDescription": "Créez un compte utilisateur pour commencer.",

@@ -21,7 +21,9 @@
         "orderLabel": "Ordre de tri",
         "order": {
             "desc": "Plus récentes d'abord",
-            "asc": "Plus anciennes d'abord"
+            "asc": "Plus anciennes d'abord",
+            "originDesc": "Origine (Z–A)",
+            "originAsc": "Origine (A–Z)"
         },
         "addedMeta": "Ajoutée le {{date, datetime}}",
         "deleteActionAriaLabel": "Supprimer {{origin}}",

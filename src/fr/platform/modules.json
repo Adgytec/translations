@@ -46,6 +46,10 @@
                 "platform": "Plateforme",
                 "workspace": "Espace de travail"
             },
+            "order": {
+                "keyDesc": "Clé de permission (Z–A)",
+                "keyAsc": "Clé de permission (A–Z)"
+            },
             "keyDisplayLabel": "Clé : {{key}}",
             "codeLabel": "Code : {{code}}",
             "keyLabel": "Clé de permission",
