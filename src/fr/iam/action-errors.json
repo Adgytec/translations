@@ -1,0 +1,23 @@
+{
+    "name-already-exists": "Un élément portant ce nom existe déjà.",
+    "user-group-not-found": "Le groupe d'utilisateurs est introuvable.",
+    "role-not-found": "Le rôle est introuvable.",
+    "user-group-assigned-role-not-found": "Le rôle attribué est introuvable sur ce groupe d'utilisateurs.",
+    "policy-not-found": "La politique est introuvable.",
+    "role-assigned-policy-not-found": "La politique attribuée est introuvable sur ce rôle.",
+    "permission-not-found": "La permission est introuvable.",
+    "permission-not-supported-by-workspace": "Cette permission n'est pas prise en charge par l'espace de travail.",
+    "policy-permission-limit-reached": "Le nombre maximal de permissions pour cette politique a été atteint.",
+    "missing-resource-identifier": "Des identifiants de ressource requis sont manquants.",
+    "unknown-resource-identifier": "Des identifiants de ressource inconnus ont été fournis.",
+    "duplicate-resource-identifier": "Des identifiants de ressource en double ont été fournis.",
+    "user-invite-not-found": "Cette invitation est introuvable.",
+    "user-invite-is-expired": "Cette invitation a expiré.",
+    "user-invite-already-accepted": "Cette invitation a déjà été acceptée.",
+    "user-invite-cooldown-active": "Veuillez patienter avant d'envoyer une nouvelle invitation à cet utilisateur.",
+    "user-already-invited": "Une invitation active existe déjà pour cet utilisateur.",
+    "user-already-in-workspace": "Cet utilisateur est déjà membre de l'espace de travail.",
+    "user-disabled": "Ce compte utilisateur est désactivé dans l'espace de travail.",
+    "user-invite-not-for-user": "Cette invitation appartient à un autre utilisateur.",
+    "already-assigned": "Cet élément est déjà attribué."
+}

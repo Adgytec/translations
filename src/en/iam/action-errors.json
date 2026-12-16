@@ -1,0 +1,23 @@
+{
+    "name-already-exists": "An item with this name already exists.",
+    "user-group-not-found": "The user group was not found.",
+    "role-not-found": "The role was not found.",
+    "user-group-assigned-role-not-found": "The assigned role was not found on this user group.",
+    "policy-not-found": "The policy was not found.",
+    "role-assigned-policy-not-found": "The assigned policy was not found on this role.",
+    "permission-not-found": "The permission was not found.",
+    "permission-not-supported-by-workspace": "This permission is not supported by the workspace.",
+    "policy-permission-limit-reached": "The maximum number of permissions for this policy has been reached.",
+    "missing-resource-identifier": "Required resource identifiers are missing.",
+    "unknown-resource-identifier": "Unknown resource identifiers were provided.",
+    "duplicate-resource-identifier": "Duplicate resource identifiers were provided.",
+    "user-invite-not-found": "This invitation was not found.",
+    "user-invite-is-expired": "This invitation has expired.",
+    "user-invite-already-accepted": "This invitation has already been accepted.",
+    "user-invite-cooldown-active": "Please wait before sending another invitation to this user.",
+    "user-already-invited": "An active invitation already exists for this user.",
+    "user-already-in-workspace": "This user is already a member of the workspace.",
+    "user-disabled": "This user account is disabled in the workspace.",
+    "user-invite-not-for-user": "This invitation belongs to a different user.",
+    "already-assigned": "This item is already assigned."
+}

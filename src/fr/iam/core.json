@@ -1,0 +1,414 @@
+{
+    "user-info": "Informations utilisateur",
+    "appName": "Adgytec IAM",
+    "retry": "Réessayer",
+    "nav": {
+        "primaryAriaLabel": "Navigation principale",
+        "sections": {
+            "general": "Général",
+            "platform": "Plateforme",
+            "workspaces": "Espaces de travail"
+        },
+        "items": {
+            "home": "Accueil",
+            "invites": "Invitations"
+        },
+        "openMenuAriaLabel": "Ouvrir la navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Ouvrir les paramètres",
+        "settingsTooltip": "Paramètres",
+        "accountMenuAriaLabel": "Menu du compte",
+        "accountProfile": "Profil du compte"
+    },
+    "routes": {
+        "titles": {
+            "home": "Adgytec IAM : Accueil",
+            "invites": "Adgytec IAM : Invitations",
+            "workspace": "Adgytec IAM : Espace de travail",
+            "users": "Adgytec IAM : Utilisateurs",
+            "userInvites": "Adgytec IAM : Invitations des utilisateurs",
+            "userDetail": "Adgytec IAM : Utilisateur",
+            "userGroups": "Adgytec IAM : Groupes d'utilisateurs",
+            "userGroup": "Adgytec IAM : Groupe d'utilisateurs",
+            "roles": "Adgytec IAM : Rôles",
+            "role": "Adgytec IAM : Rôle",
+            "policies": "Adgytec IAM : Politiques",
+            "policy": "Adgytec IAM : Politique"
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentification requise",
+        "heading": "Connectez-vous à Adgytec IAM",
+        "description": "Connectez-vous avec votre compte Adgytec pour gérer les identités, les rôles et les paramètres d'accès.",
+        "highlights": {
+            "identity": "Connexion unifiée propulsée par Comptes Adgytec",
+            "access": "Gérez les rôles, les politiques et les contrôles d'accès",
+            "preferences": "Préférences de thème et de langue synchronisées entre les applications"
+        },
+        "actionNote": "Vous serez redirigé vers la connexion sécurisée.",
+        "signIn": "Se connecter"
+    },
+    "invites": {
+        "title": "Invitations",
+        "description": "Consultez et acceptez les invitations aux espaces de travail envoyées à votre compte.",
+        "loading": "Chargement des invitations...",
+        "emptyTitle": "Aucune invitation",
+        "emptyDescription": "Vous n'avez aucune invitation à un espace de travail pour le moment.",
+        "accept": "Accepter",
+        "open": "Ouvrir",
+        "expired": "Expirée",
+        "acceptedSuccess": "Vous avez rejoint {{workspace}}.",
+        "order": {
+            "label": "Ordre de tri",
+            "newest": "Plus récentes d'abord",
+            "oldest": "Plus anciennes d'abord"
+        },
+        "meta": {
+            "accepted": "Invité par {{inviter}} · Acceptée le {{date, datetime}}",
+            "expires": "Invité par {{inviter}} · Expire le {{date, datetime}}",
+            "expired": "Invité par {{inviter}} · Expirée le {{date, datetime}}"
+        }
+    },
+    "workspaces": {
+        "subtitle": "Gérez les détails de l'espace de travail et les modules activés.",
+        "loading": "Chargement de l'espace de travail...",
+        "errors": {
+            "workspace-not-found": "L'espace de travail demandé est introuvable.",
+            "module-not-found": "Le module demandé est introuvable."
+        },
+        "details": {
+            "title": "Détails",
+            "overview": "Aperçu",
+            "overviewSubtitle": "Profil de l'espace de travail, image de couverture et compteurs de ressources.",
+            "noDescription": "Aucune description fournie.",
+            "createdLabel": "Créé",
+            "createdAt": "Créé le {{date, datetime}}",
+            "metricsAriaLabel": "Ressources de l'espace de travail",
+            "users": "Utilisateurs",
+            "groups": "Groupes d'utilisateurs",
+            "roles": "Rôles",
+            "policies": "Politiques",
+            "count": "{{value, number}}"
+        },
+        "edit": {
+            "button": "Modifier les détails",
+            "title": "Modifier l'espace de travail",
+            "subtitle": "Mettez à jour le nom et la description de l'espace de travail.",
+            "nameLabel": "Nom",
+            "descriptionLabel": "Description",
+            "saved": "Détails de l'espace de travail mis à jour.",
+            "namePlaceholder": "Saisissez le nom de l'espace de travail",
+            "descriptionPlaceholder": "Décrivez cet espace de travail"
+        },
+        "cover": {
+            "button": "Mettre à jour la couverture",
+            "title": "Image de couverture",
+            "description": "Choisissez une image jusqu'à 10 Mo à afficher comme couverture de l'espace de travail.",
+            "chooseButton": "Choisir une image",
+            "changeButton": "Changer l'image",
+            "uploadButton": "Téléverser",
+            "clearButton": "Effacer",
+            "uploading": "Téléversement de l'image de couverture",
+            "uploadSuccess": "Couverture de l'espace de travail mise à jour.",
+            "invalidFileType": "Veuillez sélectionner un fichier image."
+        },
+        "root": {
+            "title": "Administrateur principal",
+            "subtitle": "Administrateur principal de cet espace de travail."
+        },
+        "modules": {
+            "title": "Modules",
+            "enabled": "Modules activés",
+            "enabledSubtitle": "Sélectionnez un module pour consulter ses permissions et contraintes.",
+            "emptyTitle": "Aucun module activé",
+            "emptyDescription": "Cet espace de travail n'a encore aucun module activé.",
+            "inspect": "Inspecter",
+            "moduleId": "ID du module",
+            "sectionsAriaLabel": "Sections du module",
+            "orderLabel": "Ordre de tri",
+            "order": {
+                "desc": "Plus récents d'abord",
+                "asc": "Plus anciens d'abord",
+                "keyDesc": "Clé de permission (Z–A)",
+                "keyAsc": "Clé de permission (A–Z)"
+            },
+            "permissionsTitle": "Permissions",
+            "searchPermissions": "Rechercher des permissions",
+            "searchPlaceholder": "Rechercher par clé de permission",
+            "clearSearch": "Effacer la recherche",
+            "noPermissionsTitle": "Aucune permission trouvée",
+            "noMatchingPermissionsTitle": "Aucune permission correspondante",
+            "noMatchingPermissions": "Essayez d'ajuster votre recherche.",
+            "noPermissionsDescription": "Ce module ne possède aucune permission au niveau de l'espace de travail.",
+            "keyDisplayLabel": "Clé : {{key}}",
+            "permissionInfoAriaLabel": "Voir les détails pour {{permission}}",
+            "permissionDetailsTooltip": "Détails de la permission",
+            "permissionKeyLabel": "Clé de permission",
+            "permissionCodeLabel": "Code de permission",
+            "resourcesLabel": "Ressources requises",
+            "noRequiredResources": "Aucune ressource requise.",
+            "constraintsTitle": "Contraintes",
+            "noConstraintsTitle": "Aucune contrainte",
+            "noConstraintsDescription": "Ce module ne définit aucune contrainte.",
+            "limitDisplay": "Limite : {{limit}}",
+            "constraintInfoAriaLabel": "Voir les détails pour {{constraint}}",
+            "constraintDetailsTooltip": "Détails de la contrainte",
+            "constraintKeyLabel": "Clé de contrainte",
+            "constraintCodeLabel": "Code de contrainte",
+            "activeLimitLabel": "Limite active",
+            "noLimit": "Illimité",
+            "copyKeyAriaLabel": "Copier la clé",
+            "copyKeyTooltip": "Copier la clé",
+            "keyCopied": "Clé copiée.",
+            "keyCopyFailed": "Échec de la copie de la clé.",
+            "copyCodeAriaLabel": "Copier le code",
+            "copyCodeTooltip": "Copier le code",
+            "codeCopied": "Code copié.",
+            "codeCopyFailed": "Échec de la copie du code.",
+            "permissionPoliciesAriaLabel": "Voir les politiques avec {{permission}}",
+            "permissionPoliciesTooltip": "Politiques"
+        }
+    },
+    "users": {
+        "loading": "Chargement...",
+        "errors": {
+            "user-not-found": "L'utilisateur est introuvable.",
+            "user-already-exists": "Cet utilisateur existe déjà."
+        },
+        "list": {
+            "searchLabel": "Rechercher des utilisateurs",
+            "searchByLabel": "Rechercher par",
+            "searchBy": {
+                "name": "Nom",
+                "email": "E-mail"
+            },
+            "statusLabel": "Statut",
+            "status": {
+                "all": "Tous les utilisateurs",
+                "disabled": "Désactivés"
+            },
+            "orderLabel": "Ordre de tri",
+            "order": {
+                "newest": "Plus récents d'abord",
+                "oldest": "Plus anciens d'abord",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "empty": "Aucun utilisateur trouvé",
+            "addedOn": "Ajouté le {{date, datetime}}",
+            "disabledOn": "Désactivé le {{date, datetime}}"
+        },
+        "invite": {
+            "button": "Inviter un utilisateur",
+            "title": "Inviter un utilisateur",
+            "submit": "Envoyer l'invitation",
+            "activeForLabel": "Validité (minutes, de 15 à 2880)",
+            "sent": "Invitation envoyée à {{email}}.",
+            "namePlaceholder": "p. ex. Marie Dupont",
+            "emailPlaceholder": "nom@exemple.com",
+            "activeForPlaceholder": "p. ex. 1440"
+        },
+        "invites": {
+            "tab": "Invitations",
+            "searchLabel": "Rechercher par e-mail",
+            "empty": "Aucune invitation trouvée",
+            "revoke": "Révoquer",
+            "revoked": "Invitation révoquée.",
+            "confirmTitle": "Révoquer l'invitation ?",
+            "confirmBody": "L'invitation envoyée à {{email}} ne fonctionnera plus."
+        },
+        "detail": {
+            "date": "{{date, datetime}}",
+            "createdLabel": "Compte créé",
+            "statusActive": "Actif",
+            "statusDisabled": "Désactivé",
+            "enable": "Activer",
+            "disable": "Désactiver",
+            "remove": "Retirer",
+            "enabledSuccess": "Utilisateur activé.",
+            "disabledSuccess": "Utilisateur désactivé.",
+            "removedSuccess": "Utilisateur retiré de l'espace de travail.",
+            "confirmTitle": "Retirer l'utilisateur ?",
+            "confirmBody": "{{name}} perdra l'accès à cet espace de travail.",
+            "paneTitle": "Détails de l’utilisateur"
+        }
+    },
+    "userGroups": {
+        "fields": {
+            "description": "Description (facultative)",
+            "descriptionPlaceholder": "À quoi cela sert-il ?",
+            "namePlaceholder": "p. ex. Équipe d'assistance"
+        },
+        "create": {
+            "button": "Nouveau groupe",
+            "title": "Nouveau groupe d'utilisateurs",
+            "submit": "Créer",
+            "success": "Groupe d'utilisateurs créé."
+        },
+        "list": {
+            "searchLabel": "Rechercher des groupes",
+            "empty": "Aucun groupe d'utilisateurs trouvé"
+        },
+        "detail": {
+            "summary": "Membres : {{members, number}} · Rôles : {{roles, number}}"
+        },
+        "edit": {
+            "button": "Modifier",
+            "title": "Modifier le groupe d'utilisateurs",
+            "success": "Groupe d'utilisateurs mis à jour."
+        },
+        "delete": {
+            "button": "Supprimer",
+            "success": "Groupe d'utilisateurs supprimé.",
+            "confirmTitle": "Supprimer le groupe ?",
+            "confirmBody": "{{name}} sera supprimé. Ses membres perdront les accès accordés par ses rôles."
+        },
+        "members": {
+            "tab": "Membres",
+            "add": "Ajouter un membre",
+            "submit": "Ajouter",
+            "added": "Membre ajouté.",
+            "removed": "Membre retiré.",
+            "search": "Rechercher des membres",
+            "empty": "Aucun membre trouvé",
+            "confirmTitle": "Retirer le membre ?",
+            "confirmBody": "{{name}} sera retiré de ce groupe."
+        },
+        "roles": {
+            "assign": "Attribuer un rôle",
+            "submit": "Attribuer",
+            "assigned": "Rôle attribué.",
+            "updated": "Rôle mis à jour.",
+            "removed": "Rôle retiré.",
+            "search": "Rechercher des rôles",
+            "none": "Aucun rôle trouvé",
+            "confirmTitle": "Retirer le rôle ?",
+            "confirmBody": "{{name}} sera retiré de ce groupe."
+        }
+    },
+    "roles": {
+        "namePlaceholder": "p. ex. Éditeur de contenu",
+        "summary": "Politiques : {{policies, number}}",
+        "create": {
+            "button": "Nouveau rôle",
+            "title": "Nouveau rôle",
+            "success": "Rôle créé."
+        },
+        "edit": {
+            "title": "Modifier le rôle"
+        },
+        "delete": {
+            "success": "Rôle supprimé.",
+            "confirmTitle": "Supprimer le rôle ?",
+            "confirmBody": "{{name}} sera supprimé. Les groupes qui l'ont perdront les accès qu'il accordait."
+        },
+        "policies": {
+            "assign": "Attribuer une politique",
+            "assigned": "Politique attribuée.",
+            "updated": "Politique mise à jour.",
+            "removed": "Politique retirée.",
+            "search": "Rechercher des politiques",
+            "none": "Aucune politique trouvée",
+            "confirmTitle": "Retirer la politique ?",
+            "confirmBody": "{{name}} sera retirée de ce rôle."
+        }
+    },
+    "policies": {
+        "namePlaceholder": "p. ex. Gérer les utilisateurs",
+        "summary": "Autorisations : {{permissions, number}}",
+        "create": {
+            "button": "Nouvelle politique",
+            "title": "Nouvelle politique",
+            "success": "Politique créée."
+        },
+        "edit": {
+            "title": "Modifier la politique"
+        },
+        "delete": {
+            "success": "Politique supprimée.",
+            "confirmTitle": "Supprimer la politique ?",
+            "confirmBody": "{{name}} sera supprimée. Les rôles qui l'ont perdront les autorisations qu'elle accordait."
+        },
+        "effect": {
+            "allow": "Autoriser",
+            "deny": "Refuser"
+        },
+        "permissions": {
+            "title": "Autorisations",
+            "assign": "Attribuer une autorisation",
+            "assigned": "Autorisation attribuée.",
+            "updated": "Autorisation mise à jour.",
+            "removed": "Autorisation retirée.",
+            "search": "Rechercher des autorisations",
+            "none": "Aucune autorisation trouvée",
+            "noModules": "Aucun module trouvé",
+            "effect": "Effet",
+            "module": "Module",
+            "confirmTitle": "Retirer l'autorisation ?",
+            "confirmBody": "{{name}} et ses règles seront retirées de cette politique."
+        },
+        "rules": {
+            "title": "Règles",
+            "add": "Ajouter une règle",
+            "added": "Règle ajoutée.",
+            "removed": "Règle retirée.",
+            "none": "Aucune règle pour le moment",
+            "notNeeded": "Cette autorisation n'accepte aucune règle.",
+            "unavailable": "Impossible d'ajouter des règles : cette autorisation ne figure dans aucun module de l'espace de travail.",
+            "confirmTitle": "Retirer la règle ?",
+            "confirmBody": "Cette règle sera retirée de l'autorisation."
+        },
+        "identifiers": {
+            "email": {
+                "label": "E-mail",
+                "placeholder": "p. ex. utilisateur@exemple.com"
+            },
+            "userGroupName": {
+                "label": "Groupe d'utilisateurs"
+            },
+            "roleName": {
+                "label": "Rôle"
+            },
+            "policyName": {
+                "label": "Politique"
+            },
+            "permissionKey": {
+                "label": "Autorisation",
+                "placeholder": "Clé d'autorisation"
+            }
+        },
+        "assign": {
+            "permission": "Autorisation",
+            "access": "Accès",
+            "next": "Suivant",
+            "selected": "Autorisation sélectionnée"
+        },
+        "usage": {
+            "title": "Politiques avec cette autorisation",
+            "none": "Aucune politique trouvée"
+        }
+    },
+    "pane": {
+        "close": "Fermer",
+        "notFound": "Introuvable"
+    },
+    "home": {
+        "greeting": "Ravi de vous revoir, {{name}}",
+        "greetingNoName": "Ravi de vous revoir",
+        "workspaces": {
+            "title": "Vos espaces de travail",
+            "search": "Rechercher des espaces de travail",
+            "loading": "Chargement des espaces de travail...",
+            "empty": "Aucun espace de travail pour le moment",
+            "noResults": "Aucun espace de travail trouvé",
+            "orderLabel": "Ordre de tri",
+            "order": {
+                "newest": "Plus récents",
+                "oldest": "Plus anciens",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "createdOn": "Créé le {{date, datetime}}"
+        }
+    }
+}

@@ -1,0 +1,414 @@
+{
+    "user-info": "User Info",
+    "appName": "Adgytec IAM",
+    "retry": "Retry",
+    "nav": {
+        "primaryAriaLabel": "Primary",
+        "sections": {
+            "general": "General",
+            "platform": "Platform",
+            "workspaces": "Workspaces"
+        },
+        "items": {
+            "home": "Home",
+            "invites": "Invites"
+        },
+        "openMenuAriaLabel": "Open navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Open settings",
+        "settingsTooltip": "Settings",
+        "accountMenuAriaLabel": "Account menu",
+        "accountProfile": "Account profile"
+    },
+    "routes": {
+        "titles": {
+            "home": "Adgytec IAM: Home",
+            "invites": "Adgytec IAM: Invitations",
+            "workspace": "Adgytec IAM: Workspace",
+            "users": "Adgytec IAM: Users",
+            "userInvites": "Adgytec IAM: User invitations",
+            "userDetail": "Adgytec IAM: User",
+            "userGroups": "Adgytec IAM: User groups",
+            "userGroup": "Adgytec IAM: User group",
+            "roles": "Adgytec IAM: Roles",
+            "role": "Adgytec IAM: Role",
+            "policies": "Adgytec IAM: Policies",
+            "policy": "Adgytec IAM: Policy"
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentication required",
+        "heading": "Sign in to Adgytec IAM",
+        "description": "Sign in with your Adgytec account to manage identity, roles, and access settings.",
+        "highlights": {
+            "identity": "Unified sign-in powered by Adgytec Accounts",
+            "access": "Manage roles, policies, and access controls",
+            "preferences": "Synced theme and language preferences across apps"
+        },
+        "actionNote": "You will be redirected to secure sign-in.",
+        "signIn": "Sign in"
+    },
+    "invites": {
+        "title": "Invitations",
+        "description": "Review and accept workspace invitations sent to your account.",
+        "loading": "Loading invitations...",
+        "emptyTitle": "No invitations",
+        "emptyDescription": "You have no workspace invitations at the moment.",
+        "accept": "Accept",
+        "open": "Open",
+        "expired": "Expired",
+        "acceptedSuccess": "Joined {{workspace}}.",
+        "order": {
+            "label": "Sort order",
+            "newest": "Newest first",
+            "oldest": "Oldest first"
+        },
+        "meta": {
+            "accepted": "Invited by {{inviter}} · Accepted {{date, datetime}}",
+            "expires": "Invited by {{inviter}} · Expires {{date, datetime}}",
+            "expired": "Invited by {{inviter}} · Expired {{date, datetime}}"
+        }
+    },
+    "workspaces": {
+        "subtitle": "Manage workspace details and enabled modules.",
+        "loading": "Loading workspace...",
+        "errors": {
+            "workspace-not-found": "The requested workspace was not found.",
+            "module-not-found": "The requested module was not found."
+        },
+        "details": {
+            "title": "Details",
+            "overview": "Overview",
+            "overviewSubtitle": "Workspace profile, cover image, and resource counts.",
+            "noDescription": "No description provided.",
+            "createdLabel": "Created",
+            "createdAt": "Created {{date, datetime}}",
+            "metricsAriaLabel": "Workspace resources",
+            "users": "Users",
+            "groups": "User groups",
+            "roles": "Roles",
+            "policies": "Policies",
+            "count": "{{value, number}}"
+        },
+        "edit": {
+            "button": "Edit details",
+            "title": "Edit workspace",
+            "subtitle": "Update workspace name and description.",
+            "nameLabel": "Name",
+            "descriptionLabel": "Description",
+            "saved": "Workspace details updated.",
+            "namePlaceholder": "Enter workspace name",
+            "descriptionPlaceholder": "Describe this workspace"
+        },
+        "cover": {
+            "button": "Update cover",
+            "title": "Cover image",
+            "description": "Choose an image up to 10 MB to display as the workspace cover.",
+            "chooseButton": "Choose image",
+            "changeButton": "Change image",
+            "uploadButton": "Upload",
+            "clearButton": "Clear",
+            "uploading": "Uploading cover image",
+            "uploadSuccess": "Workspace cover updated.",
+            "invalidFileType": "Please select an image file."
+        },
+        "root": {
+            "title": "Root administrator",
+            "subtitle": "Primary administrator for this workspace."
+        },
+        "modules": {
+            "title": "Modules",
+            "enabled": "Enabled modules",
+            "enabledSubtitle": "Select a module to inspect its permissions and constraints.",
+            "emptyTitle": "No enabled modules",
+            "emptyDescription": "This workspace does not have any modules enabled yet.",
+            "inspect": "Inspect",
+            "moduleId": "Module ID",
+            "sectionsAriaLabel": "Module sections",
+            "orderLabel": "Sort order",
+            "order": {
+                "desc": "Newest first",
+                "asc": "Oldest first",
+                "keyDesc": "Permission key (Z–A)",
+                "keyAsc": "Permission key (A–Z)"
+            },
+            "permissionsTitle": "Permissions",
+            "searchPermissions": "Search permissions",
+            "searchPlaceholder": "Search by permission key",
+            "clearSearch": "Clear search",
+            "noPermissionsTitle": "No permissions found",
+            "noMatchingPermissionsTitle": "No matching permissions",
+            "noMatchingPermissions": "Try adjusting your search query.",
+            "noPermissionsDescription": "This module has no workspace-scoped permissions.",
+            "keyDisplayLabel": "Key: {{key}}",
+            "permissionInfoAriaLabel": "View details for {{permission}}",
+            "permissionDetailsTooltip": "Permission details",
+            "permissionKeyLabel": "Permission key",
+            "permissionCodeLabel": "Permission code",
+            "resourcesLabel": "Required resources",
+            "noRequiredResources": "No required resources.",
+            "constraintsTitle": "Constraints",
+            "noConstraintsTitle": "No constraints",
+            "noConstraintsDescription": "This module does not define any constraints.",
+            "limitDisplay": "Limit: {{limit}}",
+            "constraintInfoAriaLabel": "View details for {{constraint}}",
+            "constraintDetailsTooltip": "Constraint details",
+            "constraintKeyLabel": "Constraint key",
+            "constraintCodeLabel": "Constraint code",
+            "activeLimitLabel": "Active limit",
+            "noLimit": "Unlimited",
+            "copyKeyAriaLabel": "Copy key",
+            "copyKeyTooltip": "Copy key",
+            "keyCopied": "Key copied.",
+            "keyCopyFailed": "Failed to copy key.",
+            "copyCodeAriaLabel": "Copy code",
+            "copyCodeTooltip": "Copy code",
+            "codeCopied": "Code copied.",
+            "codeCopyFailed": "Failed to copy code.",
+            "permissionPoliciesAriaLabel": "View policies with {{permission}}",
+            "permissionPoliciesTooltip": "Policies"
+        }
+    },
+    "users": {
+        "loading": "Loading...",
+        "errors": {
+            "user-not-found": "The user was not found.",
+            "user-already-exists": "This user already exists."
+        },
+        "list": {
+            "searchLabel": "Search users",
+            "searchByLabel": "Search by",
+            "searchBy": {
+                "name": "Name",
+                "email": "E-mail"
+            },
+            "statusLabel": "Status",
+            "status": {
+                "all": "All users",
+                "disabled": "Disabled"
+            },
+            "orderLabel": "Sort order",
+            "order": {
+                "newest": "Newest first",
+                "oldest": "Oldest first",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "empty": "No users found",
+            "addedOn": "Added {{date, datetime}}",
+            "disabledOn": "Disabled {{date, datetime}}"
+        },
+        "invite": {
+            "button": "Invite user",
+            "title": "Invite user",
+            "submit": "Send invitation",
+            "activeForLabel": "Valid for (minutes, 15 to 2880)",
+            "sent": "Invitation sent to {{email}}.",
+            "namePlaceholder": "e.g. Jane Doe",
+            "emailPlaceholder": "name@example.com",
+            "activeForPlaceholder": "e.g. 1440"
+        },
+        "invites": {
+            "tab": "Invitations",
+            "searchLabel": "Search by e-mail",
+            "empty": "No invitations found",
+            "revoke": "Revoke",
+            "revoked": "Invitation revoked.",
+            "confirmTitle": "Revoke invitation?",
+            "confirmBody": "The invitation sent to {{email}} will no longer work."
+        },
+        "detail": {
+            "date": "{{date, datetime}}",
+            "createdLabel": "Account created",
+            "statusActive": "Active",
+            "statusDisabled": "Disabled",
+            "enable": "Enable",
+            "disable": "Disable",
+            "remove": "Remove",
+            "enabledSuccess": "User enabled.",
+            "disabledSuccess": "User disabled.",
+            "removedSuccess": "User removed from the workspace.",
+            "confirmTitle": "Remove user?",
+            "confirmBody": "{{name}} will lose access to this workspace.",
+            "paneTitle": "User details"
+        }
+    },
+    "userGroups": {
+        "fields": {
+            "description": "Description (optional)",
+            "descriptionPlaceholder": "What is this for?",
+            "namePlaceholder": "e.g. Support team"
+        },
+        "create": {
+            "button": "New group",
+            "title": "New user group",
+            "submit": "Create",
+            "success": "User group created."
+        },
+        "list": {
+            "searchLabel": "Search user groups",
+            "empty": "No user groups found"
+        },
+        "detail": {
+            "summary": "Members: {{members, number}} · Roles: {{roles, number}}"
+        },
+        "edit": {
+            "button": "Edit",
+            "title": "Edit user group",
+            "success": "User group updated."
+        },
+        "delete": {
+            "button": "Delete",
+            "success": "User group deleted.",
+            "confirmTitle": "Delete group?",
+            "confirmBody": "{{name}} will be deleted. Its members lose the access its roles gave them."
+        },
+        "members": {
+            "tab": "Members",
+            "add": "Add member",
+            "submit": "Add",
+            "added": "Member added.",
+            "removed": "Member removed.",
+            "search": "Search members",
+            "empty": "No members found",
+            "confirmTitle": "Remove member?",
+            "confirmBody": "{{name}} will be removed from this group."
+        },
+        "roles": {
+            "assign": "Assign role",
+            "submit": "Assign",
+            "assigned": "Role assigned.",
+            "updated": "Role updated.",
+            "removed": "Role removed.",
+            "search": "Search roles",
+            "none": "No roles found",
+            "confirmTitle": "Remove role?",
+            "confirmBody": "{{name}} will be removed from this group."
+        }
+    },
+    "roles": {
+        "namePlaceholder": "e.g. Content editor",
+        "summary": "Policies: {{policies, number}}",
+        "create": {
+            "button": "New role",
+            "title": "New role",
+            "success": "Role created."
+        },
+        "edit": {
+            "title": "Edit role"
+        },
+        "delete": {
+            "success": "Role deleted.",
+            "confirmTitle": "Delete role?",
+            "confirmBody": "{{name}} will be deleted. User groups that have it lose the access it gave them."
+        },
+        "policies": {
+            "assign": "Assign policy",
+            "assigned": "Policy assigned.",
+            "updated": "Policy updated.",
+            "removed": "Policy removed.",
+            "search": "Search policies",
+            "none": "No policies found",
+            "confirmTitle": "Remove policy?",
+            "confirmBody": "{{name}} will be removed from this role."
+        }
+    },
+    "policies": {
+        "namePlaceholder": "e.g. Manage users",
+        "summary": "Permissions: {{permissions, number}}",
+        "create": {
+            "button": "New policy",
+            "title": "New policy",
+            "success": "Policy created."
+        },
+        "edit": {
+            "title": "Edit policy"
+        },
+        "delete": {
+            "success": "Policy deleted.",
+            "confirmTitle": "Delete policy?",
+            "confirmBody": "{{name}} will be deleted. Roles that have it lose the permissions it gave them."
+        },
+        "effect": {
+            "allow": "Allow",
+            "deny": "Deny"
+        },
+        "permissions": {
+            "title": "Permissions",
+            "assign": "Assign permission",
+            "assigned": "Permission assigned.",
+            "updated": "Permission updated.",
+            "removed": "Permission removed.",
+            "search": "Search permissions",
+            "none": "No permissions found",
+            "noModules": "No modules found",
+            "effect": "Effect",
+            "module": "Module",
+            "confirmTitle": "Remove permission?",
+            "confirmBody": "{{name}} and its rules will be removed from this policy."
+        },
+        "rules": {
+            "title": "Rules",
+            "add": "Add rule",
+            "added": "Rule added.",
+            "removed": "Rule removed.",
+            "none": "No rules yet",
+            "notNeeded": "This permission takes no rules.",
+            "unavailable": "Rules cannot be added: this permission is not in any module of the workspace.",
+            "confirmTitle": "Remove rule?",
+            "confirmBody": "This rule will be removed from the permission."
+        },
+        "identifiers": {
+            "email": {
+                "label": "Email",
+                "placeholder": "e.g. user@example.com"
+            },
+            "userGroupName": {
+                "label": "User group"
+            },
+            "roleName": {
+                "label": "Role"
+            },
+            "policyName": {
+                "label": "Policy"
+            },
+            "permissionKey": {
+                "label": "Permission",
+                "placeholder": "Permission key"
+            }
+        },
+        "assign": {
+            "permission": "Permission",
+            "access": "Access",
+            "next": "Next",
+            "selected": "Selected permission"
+        },
+        "usage": {
+            "title": "Policies with this permission",
+            "none": "No policies found"
+        }
+    },
+    "pane": {
+        "close": "Close",
+        "notFound": "Not found"
+    },
+    "home": {
+        "greeting": "Welcome back, {{name}}",
+        "greetingNoName": "Welcome back",
+        "workspaces": {
+            "title": "Your workspaces",
+            "search": "Search workspaces",
+            "loading": "Loading workspaces...",
+            "empty": "No workspaces yet",
+            "noResults": "No workspaces found",
+            "orderLabel": "Sort order",
+            "order": {
+                "newest": "Newest first",
+                "oldest": "Oldest first",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "createdOn": "Created {{date, datetime}}"
+        }
+    }
+}
