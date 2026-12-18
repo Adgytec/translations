@@ -632,6 +632,10 @@ export interface I18nResources {
                 enabledSubtitle: string;
                 emptyTitle: string;
                 emptyDescription: string;
+                platformTitle: string;
+                platformSubtitle: string;
+                platformEmptyTitle: string;
+                platformEmptyDescription: string;
                 inspect: string;
                 moduleId: string;
                 sectionsAriaLabel: string;
