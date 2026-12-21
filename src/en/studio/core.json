@@ -151,7 +151,6 @@
             "image": "Images",
             "video": "Videos",
             "files": "Documents and other files",
-            "any": "Any file",
             "other": "Other: {{types}}",
             "button": "Add types",
             "title": "Add allowed types",
@@ -159,8 +158,7 @@
             "success": "Allowed types updated.",
             "imageHint": "All image formats",
             "videoHint": "All video formats",
-            "filesHint": "Documents, audio, fonts and text",
-            "anyHint": "Everything, including the types above"
+            "filesHint": "Documents, audio, fonts and text"
         }
     }
 }

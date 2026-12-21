@@ -1527,7 +1527,6 @@ export interface I18nResources {
                 image: string;
                 video: string;
                 files: string;
-                any: string;
                 other: string;
                 button: string;
                 title: string;
@@ -1536,7 +1535,6 @@ export interface I18nResources {
                 imageHint: string;
                 videoHint: string;
                 filesHint: string;
-                anyHint: string;
             };
         };
     };
