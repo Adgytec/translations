@@ -22,7 +22,8 @@
     "routes": {
         "titles": {
             "home": "Adgytec Studio : Accueil",
-            "spaces": "Adgytec Studio : Espaces"
+            "spaces": "Adgytec Studio : Espaces",
+            "space": "Adgytec Studio : Espace"
         }
     },
     "requireAuth": {
@@ -57,6 +58,51 @@
         }
     },
     "spaces": {
-        "title": "Espaces"
+        "title": "Espaces",
+        "loading": "Chargement des espaces...",
+        "list": {
+            "searchLabel": "Rechercher des espaces",
+            "empty": "Aucun espace pour le moment",
+            "noResults": "Aucun espace trouvé",
+            "orderLabel": "Ordre de tri",
+            "order": {
+                "newest": "Plus récents",
+                "oldest": "Plus anciens",
+                "az": "A–Z",
+                "za": "Z–A"
+            }
+        },
+        "create": {
+            "button": "Nouvel espace",
+            "title": "Nouvel espace",
+            "submit": "Créer",
+            "success": "Espace créé."
+        },
+        "edit": {
+            "button": "Modifier",
+            "title": "Modifier l’espace",
+            "success": "Espace mis à jour."
+        },
+        "delete": {
+            "button": "Supprimer",
+            "heading": "Supprimer l’espace ?",
+            "body": "{{name}} sera supprimé. Cette action est irréversible.",
+            "confirm": "Supprimer",
+            "success": "Espace supprimé."
+        },
+        "fields": {
+            "namePlaceholder": "p. ex. Site marketing",
+            "description": "Description (facultatif)",
+            "descriptionPlaceholder": "À quoi sert cet espace ?"
+        },
+        "detail": {
+            "loading": "Chargement de l’espace...",
+            "createdOn": "Créé le {{date, datetime}}",
+            "noDescription": "Aucune description"
+        }
+    },
+    "pane": {
+        "close": "Fermer",
+        "notFound": "Introuvable"
     }
 }

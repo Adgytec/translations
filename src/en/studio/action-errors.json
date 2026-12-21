@@ -1,0 +1,7 @@
+{
+    "name-already-exists": "A space with this name already exists.",
+    "space-not-found": "The space was not found.",
+    "space-not-empty": "The space still has content. Remove its collections and forms first.",
+    "invalid-space-kind": "This kind of space is not supported.",
+    "limit": "This workspace has reached its limit ({{limit}})."
+}

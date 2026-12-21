@@ -22,7 +22,8 @@
     "routes": {
         "titles": {
             "home": "Adgytec Studio: Home",
-            "spaces": "Adgytec Studio: Spaces"
+            "spaces": "Adgytec Studio: Spaces",
+            "space": "Adgytec Studio: Space"
         }
     },
     "requireAuth": {
@@ -57,6 +58,51 @@
         }
     },
     "spaces": {
-        "title": "Spaces"
+        "title": "Spaces",
+        "loading": "Loading spaces...",
+        "list": {
+            "searchLabel": "Search spaces",
+            "empty": "No spaces yet",
+            "noResults": "No spaces found",
+            "orderLabel": "Sort order",
+            "order": {
+                "newest": "Newest first",
+                "oldest": "Oldest first",
+                "az": "A–Z",
+                "za": "Z–A"
+            }
+        },
+        "create": {
+            "button": "New space",
+            "title": "New space",
+            "submit": "Create",
+            "success": "Space created."
+        },
+        "edit": {
+            "button": "Edit",
+            "title": "Edit space",
+            "success": "Space updated."
+        },
+        "delete": {
+            "button": "Delete",
+            "heading": "Delete space?",
+            "body": "{{name}} will be deleted. This cannot be undone.",
+            "confirm": "Delete",
+            "success": "Space deleted."
+        },
+        "fields": {
+            "namePlaceholder": "e.g. Marketing site",
+            "description": "Description (optional)",
+            "descriptionPlaceholder": "What is this space for?"
+        },
+        "detail": {
+            "loading": "Loading space...",
+            "createdOn": "Created {{date, datetime}}",
+            "noDescription": "No description"
+        }
+    },
+    "pane": {
+        "close": "Close",
+        "notFound": "Not found"
     }
 }

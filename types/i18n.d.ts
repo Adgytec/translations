@@ -1361,6 +1361,13 @@ export interface I18nResources {
             nameDesc: string;
         };
     };
+    "studio/action-errors": {
+        "name-already-exists": string;
+        "space-not-found": string;
+        "space-not-empty": string;
+        "invalid-space-kind": string;
+        limit: string;
+    };
     "studio/core": {
         appName: string;
         "user-info": string;
@@ -1386,6 +1393,7 @@ export interface I18nResources {
             titles: {
                 home: string;
                 spaces: string;
+                space: string;
             };
         };
         requireAuth: {
@@ -1421,6 +1429,51 @@ export interface I18nResources {
         };
         spaces: {
             title: string;
+            loading: string;
+            list: {
+                searchLabel: string;
+                empty: string;
+                noResults: string;
+                orderLabel: string;
+                order: {
+                    newest: string;
+                    oldest: string;
+                    az: string;
+                    za: string;
+                };
+            };
+            create: {
+                button: string;
+                title: string;
+                submit: string;
+                success: string;
+            };
+            edit: {
+                button: string;
+                title: string;
+                success: string;
+            };
+            delete: {
+                button: string;
+                heading: string;
+                body: string;
+                confirm: string;
+                success: string;
+            };
+            fields: {
+                namePlaceholder: string;
+                description: string;
+                descriptionPlaceholder: string;
+            };
+            detail: {
+                loading: string;
+                createdOn: string;
+                noDescription: string;
+            };
+        };
+        pane: {
+            close: string;
+            notFound: string;
         };
     };
 }
