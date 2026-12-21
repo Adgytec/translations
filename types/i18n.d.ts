@@ -1369,6 +1369,10 @@ export interface I18nResources {
         "space-not-empty": string;
         "invalid-space-kind": string;
         limit: string;
+        "collection-not-found": string;
+        "allowed-types-not-extended": string;
+        "item-type-not-allowed": string;
+        "collection-item-not-found": string;
     };
     "studio/core": {
         appName: string;
@@ -1396,6 +1400,7 @@ export interface I18nResources {
                 home: string;
                 spaces: string;
                 space: string;
+                collection: string;
             };
         };
         requireAuth: {
@@ -1464,6 +1469,7 @@ export interface I18nResources {
                 loading: string;
                 createdOn: string;
                 noDescription: string;
+                back: string;
             };
         };
         pane: {
@@ -1477,6 +1483,56 @@ export interface I18nResources {
                 oldest: string;
                 az: string;
                 za: string;
+            };
+        };
+        collections: {
+            title: string;
+            loading: string;
+            list: {
+                searchLabel: string;
+                empty: string;
+                noResults: string;
+            };
+            create: {
+                button: string;
+                title: string;
+                submit: string;
+                success: string;
+            };
+            edit: {
+                button: string;
+                title: string;
+                success: string;
+            };
+            delete: {
+                button: string;
+                heading: string;
+                body: string;
+                confirm: string;
+                success: string;
+            };
+            fields: {
+                namePlaceholder: string;
+                description: string;
+                descriptionPlaceholder: string;
+            };
+            detail: {
+                loading: string;
+                noDescription: string;
+                allowedTypes: string;
+            };
+            allowedTypes: {
+                label: string;
+                hint: string;
+                image: string;
+                video: string;
+                files: string;
+                any: string;
+                other: string;
+                button: string;
+                title: string;
+                submit: string;
+                success: string;
             };
         };
     };

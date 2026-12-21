@@ -23,7 +23,8 @@
         "titles": {
             "home": "Adgytec Studio: Home",
             "spaces": "Adgytec Studio: Spaces",
-            "space": "Adgytec Studio: Space"
+            "space": "Adgytec Studio: Space",
+            "collection": "Adgytec Studio: Collection"
         }
     },
     "requireAuth": {
@@ -91,7 +92,8 @@
         "detail": {
             "loading": "Loading space...",
             "createdOn": "Created {{date, datetime}}",
-            "noDescription": "No description"
+            "noDescription": "No description",
+            "back": "Back to spaces"
         }
     },
     "pane": {
@@ -105,6 +107,56 @@
             "oldest": "Oldest first",
             "az": "A–Z",
             "za": "Z–A"
+        }
+    },
+    "collections": {
+        "title": "Collections",
+        "loading": "Loading collections...",
+        "list": {
+            "searchLabel": "Search collections",
+            "empty": "No collections yet",
+            "noResults": "No collections found"
+        },
+        "create": {
+            "button": "New collection",
+            "title": "New collection",
+            "submit": "Create",
+            "success": "Collection created."
+        },
+        "edit": {
+            "button": "Edit",
+            "title": "Edit collection",
+            "success": "Collection updated."
+        },
+        "delete": {
+            "button": "Delete",
+            "heading": "Delete collection?",
+            "body": "{{name}} and its items will be deleted. This cannot be undone.",
+            "confirm": "Delete",
+            "success": "Collection deleted."
+        },
+        "fields": {
+            "namePlaceholder": "e.g. Product photos",
+            "description": "Description (optional)",
+            "descriptionPlaceholder": "What is kept in this collection?"
+        },
+        "detail": {
+            "loading": "Loading collection...",
+            "noDescription": "No description",
+            "allowedTypes": "Allowed types"
+        },
+        "allowedTypes": {
+            "label": "Allowed types",
+            "hint": "Types can only be added later, never removed.",
+            "image": "Images",
+            "video": "Videos",
+            "files": "Documents and other files",
+            "any": "Any file",
+            "other": "Other: {{types}}",
+            "button": "Add types",
+            "title": "Add allowed types",
+            "submit": "Save",
+            "success": "Allowed types updated."
         }
     }
 }

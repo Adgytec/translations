@@ -23,7 +23,8 @@
         "titles": {
             "home": "Adgytec Studio : Accueil",
             "spaces": "Adgytec Studio : Espaces",
-            "space": "Adgytec Studio : Espace"
+            "space": "Adgytec Studio : Espace",
+            "collection": "Adgytec Studio : Collection"
         }
     },
     "requireAuth": {
@@ -91,7 +92,8 @@
         "detail": {
             "loading": "Chargement de l’espace...",
             "createdOn": "Créé le {{date, datetime}}",
-            "noDescription": "Aucune description"
+            "noDescription": "Aucune description",
+            "back": "Retour aux espaces"
         }
     },
     "pane": {
@@ -105,6 +107,56 @@
             "oldest": "Plus anciens",
             "az": "A–Z",
             "za": "Z–A"
+        }
+    },
+    "collections": {
+        "title": "Collections",
+        "loading": "Chargement des collections...",
+        "list": {
+            "searchLabel": "Rechercher des collections",
+            "empty": "Aucune collection pour le moment",
+            "noResults": "Aucune collection trouvée"
+        },
+        "create": {
+            "button": "Nouvelle collection",
+            "title": "Nouvelle collection",
+            "submit": "Créer",
+            "success": "Collection créée."
+        },
+        "edit": {
+            "button": "Modifier",
+            "title": "Modifier la collection",
+            "success": "Collection mise à jour."
+        },
+        "delete": {
+            "button": "Supprimer",
+            "heading": "Supprimer la collection ?",
+            "body": "{{name}} et ses éléments seront supprimés. Cette action est irréversible.",
+            "confirm": "Supprimer",
+            "success": "Collection supprimée."
+        },
+        "fields": {
+            "namePlaceholder": "p. ex. Photos de produits",
+            "description": "Description (facultatif)",
+            "descriptionPlaceholder": "Que contient cette collection ?"
+        },
+        "detail": {
+            "loading": "Chargement de la collection...",
+            "noDescription": "Aucune description",
+            "allowedTypes": "Types autorisés"
+        },
+        "allowedTypes": {
+            "label": "Types autorisés",
+            "hint": "Des types pourront être ajoutés plus tard, jamais retirés.",
+            "image": "Images",
+            "video": "Vidéos",
+            "files": "Documents et autres fichiers",
+            "any": "Tout fichier",
+            "other": "Autres : {{types}}",
+            "button": "Ajouter des types",
+            "title": "Ajouter des types autorisés",
+            "submit": "Enregistrer",
+            "success": "Types autorisés mis à jour."
         }
     }
 }
