@@ -1533,6 +1533,10 @@ export interface I18nResources {
                 title: string;
                 submit: string;
                 success: string;
+                imageHint: string;
+                videoHint: string;
+                filesHint: string;
+                anyHint: string;
             };
         };
     };

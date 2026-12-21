@@ -156,7 +156,11 @@
             "button": "Add types",
             "title": "Add allowed types",
             "submit": "Save",
-            "success": "Allowed types updated."
+            "success": "Allowed types updated.",
+            "imageHint": "All image formats",
+            "videoHint": "All video formats",
+            "filesHint": "Documents, audio, fonts and text",
+            "anyHint": "Everything, including the types above"
         }
     }
 }
