@@ -389,6 +389,7 @@ export interface I18nResources {
         name: string;
         about: string;
         dob: string;
+        moreActions: string;
     };
     "common/permissions": {
         "invite-user": string;

@@ -5,5 +5,6 @@
     "signout": "Sign Out",
     "name": "Name",
     "about": "About",
-    "dob": "Date of Birth"
+    "dob": "Date of Birth",
+    "moreActions": "More actions"
 }
