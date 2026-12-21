@@ -1434,13 +1434,6 @@ export interface I18nResources {
                 searchLabel: string;
                 empty: string;
                 noResults: string;
-                orderLabel: string;
-                order: {
-                    newest: string;
-                    oldest: string;
-                    az: string;
-                    za: string;
-                };
             };
             create: {
                 button: string;
@@ -1474,6 +1467,15 @@ export interface I18nResources {
         pane: {
             close: string;
             notFound: string;
+        };
+        list: {
+            orderLabel: string;
+            order: {
+                newest: string;
+                oldest: string;
+                az: string;
+                za: string;
+            };
         };
     };
 }

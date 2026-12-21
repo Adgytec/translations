@@ -63,14 +63,7 @@
         "list": {
             "searchLabel": "Rechercher des espaces",
             "empty": "Aucun espace pour le moment",
-            "noResults": "Aucun espace trouvé",
-            "orderLabel": "Ordre de tri",
-            "order": {
-                "newest": "Plus récents",
-                "oldest": "Plus anciens",
-                "az": "A–Z",
-                "za": "Z–A"
-            }
+            "noResults": "Aucun espace trouvé"
         },
         "create": {
             "button": "Nouvel espace",
@@ -104,5 +97,14 @@
     "pane": {
         "close": "Fermer",
         "notFound": "Introuvable"
+    },
+    "list": {
+        "orderLabel": "Ordre de tri",
+        "order": {
+            "newest": "Plus récents",
+            "oldest": "Plus anciens",
+            "az": "A–Z",
+            "za": "Z–A"
+        }
     }
 }

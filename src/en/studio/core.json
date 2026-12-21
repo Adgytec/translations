@@ -63,14 +63,7 @@
         "list": {
             "searchLabel": "Search spaces",
             "empty": "No spaces yet",
-            "noResults": "No spaces found",
-            "orderLabel": "Sort order",
-            "order": {
-                "newest": "Newest first",
-                "oldest": "Oldest first",
-                "az": "A–Z",
-                "za": "Z–A"
-            }
+            "noResults": "No spaces found"
         },
         "create": {
             "button": "New space",
@@ -104,5 +97,14 @@
     "pane": {
         "close": "Close",
         "notFound": "Not found"
+    },
+    "list": {
+        "orderLabel": "Sort order",
+        "order": {
+            "newest": "Newest first",
+            "oldest": "Oldest first",
+            "az": "A–Z",
+            "za": "Z–A"
+        }
     }
 }
