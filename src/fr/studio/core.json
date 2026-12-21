@@ -1,0 +1,41 @@
+{
+    "appName": "Adgytec Studio",
+    "user-info": "Informations utilisateur",
+    "retry": "Réessayer",
+    "nav": {
+        "primaryAriaLabel": "Navigation principale",
+        "sections": {
+            "general": "Général"
+        },
+        "items": {
+            "home": "Accueil"
+        },
+        "openMenuAriaLabel": "Ouvrir la navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Ouvrir les paramètres",
+        "settingsTooltip": "Paramètres",
+        "accountMenuAriaLabel": "Menu du compte",
+        "accountProfile": "Profil du compte"
+    },
+    "routes": {
+        "titles": {
+            "home": "Adgytec Studio : Accueil"
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentification requise",
+        "heading": "Connectez-vous à Adgytec Studio",
+        "description": "Connectez-vous avec votre compte Adgytec pour gérer les espaces, les collections et les formulaires.",
+        "highlights": {
+            "identity": "Connexion unifiée propulsée par Comptes Adgytec",
+            "content": "Gérez les espaces, les collections et les formulaires",
+            "preferences": "Préférences de thème et de langue synchronisées entre les applications"
+        },
+        "actionNote": "Vous serez redirigé vers la connexion sécurisée.",
+        "signIn": "Se connecter"
+    },
+    "home": {
+        "greeting": "Ravi de vous revoir, {{name}}",
+        "greetingNoName": "Ravi de vous revoir"
+    }
+}

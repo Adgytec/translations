@@ -1361,4 +1361,45 @@ export interface I18nResources {
             nameDesc: string;
         };
     };
+    "studio/core": {
+        appName: string;
+        "user-info": string;
+        retry: string;
+        nav: {
+            primaryAriaLabel: string;
+            sections: {
+                general: string;
+            };
+            items: {
+                home: string;
+            };
+            openMenuAriaLabel: string;
+            menuTooltip: string;
+            openSettingsAriaLabel: string;
+            settingsTooltip: string;
+            accountMenuAriaLabel: string;
+            accountProfile: string;
+        };
+        routes: {
+            titles: {
+                home: string;
+            };
+        };
+        requireAuth: {
+            eyebrow: string;
+            heading: string;
+            description: string;
+            highlights: {
+                identity: string;
+                content: string;
+                preferences: string;
+            };
+            actionNote: string;
+            signIn: string;
+        };
+        home: {
+            greeting: string;
+            greetingNoName: string;
+        };
+    };
 }

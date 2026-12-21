@@ -1,0 +1,41 @@
+{
+    "appName": "Adgytec Studio",
+    "user-info": "User Info",
+    "retry": "Retry",
+    "nav": {
+        "primaryAriaLabel": "Primary",
+        "sections": {
+            "general": "General"
+        },
+        "items": {
+            "home": "Home"
+        },
+        "openMenuAriaLabel": "Open navigation",
+        "menuTooltip": "Menu",
+        "openSettingsAriaLabel": "Open settings",
+        "settingsTooltip": "Settings",
+        "accountMenuAriaLabel": "Account menu",
+        "accountProfile": "Account profile"
+    },
+    "routes": {
+        "titles": {
+            "home": "Adgytec Studio: Home"
+        }
+    },
+    "requireAuth": {
+        "eyebrow": "Authentication required",
+        "heading": "Sign in to Adgytec Studio",
+        "description": "Sign in with your Adgytec account to manage spaces, collections, and forms.",
+        "highlights": {
+            "identity": "Unified sign-in powered by Adgytec Accounts",
+            "content": "Manage spaces, collections, and forms",
+            "preferences": "Synced theme and language preferences across apps"
+        },
+        "actionNote": "You will be redirected to secure sign-in.",
+        "signIn": "Sign in"
+    },
+    "home": {
+        "greeting": "Welcome back, {{name}}",
+        "greetingNoName": "Welcome back"
+    }
+}
