@@ -5,10 +5,12 @@
     "nav": {
         "primaryAriaLabel": "Primary",
         "sections": {
-            "general": "General"
+            "general": "General",
+            "workspaces": "Workspaces"
         },
         "items": {
-            "home": "Home"
+            "home": "Home",
+            "spaces": "Spaces"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -19,7 +21,8 @@
     },
     "routes": {
         "titles": {
-            "home": "Adgytec Studio: Home"
+            "home": "Adgytec Studio: Home",
+            "spaces": "Adgytec Studio: Spaces"
         }
     },
     "requireAuth": {
@@ -36,6 +39,24 @@
     },
     "home": {
         "greeting": "Welcome back, {{name}}",
-        "greetingNoName": "Welcome back"
+        "greetingNoName": "Welcome back",
+        "workspaces": {
+            "title": "Your workspaces",
+            "search": "Search workspaces",
+            "loading": "Loading workspaces...",
+            "empty": "No workspaces yet",
+            "noResults": "No workspaces found",
+            "orderLabel": "Sort order",
+            "order": {
+                "newest": "Newest first",
+                "oldest": "Oldest first",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "createdOn": "Created {{date, datetime}}"
+        }
+    },
+    "spaces": {
+        "title": "Spaces"
     }
 }

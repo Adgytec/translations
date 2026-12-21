@@ -1369,9 +1369,11 @@ export interface I18nResources {
             primaryAriaLabel: string;
             sections: {
                 general: string;
+                workspaces: string;
             };
             items: {
                 home: string;
+                spaces: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1383,6 +1385,7 @@ export interface I18nResources {
         routes: {
             titles: {
                 home: string;
+                spaces: string;
             };
         };
         requireAuth: {
@@ -1400,6 +1403,24 @@ export interface I18nResources {
         home: {
             greeting: string;
             greetingNoName: string;
+            workspaces: {
+                title: string;
+                search: string;
+                loading: string;
+                empty: string;
+                noResults: string;
+                orderLabel: string;
+                order: {
+                    newest: string;
+                    oldest: string;
+                    az: string;
+                    za: string;
+                };
+                createdOn: string;
+            };
+        };
+        spaces: {
+            title: string;
         };
     };
 }

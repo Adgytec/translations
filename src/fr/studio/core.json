@@ -5,10 +5,12 @@
     "nav": {
         "primaryAriaLabel": "Navigation principale",
         "sections": {
-            "general": "Général"
+            "general": "Général",
+            "workspaces": "Espaces de travail"
         },
         "items": {
-            "home": "Accueil"
+            "home": "Accueil",
+            "spaces": "Espaces"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -19,7 +21,8 @@
     },
     "routes": {
         "titles": {
-            "home": "Adgytec Studio : Accueil"
+            "home": "Adgytec Studio : Accueil",
+            "spaces": "Adgytec Studio : Espaces"
         }
     },
     "requireAuth": {
@@ -36,6 +39,24 @@
     },
     "home": {
         "greeting": "Ravi de vous revoir, {{name}}",
-        "greetingNoName": "Ravi de vous revoir"
+        "greetingNoName": "Ravi de vous revoir",
+        "workspaces": {
+            "title": "Vos espaces de travail",
+            "search": "Rechercher des espaces de travail",
+            "loading": "Chargement des espaces de travail...",
+            "empty": "Aucun espace de travail pour le moment",
+            "noResults": "Aucun espace de travail trouvé",
+            "orderLabel": "Ordre de tri",
+            "order": {
+                "newest": "Plus récents",
+                "oldest": "Plus anciens",
+                "az": "A–Z",
+                "za": "Z–A"
+            },
+            "createdOn": "Créé le {{date, datetime}}"
+        }
+    },
+    "spaces": {
+        "title": "Espaces"
     }
 }
