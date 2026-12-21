@@ -1535,6 +1535,76 @@ export interface I18nResources {
                 imageHint: string;
                 videoHint: string;
                 filesHint: string;
+                any: string;
+            };
+        };
+        items: {
+            title: string;
+            loading: string;
+            empty: string;
+            untitled: string;
+            status: {
+                pending: string;
+                "validation-failed": string;
+                completed: string;
+                processing: string;
+                "processing-failed": string;
+                "processing-completed": string;
+            };
+            upload: {
+                button: string;
+                title: string;
+                choose: string;
+                drop: string;
+                hint: string;
+                submit: string;
+                success: string;
+                partial_one: string;
+                partial_other: string;
+                remove: string;
+                none: string;
+                reason: {
+                    type: string;
+                    size: string;
+                    count: string;
+                };
+                state: {
+                    done: string;
+                    failed: string;
+                };
+            };
+            edit: {
+                button: string;
+                title: string;
+                submit: string;
+                success: string;
+                label: string;
+                placeholder: string;
+            };
+            delete: {
+                button: string;
+                heading: string;
+                body: string;
+                confirm: string;
+                success: string;
+            };
+            view: {
+                title: string;
+                loading: string;
+                open: string;
+                noPreview: string;
+                details: {
+                    type: string;
+                    size: string;
+                    status: string;
+                    uploaded: string;
+                };
+                notReady: {
+                    pending: string;
+                    "validation-failed": string;
+                    processing: string;
+                    "processing-failed": string;
+                };
             };
         };
     };

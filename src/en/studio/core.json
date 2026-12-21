@@ -158,7 +158,77 @@
             "success": "Allowed types updated.",
             "imageHint": "All image formats",
             "videoHint": "All video formats",
-            "filesHint": "Documents, audio, fonts and text"
+            "filesHint": "Documents, audio, fonts and text",
+            "any": "Any file"
+        }
+    },
+    "items": {
+        "title": "Items",
+        "loading": "Loading items...",
+        "empty": "No items yet",
+        "untitled": "Untitled",
+        "status": {
+            "pending": "Uploading",
+            "validation-failed": "Rejected",
+            "completed": "Ready",
+            "processing": "Processing",
+            "processing-failed": "Processing failed",
+            "processing-completed": "Ready"
+        },
+        "upload": {
+            "button": "Upload files",
+            "title": "Upload files",
+            "choose": "Choose files",
+            "drop": "Drop files here, or",
+            "hint": "Images up to 10 MB, videos up to 500 MB, other files up to 50 MB.",
+            "submit": "Upload",
+            "success": "Files uploaded.",
+            "partial_one": "{{count}} file could not be uploaded.",
+            "partial_other": "{{count}} files could not be uploaded.",
+            "remove": "Remove {{name}}",
+            "none": "No files chosen",
+            "reason": {
+                "type": "Type not allowed",
+                "size": "Too large",
+                "count": "Too many files"
+            },
+            "state": {
+                "done": "Uploaded",
+                "failed": "Failed"
+            }
+        },
+        "edit": {
+            "button": "Edit title",
+            "title": "Edit title",
+            "submit": "Save",
+            "success": "Title saved.",
+            "label": "Title",
+            "placeholder": "Also used as alt text"
+        },
+        "delete": {
+            "button": "Delete",
+            "heading": "Delete item?",
+            "body": "{{name}} will be deleted from the collection. Its file is not removed.",
+            "confirm": "Delete",
+            "success": "Item deleted."
+        },
+        "view": {
+            "title": "Item",
+            "loading": "Loading item...",
+            "open": "Open file",
+            "noPreview": "No preview for this kind of file.",
+            "details": {
+                "type": "Type",
+                "size": "Size",
+                "status": "Status",
+                "uploaded": "Uploaded"
+            },
+            "notReady": {
+                "pending": "The file is still uploading.",
+                "validation-failed": "The file did not pass validation and cannot be shown.",
+                "processing": "The file is being processed.",
+                "processing-failed": "The file could not be processed."
+            }
         }
     }
 }

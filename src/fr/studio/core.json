@@ -158,7 +158,78 @@
             "success": "Types autorisés mis à jour.",
             "imageHint": "Tous les formats d’image",
             "videoHint": "Tous les formats vidéo",
-            "filesHint": "Documents, audio, polices et texte"
+            "filesHint": "Documents, audio, polices et texte",
+            "any": "Tout fichier"
+        }
+    },
+    "items": {
+        "title": "Éléments",
+        "loading": "Chargement des éléments...",
+        "empty": "Aucun élément pour le moment",
+        "untitled": "Sans titre",
+        "status": {
+            "pending": "Envoi en cours",
+            "validation-failed": "Refusé",
+            "completed": "Prêt",
+            "processing": "Traitement en cours",
+            "processing-failed": "Échec du traitement",
+            "processing-completed": "Prêt"
+        },
+        "upload": {
+            "button": "Téléverser des fichiers",
+            "title": "Téléverser des fichiers",
+            "choose": "Choisir des fichiers",
+            "drop": "Déposez des fichiers ici, ou",
+            "hint": "Images jusqu’à 10 Mo, vidéos jusqu’à 500 Mo, autres fichiers jusqu’à 50 Mo.",
+            "submit": "Téléverser",
+            "success": "Fichiers téléversés.",
+            "partial_one": "{{count}} fichier n’a pas pu être téléversé.",
+            "partial_many": "{{count}} fichiers n’ont pas pu être téléversés.",
+            "partial_other": "{{count}} fichiers n’ont pas pu être téléversés.",
+            "remove": "Retirer {{name}}",
+            "none": "Aucun fichier choisi",
+            "reason": {
+                "type": "Type non autorisé",
+                "size": "Trop volumineux",
+                "count": "Trop de fichiers"
+            },
+            "state": {
+                "done": "Téléversé",
+                "failed": "Échec"
+            }
+        },
+        "edit": {
+            "button": "Modifier le titre",
+            "title": "Modifier le titre",
+            "submit": "Enregistrer",
+            "success": "Titre enregistré.",
+            "label": "Titre",
+            "placeholder": "Sert aussi de texte alternatif"
+        },
+        "delete": {
+            "button": "Supprimer",
+            "heading": "Supprimer l’élément ?",
+            "body": "{{name}} sera supprimé de la collection. Son fichier n’est pas supprimé.",
+            "confirm": "Supprimer",
+            "success": "Élément supprimé."
+        },
+        "view": {
+            "title": "Élément",
+            "loading": "Chargement de l’élément...",
+            "open": "Ouvrir le fichier",
+            "noPreview": "Aucun aperçu pour ce type de fichier.",
+            "details": {
+                "type": "Type",
+                "size": "Taille",
+                "status": "Statut",
+                "uploaded": "Téléversé le"
+            },
+            "notReady": {
+                "pending": "Le fichier est en cours d’envoi.",
+                "validation-failed": "Le fichier n’a pas passé la validation et ne peut pas être affiché.",
+                "processing": "Le fichier est en cours de traitement.",
+                "processing-failed": "Le fichier n’a pas pu être traité."
+            }
         }
     }
 }
