@@ -508,6 +508,7 @@ export interface I18nResources {
         "user-disabled": string;
         "user-invite-not-for-user": string;
         "already-assigned": string;
+        "workspace-root-user": string;
     };
     "iam/core": {
         "user-info": string;

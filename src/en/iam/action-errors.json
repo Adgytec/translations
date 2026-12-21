@@ -19,5 +19,6 @@
     "user-already-in-workspace": "This user is already a member of the workspace.",
     "user-disabled": "This user account is disabled in the workspace.",
     "user-invite-not-for-user": "This invitation belongs to a different user.",
-    "already-assigned": "This item is already assigned."
+    "already-assigned": "This item is already assigned.",
+    "workspace-root-user": "The workspace root user can't be removed or disabled."
 }

@@ -19,5 +19,6 @@
     "user-already-in-workspace": "Cet utilisateur est déjà membre de l'espace de travail.",
     "user-disabled": "Ce compte utilisateur est désactivé dans l'espace de travail.",
     "user-invite-not-for-user": "Cette invitation appartient à un autre utilisateur.",
-    "already-assigned": "Cet élément est déjà attribué."
+    "already-assigned": "Cet élément est déjà attribué.",
+    "workspace-root-user": "L’utilisateur racine de l’espace de travail ne peut pas être retiré ni désactivé."
 }
