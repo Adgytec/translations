@@ -237,7 +237,8 @@
                 "quality": "Quality",
                 "auto": "Auto",
                 "autoQuality": "Auto ({{quality}})"
-            }
+            },
+            "openOriginal": "Open original"
         }
     }
 }

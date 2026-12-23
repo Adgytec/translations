@@ -1614,6 +1614,7 @@ export interface I18nResources {
                     auto: string;
                     autoQuality: string;
                 };
+                openOriginal: string;
             };
         };
     };
