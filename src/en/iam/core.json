@@ -16,7 +16,8 @@
             "userGroup": "User group",
             "role": "Role",
             "policy": "Policy",
-            "module": "Module"
+            "module": "Module",
+            "allWorkspaces": "All workspaces"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -24,7 +25,9 @@
         "settingsTooltip": "Settings",
         "accountMenuAriaLabel": "Account menu",
         "accountProfile": "Account profile",
-        "breadcrumbsAriaLabel": "Breadcrumbs"
+        "breadcrumbsAriaLabel": "Breadcrumbs",
+        "showMore": "Show more",
+        "showMoreFailed": "Couldn't load, try again"
     },
     "routes": {
         "titles": {

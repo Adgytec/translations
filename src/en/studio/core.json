@@ -16,7 +16,8 @@
             "spaceOverview": "Overview",
             "workspace": "Workspace",
             "space": "Space",
-            "collection": "Collection"
+            "collection": "Collection",
+            "allWorkspaces": "All workspaces"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -24,7 +25,9 @@
         "settingsTooltip": "Settings",
         "accountMenuAriaLabel": "Account menu",
         "accountProfile": "Account profile",
-        "breadcrumbsAriaLabel": "Breadcrumbs"
+        "breadcrumbsAriaLabel": "Breadcrumbs",
+        "showMore": "Show more",
+        "showMoreFailed": "Couldn't load, try again"
     },
     "routes": {
         "titles": {

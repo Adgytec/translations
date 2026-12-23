@@ -530,6 +530,7 @@ export interface I18nResources {
                 role: string;
                 policy: string;
                 module: string;
+                allWorkspaces: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -538,6 +539,8 @@ export interface I18nResources {
             accountMenuAriaLabel: string;
             accountProfile: string;
             breadcrumbsAriaLabel: string;
+            showMore: string;
+            showMoreFailed: string;
         };
         routes: {
             titles: {
@@ -1405,6 +1408,7 @@ export interface I18nResources {
                 workspace: string;
                 space: string;
                 collection: string;
+                allWorkspaces: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1413,6 +1417,8 @@ export interface I18nResources {
             accountMenuAriaLabel: string;
             accountProfile: string;
             breadcrumbsAriaLabel: string;
+            showMore: string;
+            showMoreFailed: string;
         };
         routes: {
             titles: {

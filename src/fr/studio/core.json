@@ -16,7 +16,8 @@
             "spaceOverview": "Vue d’ensemble",
             "workspace": "Espace de travail",
             "space": "Espace",
-            "collection": "Collection"
+            "collection": "Collection",
+            "allWorkspaces": "Tous les espaces de travail"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -24,7 +25,9 @@
         "settingsTooltip": "Paramètres",
         "accountMenuAriaLabel": "Menu du compte",
         "accountProfile": "Profil du compte",
-        "breadcrumbsAriaLabel": "Fil d’Ariane"
+        "breadcrumbsAriaLabel": "Fil d’Ariane",
+        "showMore": "Afficher plus",
+        "showMoreFailed": "Échec du chargement, réessayer"
     },
     "routes": {
         "titles": {
