@@ -36,7 +36,8 @@
             "space": "Adgytec Studio : Espace",
             "collection": "Adgytec Studio : Collection",
             "collections": "Adgytec Studio : Collections",
-            "forms": "Adgytec Studio : Formulaires"
+            "forms": "Adgytec Studio : Formulaires",
+            "newForm": "Adgytec Studio : Nouveau formulaire"
         }
     },
     "requireAuth": {
@@ -275,6 +276,150 @@
             "body": "{{name}} et ses réponses seront supprimés. Cette action est irréversible.",
             "confirm": "Supprimer",
             "success": "Formulaire supprimé."
+        },
+        "types": {
+            "text": "Texte court",
+            "long_text": "Texte long",
+            "number": "Nombre",
+            "integer": "Nombre entier",
+            "date": "Date",
+            "datetime": "Date et heure",
+            "time": "Heure",
+            "checkbox": "Case à cocher",
+            "single_choice": "Choix unique",
+            "multiple_choice": "Choix multiple",
+            "country": "Pays",
+            "file": "Envoi de fichiers"
+        },
+        "textRules": {
+            "any": "N'importe quel texte",
+            "email": "Adresse e-mail",
+            "url": "Adresse web",
+            "phone": "Numéro de téléphone avec indicatif du pays",
+            "digits": "Chiffres uniquement",
+            "letters_digits": "Lettres anglaises et chiffres uniquement",
+            "pattern": "Modèle personnalisé"
+        },
+        "displays": {
+            "radio": "Boutons radio",
+            "checkbox": "Cases à cocher",
+            "select": "Liste déroulante",
+            "combobox": "Liste déroulante avec recherche"
+        },
+        "groups": {
+            "rules": "Règles",
+            "responses": "Réponses"
+        },
+        "settings": {
+            "label": "Libellé",
+            "help": "Texte d'aide (facultatif)",
+            "required": "Obligatoire",
+            "mustBeTicked": "Doit être cochée",
+            "textRule": "Ce qui peut être saisi",
+            "pattern": "Modèle",
+            "patternHint": "Une expression régulière à laquelle toute la réponse doit correspondre, comme [A-Z]{3}-[0-9]+",
+            "minLength": "Minimum de caractères",
+            "maxLength": "Maximum de caractères",
+            "cities": "Suggérer des villes",
+            "citiesHint": "Propose des villes du champ pays le plus proche au-dessus. Tout texte reste accepté.",
+            "min": "Plus petit",
+            "max": "Plus grand",
+            "earliest": "Au plus tôt",
+            "latest": "Au plus tard",
+            "minSelected": "Minimum de choix",
+            "maxSelected": "Maximum de choix",
+            "maxFiles": "Maximum de fichiers",
+            "maxFilesHint": "Jusqu'à 10 pour tous les champs de fichiers du formulaire",
+            "maxSize": "Taille maximale d'un fichier, en Mo",
+            "maxSizeHint": "Jusqu'à 50 Mo",
+            "display": "Affichage",
+            "displayHint": "Au-delà de 5 options, elles s'affichent dans une liste déroulante.",
+            "search": "Recherche",
+            "searchHint": "Les réponses peuvent être trouvées grâce à ce champ.",
+            "filter": "Filtre",
+            "filterHint": "La liste des réponses peut être filtrée selon ce champ.",
+            "id": "Identifiant du champ",
+            "idHint": "Nomme la réponse dans l'API. Créé à partir du libellé s'il est laissé vide."
+        },
+        "options": {
+            "title": "Options",
+            "option": "Option {{number}}",
+            "add": "Ajouter une option",
+            "remove": "Retirer",
+            "pasteHint": "Collez une liste pour ajouter une option par ligne."
+        },
+        "when": {
+            "label": "Affiché lorsque « {{label}} » est",
+            "ticked": "Affiché lorsque « {{label}} » est cochée.",
+            "choose": "Choisir des réponses",
+            "search": "Rechercher des pays",
+            "selected": "Réponses choisies"
+        },
+        "row": {
+            "required": "Obligatoire",
+            "when": "Affiché pour {{answers}}",
+            "whenTicked": "Affiché si cochée",
+            "problem": "À corriger",
+            "edit": "Modifier",
+            "addUnder": "Ajouter un champ en dessous",
+            "remove": "Retirer"
+        },
+        "moveUp": "Monter",
+        "moveDown": "Descendre",
+        "addField": "Ajouter un champ",
+        "done": "Terminé",
+        "undo": "Annuler",
+        "removed": "Champ retiré.",
+        "untitled": "Champ sans titre",
+        "fields": "Champs",
+        "fieldCount": "{{used}} sur {{max}}",
+        "noFields": "Aucun champ pour le moment",
+        "noFieldsHint": "Ajoutez la première chose que ce formulaire demande.",
+        "details": {
+            "namePlaceholder": "p. ex. Nous contacter",
+            "description": "Description (facultative)",
+            "descriptionPlaceholder": "À quoi sert ce formulaire ?",
+            "public": "Tout le monde peut répondre",
+            "publicHint": "Accepte les réponses sans connexion. Sinon, seuls les membres de l'espace de travail peuvent répondre."
+        },
+        "create": {
+            "title": "Nouveau formulaire",
+            "submit": "Créer le formulaire",
+            "confirm": "Créer le formulaire",
+            "success": "Formulaire créé.",
+            "problems": "Certaines parties du formulaire sont d'abord à corriger.",
+            "heading": "Créer ce formulaire ?",
+            "fixed": "Ces éléments ne peuvent plus changer une fois le formulaire créé :",
+            "fixedFields": "Les champs, leurs types et leurs identifiants. Aucun ne peut être ajouté ou retiré.",
+            "fixedRules": "Les règles, comme obligatoire ou le maximum de caractères.",
+            "fixedOptions": "Les options actuelles. De nouvelles peuvent être ajoutées.",
+            "fixedSearch": "Les réponses qui peuvent être recherchées.",
+            "editable": "Les noms, les libellés, les textes d'aide, l'ordre, les filtres et l'affichage des options peuvent changer plus tard."
+        },
+        "leave": {
+            "heading": "Quitter sans créer ?",
+            "body": "Ce formulaire n'est pas enregistré. Il sera perdu si vous quittez.",
+            "confirm": "Quitter"
+        },
+        "problems": {
+            "required": "Ceci est nécessaire.",
+            "tooLong": "Ne doit pas dépasser {{max, number}} caractères.",
+            "tooShort": "Doit contenir au moins {{min, number}} caractères.",
+            "nameFormat": "Utilisez des lettres, des chiffres, _ . et - avec une seule espace entre les mots.",
+            "idFormat": "Commencez par une lettre anglaise minuscule, puis uniquement des minuscules, des chiffres et _.",
+            "idTaken": "Un autre champ a cet identifiant.",
+            "outOfRange": "Doit être entre {{min, number}} et {{max, number}}.",
+            "belowMinimum": "Ne doit pas être inférieur au minimum.",
+            "pattern": "Ce modèle n'est pas valide.",
+            "patternUnsupported": "Les assertions avant ou arrière, les références arrière et plus de 1000 répétitions ne sont pas prises en charge.",
+            "noOptions": "Ajoutez au moins une option.",
+            "tooManyOptions": "Il peut y avoir au plus {{max, number}} options.",
+            "optionRepeated": "Cette option est déjà dans la liste.",
+            "noAnswers": "Choisissez au moins une réponse.",
+            "tooManyAnswers": "Choisissez au plus {{max, number}} réponses.",
+            "noFields": "Ajoutez au moins un champ.",
+            "tooManyFields": "Un formulaire peut avoir au plus {{max, number}} champs.",
+            "tooManyFiles": "Tous les champs de fichiers réunis peuvent accepter au plus {{max, number}} fichiers."
         }
     }
 }

@@ -1428,6 +1428,7 @@ export interface I18nResources {
                 collection: string;
                 collections: string;
                 forms: string;
+                newForm: string;
             };
         };
         requireAuth: {
@@ -1665,6 +1666,150 @@ export interface I18nResources {
                 body: string;
                 confirm: string;
                 success: string;
+            };
+            types: {
+                text: string;
+                long_text: string;
+                number: string;
+                integer: string;
+                date: string;
+                datetime: string;
+                time: string;
+                checkbox: string;
+                single_choice: string;
+                multiple_choice: string;
+                country: string;
+                file: string;
+            };
+            textRules: {
+                any: string;
+                email: string;
+                url: string;
+                phone: string;
+                digits: string;
+                letters_digits: string;
+                pattern: string;
+            };
+            displays: {
+                radio: string;
+                checkbox: string;
+                select: string;
+                combobox: string;
+            };
+            groups: {
+                rules: string;
+                responses: string;
+            };
+            settings: {
+                label: string;
+                help: string;
+                required: string;
+                mustBeTicked: string;
+                textRule: string;
+                pattern: string;
+                patternHint: string;
+                minLength: string;
+                maxLength: string;
+                cities: string;
+                citiesHint: string;
+                min: string;
+                max: string;
+                earliest: string;
+                latest: string;
+                minSelected: string;
+                maxSelected: string;
+                maxFiles: string;
+                maxFilesHint: string;
+                maxSize: string;
+                maxSizeHint: string;
+                display: string;
+                displayHint: string;
+                search: string;
+                searchHint: string;
+                filter: string;
+                filterHint: string;
+                id: string;
+                idHint: string;
+            };
+            options: {
+                title: string;
+                option: string;
+                add: string;
+                remove: string;
+                pasteHint: string;
+            };
+            when: {
+                label: string;
+                ticked: string;
+                choose: string;
+                search: string;
+                selected: string;
+            };
+            row: {
+                required: string;
+                when: string;
+                whenTicked: string;
+                problem: string;
+                edit: string;
+                addUnder: string;
+                remove: string;
+            };
+            moveUp: string;
+            moveDown: string;
+            addField: string;
+            done: string;
+            undo: string;
+            removed: string;
+            untitled: string;
+            fields: string;
+            fieldCount: string;
+            noFields: string;
+            noFieldsHint: string;
+            details: {
+                namePlaceholder: string;
+                description: string;
+                descriptionPlaceholder: string;
+                public: string;
+                publicHint: string;
+            };
+            create: {
+                title: string;
+                submit: string;
+                confirm: string;
+                success: string;
+                problems: string;
+                heading: string;
+                fixed: string;
+                fixedFields: string;
+                fixedRules: string;
+                fixedOptions: string;
+                fixedSearch: string;
+                editable: string;
+            };
+            leave: {
+                heading: string;
+                body: string;
+                confirm: string;
+            };
+            problems: {
+                required: string;
+                tooLong: string;
+                tooShort: string;
+                nameFormat: string;
+                idFormat: string;
+                idTaken: string;
+                outOfRange: string;
+                belowMinimum: string;
+                pattern: string;
+                patternUnsupported: string;
+                noOptions: string;
+                tooManyOptions: string;
+                optionRepeated: string;
+                noAnswers: string;
+                tooManyAnswers: string;
+                noFields: string;
+                tooManyFields: string;
+                tooManyFiles: string;
             };
         };
     };

@@ -36,7 +36,8 @@
             "space": "Adgytec Studio: Space",
             "collection": "Adgytec Studio: Collection",
             "collections": "Adgytec Studio: Collections",
-            "forms": "Adgytec Studio: Forms"
+            "forms": "Adgytec Studio: Forms",
+            "newForm": "Adgytec Studio: New Form"
         }
     },
     "requireAuth": {
@@ -274,6 +275,150 @@
             "body": "{{name}} and its responses will be deleted. This cannot be undone.",
             "confirm": "Delete",
             "success": "Form deleted."
+        },
+        "types": {
+            "text": "Short text",
+            "long_text": "Long text",
+            "number": "Number",
+            "integer": "Whole number",
+            "date": "Date",
+            "datetime": "Date and time",
+            "time": "Time",
+            "checkbox": "Checkbox",
+            "single_choice": "Single choice",
+            "multiple_choice": "Multiple choice",
+            "country": "Country",
+            "file": "File upload"
+        },
+        "textRules": {
+            "any": "Any text",
+            "email": "Email address",
+            "url": "Web address",
+            "phone": "Phone number with country code",
+            "digits": "Digits only",
+            "letters_digits": "English letters and digits only",
+            "pattern": "Own pattern"
+        },
+        "displays": {
+            "radio": "Radio buttons",
+            "checkbox": "Checkboxes",
+            "select": "Dropdown",
+            "combobox": "Dropdown with search"
+        },
+        "groups": {
+            "rules": "Rules",
+            "responses": "Responses"
+        },
+        "settings": {
+            "label": "Label",
+            "help": "Help text (optional)",
+            "required": "Required",
+            "mustBeTicked": "Has to be ticked",
+            "textRule": "What can be entered",
+            "pattern": "Pattern",
+            "patternHint": "A regular expression the whole answer has to match, such as [A-Z]{3}-[0-9]+",
+            "minLength": "Fewest characters",
+            "maxLength": "Most characters",
+            "cities": "Suggest cities",
+            "citiesHint": "Offers cities of the nearest country field above. Any text is still accepted.",
+            "min": "Smallest",
+            "max": "Largest",
+            "earliest": "Earliest",
+            "latest": "Latest",
+            "minSelected": "Fewest choices",
+            "maxSelected": "Most choices",
+            "maxFiles": "Most files",
+            "maxFilesHint": "Up to 10 over all file fields of the form",
+            "maxSize": "Largest file, in MB",
+            "maxSizeHint": "Up to 50 MB",
+            "display": "Shown as",
+            "displayHint": "More than 5 options are shown in a dropdown.",
+            "search": "Search",
+            "searchHint": "Responses can be found by this answer.",
+            "filter": "Filter",
+            "filterHint": "The list of responses can be filtered by this answer.",
+            "id": "Field id",
+            "idHint": "Names the answer in the API. Made from the label when left empty."
+        },
+        "options": {
+            "title": "Options",
+            "option": "Option {{number}}",
+            "add": "Add option",
+            "remove": "Remove",
+            "pasteHint": "Paste a list to add an option for each line."
+        },
+        "when": {
+            "label": "Shown when “{{label}}” is",
+            "ticked": "Shown when “{{label}}” is ticked.",
+            "choose": "Choose answers",
+            "search": "Search countries",
+            "selected": "Chosen answers"
+        },
+        "row": {
+            "required": "Required",
+            "when": "Shown for {{answers}}",
+            "whenTicked": "Shown when ticked",
+            "problem": "Needs attention",
+            "edit": "Edit",
+            "addUnder": "Add field under this",
+            "remove": "Remove"
+        },
+        "moveUp": "Move up",
+        "moveDown": "Move down",
+        "addField": "Add field",
+        "done": "Done",
+        "undo": "Undo",
+        "removed": "Field removed.",
+        "untitled": "Untitled field",
+        "fields": "Fields",
+        "fieldCount": "{{used}} of {{max}}",
+        "noFields": "No fields yet",
+        "noFieldsHint": "Add the first thing this form asks for.",
+        "details": {
+            "namePlaceholder": "e.g. Contact us",
+            "description": "Description (optional)",
+            "descriptionPlaceholder": "What is this form for?",
+            "public": "Anyone can answer",
+            "publicHint": "Takes responses without signing in. Otherwise only members of the workspace can answer."
+        },
+        "create": {
+            "title": "New form",
+            "submit": "Create form",
+            "confirm": "Create form",
+            "success": "Form created.",
+            "problems": "Some parts of the form need attention first.",
+            "heading": "Create this form?",
+            "fixed": "These cannot change once the form is created:",
+            "fixedFields": "The fields, their types and their ids. None can be added or removed.",
+            "fixedRules": "The rules, such as required or the most characters.",
+            "fixedOptions": "The options there are now. New ones can be added.",
+            "fixedSearch": "Which answers can be searched.",
+            "editable": "Names, labels, help texts, the order, filters and how options are shown can change later."
+        },
+        "leave": {
+            "heading": "Leave without creating?",
+            "body": "This form is not saved. It will be lost if you leave.",
+            "confirm": "Leave"
+        },
+        "problems": {
+            "required": "This is needed.",
+            "tooLong": "Must be no more than {{max, number}} characters.",
+            "tooShort": "Must be at least {{min, number}} characters.",
+            "nameFormat": "Use letters, digits, _ . and - with single spaces between words.",
+            "idFormat": "Start with a small English letter, then use small letters, digits and _ only.",
+            "idTaken": "Another field has this id.",
+            "outOfRange": "Must be between {{min, number}} and {{max, number}}.",
+            "belowMinimum": "Must not be less than the minimum.",
+            "pattern": "This is not a valid pattern.",
+            "patternUnsupported": "Lookarounds, back references and more than 1000 repeats are not supported.",
+            "noOptions": "Add at least one option.",
+            "tooManyOptions": "There can be at most {{max, number}} options.",
+            "optionRepeated": "This option is already in the list.",
+            "noAnswers": "Choose at least one answer.",
+            "tooManyAnswers": "Choose at most {{max, number}} answers.",
+            "noFields": "Add at least one field.",
+            "tooManyFields": "A form can have at most {{max, number}} fields.",
+            "tooManyFiles": "All file fields together can take at most {{max, number}} files."
         }
     }
 }
