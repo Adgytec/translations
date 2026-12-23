@@ -17,7 +17,8 @@
             "workspace": "Workspace",
             "space": "Space",
             "collection": "Collection",
-            "allWorkspaces": "All workspaces"
+            "allWorkspaces": "All workspaces",
+            "form": "Form"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -37,7 +38,8 @@
             "collection": "Adgytec Studio: Collection",
             "collections": "Adgytec Studio: Collections",
             "forms": "Adgytec Studio: Forms",
-            "newForm": "Adgytec Studio: New Form"
+            "newForm": "Adgytec Studio: New Form",
+            "editForm": "Adgytec Studio: Edit Form"
         }
     },
     "requireAuth": {
@@ -345,7 +347,8 @@
             "option": "Option {{number}}",
             "add": "Add option",
             "remove": "Remove",
-            "pasteHint": "Paste a list to add an option for each line."
+            "pasteHint": "Paste a list to add an option for each line.",
+            "lockedHint": "Options that are saved cannot be removed."
         },
         "when": {
             "label": "Shown when “{{label}}” is",
@@ -396,8 +399,8 @@
             "editable": "Names, labels, help texts, the order, filters and how options are shown can change later."
         },
         "leave": {
-            "heading": "Leave without creating?",
-            "body": "This form is not saved. It will be lost if you leave.",
+            "heading": "Leave without saving?",
+            "body": "Your changes to this form will be lost if you leave.",
             "confirm": "Leave"
         },
         "problems": {
@@ -418,7 +421,19 @@
             "tooManyAnswers": "Choose at most {{max, number}} answers.",
             "noFields": "Add at least one field.",
             "tooManyFields": "A form can have at most {{max, number}} fields.",
-            "tooManyFiles": "All file fields together can take at most {{max, number}} files."
-        }
+            "tooManyFiles": "All file fields together can take at most {{max, number}} files.",
+            "optionTaken": "A saved option was first created with this name. Use another one."
+        },
+        "edit": {
+            "title": "Edit form",
+            "button": "Edit",
+            "success": "Form updated.",
+            "locked": "The fields, their rules and the saved options are fixed, so that earlier answers stay valid. Duplicate the form to change them."
+        },
+        "duplicate": {
+            "button": "Duplicate",
+            "name": "{{name}} copy"
+        },
+        "loadingOne": "Loading form..."
     }
 }

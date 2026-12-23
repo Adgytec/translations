@@ -1388,6 +1388,7 @@ export interface I18nResources {
         "item-type-not-allowed": string;
         "collection-item-not-found": string;
         "form-not-found": string;
+        "schema-structure-changed": string;
     };
     "studio/core": {
         appName: string;
@@ -1409,6 +1410,7 @@ export interface I18nResources {
                 space: string;
                 collection: string;
                 allWorkspaces: string;
+                form: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1429,6 +1431,7 @@ export interface I18nResources {
                 collections: string;
                 forms: string;
                 newForm: string;
+                editForm: string;
             };
         };
         requireAuth: {
@@ -1737,6 +1740,7 @@ export interface I18nResources {
                 add: string;
                 remove: string;
                 pasteHint: string;
+                lockedHint: string;
             };
             when: {
                 label: string;
@@ -1810,7 +1814,19 @@ export interface I18nResources {
                 noFields: string;
                 tooManyFields: string;
                 tooManyFiles: string;
+                optionTaken: string;
             };
+            edit: {
+                title: string;
+                button: string;
+                success: string;
+                locked: string;
+            };
+            duplicate: {
+                button: string;
+                name: string;
+            };
+            loadingOne: string;
         };
     };
 }

@@ -8,5 +8,6 @@
     "allowed-types-not-extended": "Allowed types can only be added, not removed.",
     "item-type-not-allowed": "This collection does not accept this type of file.",
     "collection-item-not-found": "The item was not found.",
-    "form-not-found": "The form was not found."
+    "form-not-found": "The form was not found.",
+    "schema-structure-changed": "This form was changed in the meantime. Reload the page and try again."
 }

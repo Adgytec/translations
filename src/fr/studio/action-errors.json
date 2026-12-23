@@ -8,5 +8,6 @@
     "allowed-types-not-extended": "Les types autorisés peuvent seulement être ajoutés, pas retirés.",
     "item-type-not-allowed": "Cette collection n’accepte pas ce type de fichier.",
     "collection-item-not-found": "L’élément est introuvable.",
-    "form-not-found": "Le formulaire est introuvable."
+    "form-not-found": "Le formulaire est introuvable.",
+    "schema-structure-changed": "Ce formulaire a été modifié entre-temps. Rechargez la page et réessayez."
 }

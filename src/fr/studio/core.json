@@ -17,7 +17,8 @@
             "workspace": "Espace de travail",
             "space": "Espace",
             "collection": "Collection",
-            "allWorkspaces": "Tous les espaces de travail"
+            "allWorkspaces": "Tous les espaces de travail",
+            "form": "Formulaire"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -37,7 +38,8 @@
             "collection": "Adgytec Studio : Collection",
             "collections": "Adgytec Studio : Collections",
             "forms": "Adgytec Studio : Formulaires",
-            "newForm": "Adgytec Studio : Nouveau formulaire"
+            "newForm": "Adgytec Studio : Nouveau formulaire",
+            "editForm": "Adgytec Studio : Modifier le formulaire"
         }
     },
     "requireAuth": {
@@ -346,7 +348,8 @@
             "option": "Option {{number}}",
             "add": "Ajouter une option",
             "remove": "Retirer",
-            "pasteHint": "Collez une liste pour ajouter une option par ligne."
+            "pasteHint": "Collez une liste pour ajouter une option par ligne.",
+            "lockedHint": "Les options enregistrées ne peuvent pas être retirées."
         },
         "when": {
             "label": "Affiché lorsque « {{label}} » est",
@@ -397,8 +400,8 @@
             "editable": "Les noms, les libellés, les textes d'aide, l'ordre, les filtres et l'affichage des options peuvent changer plus tard."
         },
         "leave": {
-            "heading": "Quitter sans créer ?",
-            "body": "Ce formulaire n'est pas enregistré. Il sera perdu si vous quittez.",
+            "heading": "Quitter sans enregistrer ?",
+            "body": "Vos modifications de ce formulaire seront perdues si vous quittez.",
             "confirm": "Quitter"
         },
         "problems": {
@@ -419,7 +422,19 @@
             "tooManyAnswers": "Choisissez au plus {{max, number}} réponses.",
             "noFields": "Ajoutez au moins un champ.",
             "tooManyFields": "Un formulaire peut avoir au plus {{max, number}} champs.",
-            "tooManyFiles": "Tous les champs de fichiers réunis peuvent accepter au plus {{max, number}} fichiers."
-        }
+            "tooManyFiles": "Tous les champs de fichiers réunis peuvent accepter au plus {{max, number}} fichiers.",
+            "optionTaken": "Une option enregistrée a d'abord été créée avec ce nom. Utilisez-en un autre."
+        },
+        "edit": {
+            "title": "Modifier le formulaire",
+            "button": "Modifier",
+            "success": "Formulaire mis à jour.",
+            "locked": "Les champs, leurs règles et les options enregistrées sont fixes, afin que les réponses précédentes restent valides. Dupliquez le formulaire pour les changer."
+        },
+        "duplicate": {
+            "button": "Dupliquer",
+            "name": "{{name}} copie"
+        },
+        "loadingOne": "Chargement du formulaire..."
     }
 }
