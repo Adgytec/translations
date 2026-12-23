@@ -1607,6 +1607,13 @@ export interface I18nResources {
                     processing: string;
                     "processing-failed": string;
                 };
+                player: {
+                    settings: string;
+                    speed: string;
+                    quality: string;
+                    auto: string;
+                    autoQuality: string;
+                };
             };
         };
     };

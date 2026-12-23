@@ -230,6 +230,13 @@
                 "validation-failed": "The file did not pass validation and cannot be shown.",
                 "processing": "The file is being processed.",
                 "processing-failed": "The file could not be processed."
+            },
+            "player": {
+                "settings": "Settings",
+                "speed": "Playback speed",
+                "quality": "Quality",
+                "auto": "Auto",
+                "autoQuality": "Auto ({{quality}})"
             }
         }
     }

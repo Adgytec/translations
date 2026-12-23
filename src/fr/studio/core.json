@@ -231,6 +231,13 @@
                 "validation-failed": "Le fichier n’a pas passé la validation et ne peut pas être affiché.",
                 "processing": "Le fichier est en cours de traitement.",
                 "processing-failed": "Le fichier n’a pas pu être traité."
+            },
+            "player": {
+                "settings": "Paramètres",
+                "speed": "Vitesse de lecture",
+                "quality": "Qualité",
+                "auto": "Auto",
+                "autoQuality": "Auto ({{quality}})"
             }
         }
     }
