@@ -1827,6 +1827,39 @@ export interface I18nResources {
                 name: string;
             };
             loadingOne: string;
+            preview: {
+                title: string;
+                check: string;
+                hint: string;
+                accepted: string;
+            };
+            answer: {
+                search: string;
+                choose: string;
+                removeFile: string;
+                fileLimits_one: string;
+                fileLimits_other: string;
+                requiredHint: string;
+            };
+            answerProblems: {
+                required: string;
+                mustBeTicked: string;
+                tooShort: string;
+                tooLong: string;
+                email: string;
+                url: string;
+                phone: string;
+                digits: string;
+                letters_digits: string;
+                pattern: string;
+                tooSmall: string;
+                tooLarge: string;
+                tooFewChosen: string;
+                tooManyChosen: string;
+                tooManyFiles: string;
+                fileType: string;
+                fileSize: string;
+            };
         };
     };
 }

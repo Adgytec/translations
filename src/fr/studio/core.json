@@ -435,6 +435,40 @@
             "button": "Dupliquer",
             "name": "{{name}} copie"
         },
-        "loadingOne": "Chargement du formulaire..."
+        "loadingOne": "Chargement du formulaire...",
+        "preview": {
+            "title": "Aperçu",
+            "check": "Vérifier les réponses",
+            "hint": "Voici comment le formulaire pose ses questions. Rien de ce que vous saisissez ici n'est envoyé.",
+            "accepted": "Ces réponses seraient acceptées."
+        },
+        "answer": {
+            "search": "Rechercher",
+            "choose": "Choisir",
+            "removeFile": "Retirer {{name}}",
+            "fileLimits_one": "Un fichier de {{size}} au plus.",
+            "fileLimits_many": "Jusqu'à {{count}} de fichiers de {{size}} au plus chacun.",
+            "fileLimits_other": "Jusqu'à {{count}} fichiers de {{size}} au plus chacun.",
+            "requiredHint": "* Réponse nécessaire"
+        },
+        "answerProblems": {
+            "required": "Ceci est nécessaire.",
+            "mustBeTicked": "Cette case doit être cochée.",
+            "tooShort": "Doit contenir au moins {{limit}} caractères.",
+            "tooLong": "Ne doit pas dépasser {{limit}} caractères.",
+            "email": "Saisissez une adresse e-mail, par exemple nom@example.com.",
+            "url": "Saisissez une adresse web qui commence par https:// ou http://.",
+            "phone": "Saisissez un numéro de téléphone avec son indicatif, par exemple +14155550123.",
+            "digits": "Utilisez uniquement des chiffres.",
+            "letters_digits": "Utilisez uniquement les lettres de a à z et des chiffres.",
+            "pattern": "Ceci n'a pas la forme attendue.",
+            "tooSmall": "Doit être {{limit}} ou plus.",
+            "tooLarge": "Doit être {{limit}} ou moins.",
+            "tooFewChosen": "Choisissez-en au moins {{limit}}.",
+            "tooManyChosen": "Choisissez-en au plus {{limit}}.",
+            "tooManyFiles": "Choisissez au plus {{limit}} fichiers.",
+            "fileType": "« {{file}} » n'est pas d'un type autorisé.",
+            "fileSize": "« {{file}} » dépasse {{limit}}."
+        }
     }
 }

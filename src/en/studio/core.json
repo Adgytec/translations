@@ -434,6 +434,39 @@
             "button": "Duplicate",
             "name": "{{name}} copy"
         },
-        "loadingOne": "Loading form..."
+        "loadingOne": "Loading form...",
+        "preview": {
+            "title": "Preview",
+            "check": "Check answers",
+            "hint": "This is how the form asks its questions. Nothing you enter here is sent.",
+            "accepted": "These answers would be accepted."
+        },
+        "answer": {
+            "search": "Search",
+            "choose": "Choose",
+            "removeFile": "Remove {{name}}",
+            "fileLimits_one": "One file of up to {{size}}.",
+            "fileLimits_other": "Up to {{count}} files of up to {{size}} each.",
+            "requiredHint": "* Needs an answer"
+        },
+        "answerProblems": {
+            "required": "This is needed.",
+            "mustBeTicked": "This has to be ticked.",
+            "tooShort": "Must be at least {{limit}} characters.",
+            "tooLong": "Must be no more than {{limit}} characters.",
+            "email": "Enter an email address, such as name@example.com.",
+            "url": "Enter a web address that starts with https:// or http://.",
+            "phone": "Enter a phone number with its country code, such as +14155550123.",
+            "digits": "Use digits only.",
+            "letters_digits": "Use the letters a to z and digits only.",
+            "pattern": "This is not in the expected form.",
+            "tooSmall": "Must be {{limit}} or more.",
+            "tooLarge": "Must be {{limit}} or less.",
+            "tooFewChosen": "Choose at least {{limit}}.",
+            "tooManyChosen": "Choose at most {{limit}}.",
+            "tooManyFiles": "Choose at most {{limit}} files.",
+            "fileType": "“{{file}}” is not of an allowed type.",
+            "fileSize": "“{{file}}” is larger than {{limit}}."
+        }
     }
 }
