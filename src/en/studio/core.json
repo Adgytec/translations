@@ -323,8 +323,6 @@
             "patternHint": "A regular expression the whole answer has to match, such as [A-Z]{3}-[0-9]+",
             "minLength": "Fewest characters",
             "maxLength": "Most characters",
-            "cities": "Suggest cities",
-            "citiesHint": "Offers cities of the nearest country field above. Any text is still accepted.",
             "min": "Smallest",
             "max": "Largest",
             "earliest": "Earliest",

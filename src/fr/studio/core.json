@@ -324,8 +324,6 @@
             "patternHint": "Une expression régulière à laquelle toute la réponse doit correspondre, comme [A-Z]{3}-[0-9]+",
             "minLength": "Minimum de caractères",
             "maxLength": "Maximum de caractères",
-            "cities": "Suggérer des villes",
-            "citiesHint": "Propose des villes du champ pays le plus proche au-dessus. Tout texte reste accepté.",
             "min": "Plus petit",
             "max": "Plus grand",
             "earliest": "Au plus tôt",

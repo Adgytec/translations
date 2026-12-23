@@ -1716,8 +1716,6 @@ export interface I18nResources {
                 patternHint: string;
                 minLength: string;
                 maxLength: string;
-                cities: string;
-                citiesHint: string;
                 min: string;
                 max: string;
                 earliest: string;
