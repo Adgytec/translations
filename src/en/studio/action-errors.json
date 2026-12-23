@@ -1,5 +1,5 @@
 {
-    "name-already-exists": "A space with this name already exists.",
+    "name-already-exists": "This name is already in use.",
     "space-not-found": "The space was not found.",
     "space-not-empty": "The space still has content. Remove its collections and forms first.",
     "invalid-space-kind": "This kind of space is not supported.",
@@ -7,5 +7,6 @@
     "collection-not-found": "The collection was not found.",
     "allowed-types-not-extended": "Allowed types can only be added, not removed.",
     "item-type-not-allowed": "This collection does not accept this type of file.",
-    "collection-item-not-found": "The item was not found."
+    "collection-item-not-found": "The item was not found.",
+    "form-not-found": "The form was not found."
 }

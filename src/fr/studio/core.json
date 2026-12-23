@@ -6,25 +6,34 @@
         "primaryAriaLabel": "Navigation principale",
         "sections": {
             "general": "Général",
-            "workspaces": "Espaces de travail"
+            "workspaces": "Espaces de travail",
+            "spaces": "Espaces"
         },
         "items": {
             "home": "Accueil",
-            "spaces": "Espaces"
+            "spaces": "Espaces",
+            "allSpaces": "Tous les espaces",
+            "spaceOverview": "Vue d’ensemble",
+            "workspace": "Espace de travail",
+            "space": "Espace",
+            "collection": "Collection"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Ouvrir les paramètres",
         "settingsTooltip": "Paramètres",
         "accountMenuAriaLabel": "Menu du compte",
-        "accountProfile": "Profil du compte"
+        "accountProfile": "Profil du compte",
+        "breadcrumbsAriaLabel": "Fil d’Ariane"
     },
     "routes": {
         "titles": {
             "home": "Adgytec Studio : Accueil",
             "spaces": "Adgytec Studio : Espaces",
             "space": "Adgytec Studio : Espace",
-            "collection": "Adgytec Studio : Collection"
+            "collection": "Adgytec Studio : Collection",
+            "collections": "Adgytec Studio : Collections",
+            "forms": "Adgytec Studio : Formulaires"
         }
     },
     "requireAuth": {
@@ -94,6 +103,13 @@
             "createdOn": "Créé le {{date, datetime}}",
             "noDescription": "Aucune description",
             "back": "Retour aux espaces"
+        },
+        "modules": {
+            "title": "Contenu",
+            "loading": "Chargement du contenu...",
+            "empty": "Cet espace de travail n’a aucun module de contenu",
+            "collections": "Images, vidéos et autres fichiers",
+            "forms": "Questions aux visiteurs et leurs réponses"
         }
     },
     "pane": {
@@ -240,6 +256,22 @@
                 "autoQuality": "Auto ({{quality}})"
             },
             "openOriginal": "Ouvrir l’original"
+        }
+    },
+    "forms": {
+        "title": "Formulaires",
+        "loading": "Chargement des formulaires...",
+        "list": {
+            "searchLabel": "Rechercher des formulaires",
+            "empty": "Aucun formulaire pour le moment",
+            "noResults": "Aucun formulaire trouvé"
+        },
+        "delete": {
+            "button": "Supprimer",
+            "heading": "Supprimer le formulaire ?",
+            "body": "{{name}} et ses réponses seront supprimés. Cette action est irréversible.",
+            "confirm": "Supprimer",
+            "success": "Formulaire supprimé."
         }
     }
 }

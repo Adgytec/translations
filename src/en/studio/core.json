@@ -6,25 +6,34 @@
         "primaryAriaLabel": "Primary",
         "sections": {
             "general": "General",
-            "workspaces": "Workspaces"
+            "workspaces": "Workspaces",
+            "spaces": "Spaces"
         },
         "items": {
             "home": "Home",
-            "spaces": "Spaces"
+            "spaces": "Spaces",
+            "allSpaces": "All spaces",
+            "spaceOverview": "Overview",
+            "workspace": "Workspace",
+            "space": "Space",
+            "collection": "Collection"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Open settings",
         "settingsTooltip": "Settings",
         "accountMenuAriaLabel": "Account menu",
-        "accountProfile": "Account profile"
+        "accountProfile": "Account profile",
+        "breadcrumbsAriaLabel": "Breadcrumbs"
     },
     "routes": {
         "titles": {
             "home": "Adgytec Studio: Home",
             "spaces": "Adgytec Studio: Spaces",
             "space": "Adgytec Studio: Space",
-            "collection": "Adgytec Studio: Collection"
+            "collection": "Adgytec Studio: Collection",
+            "collections": "Adgytec Studio: Collections",
+            "forms": "Adgytec Studio: Forms"
         }
     },
     "requireAuth": {
@@ -94,6 +103,13 @@
             "createdOn": "Created {{date, datetime}}",
             "noDescription": "No description",
             "back": "Back to spaces"
+        },
+        "modules": {
+            "title": "Content",
+            "loading": "Loading content...",
+            "empty": "This workspace has no content modules",
+            "collections": "Images, videos and other files",
+            "forms": "Questions for visitors and their responses"
         }
     },
     "pane": {
@@ -239,6 +255,22 @@
                 "autoQuality": "Auto ({{quality}})"
             },
             "openOriginal": "Open original"
+        }
+    },
+    "forms": {
+        "title": "Forms",
+        "loading": "Loading forms...",
+        "list": {
+            "searchLabel": "Search forms",
+            "empty": "No forms yet",
+            "noResults": "No forms found"
+        },
+        "delete": {
+            "button": "Delete",
+            "heading": "Delete form?",
+            "body": "{{name}} and its responses will be deleted. This cannot be undone.",
+            "confirm": "Delete",
+            "success": "Form deleted."
         }
     }
 }

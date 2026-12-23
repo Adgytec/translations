@@ -8,14 +8,18 @@
             "users": "Utilisateurs",
             "cors": "CORS",
             "modules": "Modules",
-            "workspaces": "Espaces de travail"
+            "workspaces": "Espaces de travail",
+            "user": "Utilisateur",
+            "module": "Module",
+            "workspace": "Espace de travail"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Ouvrir les paramètres",
         "settingsTooltip": "Paramètres",
         "accountMenuAriaLabel": "Menu du compte",
-        "accountProfile": "Profil du compte"
+        "accountProfile": "Profil du compte",
+        "breadcrumbsAriaLabel": "Fil d’Ariane"
     },
     "routes": {
         "titles": {

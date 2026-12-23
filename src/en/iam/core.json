@@ -11,14 +11,20 @@
         },
         "items": {
             "home": "Home",
-            "invites": "Invites"
+            "invites": "Invites",
+            "workspace": "Workspace",
+            "userGroup": "User group",
+            "role": "Role",
+            "policy": "Policy",
+            "module": "Module"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Open settings",
         "settingsTooltip": "Settings",
         "accountMenuAriaLabel": "Account menu",
-        "accountProfile": "Account profile"
+        "accountProfile": "Account profile",
+        "breadcrumbsAriaLabel": "Breadcrumbs"
     },
     "routes": {
         "titles": {

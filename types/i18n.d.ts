@@ -62,6 +62,7 @@ export interface I18nResources {
             openSettingsAriaLabel: string;
             settingsTooltip: string;
             accountMenuAriaLabel: string;
+            breadcrumbsAriaLabel: string;
         };
         requireAuth: {
             eyebrow: string;
@@ -524,6 +525,11 @@ export interface I18nResources {
             items: {
                 home: string;
                 invites: string;
+                workspace: string;
+                userGroup: string;
+                role: string;
+                policy: string;
+                module: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -531,6 +537,7 @@ export interface I18nResources {
             settingsTooltip: string;
             accountMenuAriaLabel: string;
             accountProfile: string;
+            breadcrumbsAriaLabel: string;
         };
         routes: {
             titles: {
@@ -939,6 +946,9 @@ export interface I18nResources {
                 cors: string;
                 modules: string;
                 workspaces: string;
+                user: string;
+                module: string;
+                workspace: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -946,6 +956,7 @@ export interface I18nResources {
             settingsTooltip: string;
             accountMenuAriaLabel: string;
             accountProfile: string;
+            breadcrumbsAriaLabel: string;
         };
         routes: {
             titles: {
@@ -1373,6 +1384,7 @@ export interface I18nResources {
         "allowed-types-not-extended": string;
         "item-type-not-allowed": string;
         "collection-item-not-found": string;
+        "form-not-found": string;
     };
     "studio/core": {
         appName: string;
@@ -1383,10 +1395,16 @@ export interface I18nResources {
             sections: {
                 general: string;
                 workspaces: string;
+                spaces: string;
             };
             items: {
                 home: string;
                 spaces: string;
+                allSpaces: string;
+                spaceOverview: string;
+                workspace: string;
+                space: string;
+                collection: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1394,6 +1412,7 @@ export interface I18nResources {
             settingsTooltip: string;
             accountMenuAriaLabel: string;
             accountProfile: string;
+            breadcrumbsAriaLabel: string;
         };
         routes: {
             titles: {
@@ -1401,6 +1420,8 @@ export interface I18nResources {
                 spaces: string;
                 space: string;
                 collection: string;
+                collections: string;
+                forms: string;
             };
         };
         requireAuth: {
@@ -1470,6 +1491,13 @@ export interface I18nResources {
                 createdOn: string;
                 noDescription: string;
                 back: string;
+            };
+            modules: {
+                title: string;
+                loading: string;
+                empty: string;
+                collections: string;
+                forms: string;
             };
         };
         pane: {
@@ -1615,6 +1643,22 @@ export interface I18nResources {
                     autoQuality: string;
                 };
                 openOriginal: string;
+            };
+        };
+        forms: {
+            title: string;
+            loading: string;
+            list: {
+                searchLabel: string;
+                empty: string;
+                noResults: string;
+            };
+            delete: {
+                button: string;
+                heading: string;
+                body: string;
+                confirm: string;
+                success: string;
             };
         };
     };

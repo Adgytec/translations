@@ -1,5 +1,5 @@
 {
-    "name-already-exists": "Un espace portant ce nom existe déjà.",
+    "name-already-exists": "Ce nom est déjà utilisé.",
     "space-not-found": "L’espace est introuvable.",
     "space-not-empty": "L’espace contient encore du contenu. Supprimez d’abord ses collections et ses formulaires.",
     "invalid-space-kind": "Ce type d’espace n’est pas pris en charge.",
@@ -7,5 +7,6 @@
     "collection-not-found": "La collection est introuvable.",
     "allowed-types-not-extended": "Les types autorisés peuvent seulement être ajoutés, pas retirés.",
     "item-type-not-allowed": "Cette collection n’accepte pas ce type de fichier.",
-    "collection-item-not-found": "L’élément est introuvable."
+    "collection-item-not-found": "L’élément est introuvable.",
+    "form-not-found": "Le formulaire est introuvable."
 }

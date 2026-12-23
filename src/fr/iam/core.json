@@ -11,14 +11,20 @@
         },
         "items": {
             "home": "Accueil",
-            "invites": "Invitations"
+            "invites": "Invitations",
+            "workspace": "Espace de travail",
+            "userGroup": "Groupe d'utilisateurs",
+            "role": "Rôle",
+            "policy": "Politique",
+            "module": "Module"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Ouvrir les paramètres",
         "settingsTooltip": "Paramètres",
         "accountMenuAriaLabel": "Menu du compte",
-        "accountProfile": "Profil du compte"
+        "accountProfile": "Profil du compte",
+        "breadcrumbsAriaLabel": "Fil d’Ariane"
     },
     "routes": {
         "titles": {

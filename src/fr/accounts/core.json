@@ -24,7 +24,8 @@
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Ouvrir les paramètres",
         "settingsTooltip": "Paramètres",
-        "accountMenuAriaLabel": "Menu du compte"
+        "accountMenuAriaLabel": "Menu du compte",
+        "breadcrumbsAriaLabel": "Fil d’Ariane"
     },
     "requireAuth": {
         "eyebrow": "Authentification requise",

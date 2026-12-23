@@ -24,7 +24,8 @@
         "menuTooltip": "Menu",
         "openSettingsAriaLabel": "Open settings",
         "settingsTooltip": "Settings",
-        "accountMenuAriaLabel": "Account menu"
+        "accountMenuAriaLabel": "Account menu",
+        "breadcrumbsAriaLabel": "Breadcrumbs"
     },
     "requireAuth": {
         "eyebrow": "Authentication required",
