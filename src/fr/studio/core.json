@@ -39,7 +39,8 @@
             "collections": "Adgytec Studio : Collections",
             "forms": "Adgytec Studio : Formulaires",
             "newForm": "Adgytec Studio : Nouveau formulaire",
-            "editForm": "Adgytec Studio : Modifier le formulaire"
+            "editForm": "Adgytec Studio : Modifier le formulaire",
+            "formResponses": "Adgytec Studio : Réponses du formulaire"
         }
     },
     "requireAuth": {
@@ -449,7 +450,12 @@
             "fileLimits_one": "Un fichier de {{size}} au plus.",
             "fileLimits_many": "Jusqu'à {{count}} de fichiers de {{size}} au plus chacun.",
             "fileLimits_other": "Jusqu'à {{count}} fichiers de {{size}} au plus chacun.",
-            "requiredHint": "* Réponse nécessaire"
+            "requiredHint": "* Réponse nécessaire",
+            "yes": "Oui",
+            "no": "Non",
+            "files_one": "{{count}} fichier",
+            "files_other": "{{count}} fichiers",
+            "files_many": "{{count}} de fichiers"
         },
         "answerProblems": {
             "required": "Ceci est nécessaire.",
@@ -469,6 +475,33 @@
             "tooManyFiles": "Choisissez au plus {{limit}} fichiers.",
             "fileType": "« {{file}} » n'est pas d'un type autorisé.",
             "fileSize": "« {{file}} » dépasse {{limit}}."
+        },
+        "filters": {
+            "title": "Filtres",
+            "any": "Peu importe",
+            "from": "{{label}}, à partir de",
+            "to": "{{label}}, jusqu'à",
+            "apply": "Appliquer",
+            "clear": "Tout effacer"
+        },
+        "responses": {
+            "title": "Réponses",
+            "one": "Réponse",
+            "search": "Rechercher des réponses",
+            "empty": "Aucune réponse pour le moment",
+            "noResults": "Aucune réponse trouvée",
+            "loading": "Chargement des réponses...",
+            "loadingOne": "Chargement de la réponse...",
+            "untitled": "Réponse sans texte",
+            "submitted": "Envoyée le {{date}}",
+            "noAnswer": "Sans réponse",
+            "fileMissing": "Ce fichier est encore en cours de téléversement, ou il n'a pas été accepté.",
+            "delete": {
+                "button": "Supprimer",
+                "heading": "Supprimer la réponse ?",
+                "body": "La réponse sera supprimée. Cette action est irréversible.",
+                "success": "Réponse supprimée."
+            }
         }
     }
 }

@@ -39,7 +39,8 @@
             "collections": "Adgytec Studio: Collections",
             "forms": "Adgytec Studio: Forms",
             "newForm": "Adgytec Studio: New Form",
-            "editForm": "Adgytec Studio: Edit Form"
+            "editForm": "Adgytec Studio: Edit Form",
+            "formResponses": "Adgytec Studio: Form Responses"
         }
     },
     "requireAuth": {
@@ -447,7 +448,11 @@
             "removeFile": "Remove {{name}}",
             "fileLimits_one": "One file of up to {{size}}.",
             "fileLimits_other": "Up to {{count}} files of up to {{size}} each.",
-            "requiredHint": "* Needs an answer"
+            "requiredHint": "* Needs an answer",
+            "yes": "Yes",
+            "no": "No",
+            "files_one": "{{count}} file",
+            "files_other": "{{count}} files"
         },
         "answerProblems": {
             "required": "This is needed.",
@@ -467,6 +472,33 @@
             "tooManyFiles": "Choose at most {{limit}} files.",
             "fileType": "“{{file}}” is not of an allowed type.",
             "fileSize": "“{{file}}” is larger than {{limit}}."
+        },
+        "filters": {
+            "title": "Filters",
+            "any": "Any",
+            "from": "{{label}}, from",
+            "to": "{{label}}, to",
+            "apply": "Apply",
+            "clear": "Clear all"
+        },
+        "responses": {
+            "title": "Responses",
+            "one": "Response",
+            "search": "Search responses",
+            "empty": "No responses yet",
+            "noResults": "No responses found",
+            "loading": "Loading responses...",
+            "loadingOne": "Loading response...",
+            "untitled": "Response without texts",
+            "submitted": "Submitted {{date}}",
+            "noAnswer": "Not answered",
+            "fileMissing": "This file is still uploading, or it was not accepted.",
+            "delete": {
+                "button": "Delete",
+                "heading": "Delete response?",
+                "body": "The response will be deleted. This cannot be undone.",
+                "success": "Response deleted."
+            }
         }
     }
 }

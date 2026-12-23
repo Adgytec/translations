@@ -1389,6 +1389,7 @@ export interface I18nResources {
         "collection-item-not-found": string;
         "form-not-found": string;
         "schema-structure-changed": string;
+        "response-not-found": string;
     };
     "studio/core": {
         appName: string;
@@ -1432,6 +1433,7 @@ export interface I18nResources {
                 forms: string;
                 newForm: string;
                 editForm: string;
+                formResponses: string;
             };
         };
         requireAuth: {
@@ -1840,6 +1842,10 @@ export interface I18nResources {
                 fileLimits_one: string;
                 fileLimits_other: string;
                 requiredHint: string;
+                yes: string;
+                no: string;
+                files_one: string;
+                files_other: string;
             };
             answerProblems: {
                 required: string;
@@ -1859,6 +1865,33 @@ export interface I18nResources {
                 tooManyFiles: string;
                 fileType: string;
                 fileSize: string;
+            };
+            filters: {
+                title: string;
+                any: string;
+                from: string;
+                to: string;
+                apply: string;
+                clear: string;
+            };
+            responses: {
+                title: string;
+                one: string;
+                search: string;
+                empty: string;
+                noResults: string;
+                loading: string;
+                loadingOne: string;
+                untitled: string;
+                submitted: string;
+                noAnswer: string;
+                fileMissing: string;
+                delete: {
+                    button: string;
+                    heading: string;
+                    body: string;
+                    success: string;
+                };
             };
         };
     };
