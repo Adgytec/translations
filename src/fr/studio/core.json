@@ -425,7 +425,8 @@
             "noFields": "Ajoutez au moins un champ.",
             "tooManyFields": "Un formulaire peut avoir au plus {{max, number}} champs.",
             "tooManyFiles": "Tous les champs de fichiers réunis peuvent accepter au plus {{max, number}} fichiers.",
-            "optionTaken": "Une option enregistrée a d'abord été créée avec ce nom. Utilisez-en un autre."
+            "optionTaken": "Une option enregistrée a d'abord été créée avec ce nom. Utilisez-en un autre.",
+            "webAddress": "Saisissez une adresse complète, par exemple https://example.com/terms."
         },
         "edit": {
             "title": "Modifier le formulaire",
@@ -523,6 +524,15 @@
                 "heading": "Quitter sans les fichiers ?",
                 "body": "Les réponses sont enregistrées, mais tous les fichiers ne sont pas téléversés. Ils ne pourront pas être ajoutés plus tard."
             }
+        },
+        "links": {
+            "title": "Liens",
+            "hint": "Affichés sous le champ et ouverts dans un nouvel onglet, par exemple vos conditions d'utilisation.",
+            "link": "Lien {{number}}",
+            "label": "Texte du lien",
+            "url": "Adresse web",
+            "remove": "Supprimer le lien {{number}}",
+            "add": "Ajouter un lien"
         }
     }
 }

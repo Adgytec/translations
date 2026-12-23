@@ -1818,6 +1818,7 @@ export interface I18nResources {
                 tooManyFields: string;
                 tooManyFiles: string;
                 optionTaken: string;
+                webAddress: string;
             };
             edit: {
                 title: string;
@@ -1913,6 +1914,15 @@ export interface I18nResources {
                     heading: string;
                     body: string;
                 };
+            };
+            links: {
+                title: string;
+                hint: string;
+                link: string;
+                label: string;
+                url: string;
+                remove: string;
+                add: string;
             };
         };
     };

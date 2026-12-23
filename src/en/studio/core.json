@@ -424,7 +424,8 @@
             "noFields": "Add at least one field.",
             "tooManyFields": "A form can have at most {{max, number}} fields.",
             "tooManyFiles": "All file fields together can take at most {{max, number}} files.",
-            "optionTaken": "A saved option was first created with this name. Use another one."
+            "optionTaken": "A saved option was first created with this name. Use another one.",
+            "webAddress": "Enter a full address, such as https://example.com/terms."
         },
         "edit": {
             "title": "Edit form",
@@ -520,6 +521,15 @@
                 "heading": "Leave without the files?",
                 "body": "The answers are saved, but not all files are uploaded. They cannot be added later."
             }
+        },
+        "links": {
+            "title": "Links",
+            "hint": "Shown below the field and opened in a new tab, such as your terms of service.",
+            "link": "Link {{number}}",
+            "label": "Link text",
+            "url": "Web address",
+            "remove": "Remove link {{number}}",
+            "add": "Add link"
         }
     }
 }
