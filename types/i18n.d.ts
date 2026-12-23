@@ -1572,6 +1572,8 @@ export interface I18nResources {
                     done: string;
                     failed: string;
                 };
+                preview: string;
+                removeFile: string;
             };
             edit: {
                 button: string;

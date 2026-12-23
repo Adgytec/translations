@@ -196,7 +196,9 @@
             "state": {
                 "done": "Téléversé",
                 "failed": "Échec"
-            }
+            },
+            "preview": "Aperçu",
+            "removeFile": "Retirer"
         },
         "edit": {
             "button": "Modifier le titre",

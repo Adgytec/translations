@@ -195,7 +195,9 @@
             "state": {
                 "done": "Uploaded",
                 "failed": "Failed"
-            }
+            },
+            "preview": "Preview",
+            "removeFile": "Remove"
         },
         "edit": {
             "button": "Edit title",
