@@ -40,7 +40,8 @@
             "forms": "Adgytec Studio: Forms",
             "newForm": "Adgytec Studio: New Form",
             "editForm": "Adgytec Studio: Edit Form",
-            "formResponses": "Adgytec Studio: Form Responses"
+            "formResponses": "Adgytec Studio: Form Responses",
+            "answerForm": "Adgytec Studio: Answer Form"
         }
     },
     "requireAuth": {
@@ -471,7 +472,8 @@
             "tooManyChosen": "Choose at most {{limit}}.",
             "tooManyFiles": "Choose at most {{limit}} files.",
             "fileType": "“{{file}}” is not of an allowed type.",
-            "fileSize": "“{{file}}” is larger than {{limit}}."
+            "fileSize": "“{{file}}” is larger than {{limit}}.",
+            "refused": "This answer was not accepted."
         },
         "filters": {
             "title": "Filters",
@@ -498,6 +500,25 @@
                 "heading": "Delete response?",
                 "body": "The response will be deleted. This cannot be undone.",
                 "success": "Response deleted."
+            }
+        },
+        "respond": {
+            "title": "Answer",
+            "submit": "Send response",
+            "uploading": "Uploading files...",
+            "failed": "Your answers are saved, but these files could not be uploaded:",
+            "retry": "Try again",
+            "sent": "Response sent",
+            "sentHint": "Your answers are saved.",
+            "again": "Send another response",
+            "seeResponses": "See responses",
+            "leave": {
+                "heading": "Leave the form?",
+                "body": "Your answers are not sent. They will be lost if you leave."
+            },
+            "leaveFiles": {
+                "heading": "Leave without the files?",
+                "body": "The answers are saved, but not all files are uploaded. They cannot be added later."
             }
         }
     }

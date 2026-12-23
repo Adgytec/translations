@@ -40,7 +40,8 @@
             "forms": "Adgytec Studio : Formulaires",
             "newForm": "Adgytec Studio : Nouveau formulaire",
             "editForm": "Adgytec Studio : Modifier le formulaire",
-            "formResponses": "Adgytec Studio : Réponses du formulaire"
+            "formResponses": "Adgytec Studio : Réponses du formulaire",
+            "answerForm": "Adgytec Studio : Répondre au formulaire"
         }
     },
     "requireAuth": {
@@ -474,7 +475,8 @@
             "tooManyChosen": "Choisissez-en au plus {{limit}}.",
             "tooManyFiles": "Choisissez au plus {{limit}} fichiers.",
             "fileType": "« {{file}} » n'est pas d'un type autorisé.",
-            "fileSize": "« {{file}} » dépasse {{limit}}."
+            "fileSize": "« {{file}} » dépasse {{limit}}.",
+            "refused": "Cette réponse n'a pas été acceptée."
         },
         "filters": {
             "title": "Filtres",
@@ -501,6 +503,25 @@
                 "heading": "Supprimer la réponse ?",
                 "body": "La réponse sera supprimée. Cette action est irréversible.",
                 "success": "Réponse supprimée."
+            }
+        },
+        "respond": {
+            "title": "Répondre",
+            "submit": "Envoyer la réponse",
+            "uploading": "Téléversement des fichiers...",
+            "failed": "Vos réponses sont enregistrées, mais ces fichiers n'ont pas pu être téléversés :",
+            "retry": "Réessayer",
+            "sent": "Réponse envoyée",
+            "sentHint": "Vos réponses sont enregistrées.",
+            "again": "Envoyer une autre réponse",
+            "seeResponses": "Voir les réponses",
+            "leave": {
+                "heading": "Quitter le formulaire ?",
+                "body": "Vos réponses ne sont pas envoyées. Elles seront perdues si vous quittez."
+            },
+            "leaveFiles": {
+                "heading": "Quitter sans les fichiers ?",
+                "body": "Les réponses sont enregistrées, mais tous les fichiers ne sont pas téléversés. Ils ne pourront pas être ajoutés plus tard."
             }
         }
     }

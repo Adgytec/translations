@@ -1434,6 +1434,7 @@ export interface I18nResources {
                 newForm: string;
                 editForm: string;
                 formResponses: string;
+                answerForm: string;
             };
         };
         requireAuth: {
@@ -1865,6 +1866,7 @@ export interface I18nResources {
                 tooManyFiles: string;
                 fileType: string;
                 fileSize: string;
+                refused: string;
             };
             filters: {
                 title: string;
@@ -1891,6 +1893,25 @@ export interface I18nResources {
                     heading: string;
                     body: string;
                     success: string;
+                };
+            };
+            respond: {
+                title: string;
+                submit: string;
+                uploading: string;
+                failed: string;
+                retry: string;
+                sent: string;
+                sentHint: string;
+                again: string;
+                seeResponses: string;
+                leave: {
+                    heading: string;
+                    body: string;
+                };
+                leaveFiles: {
+                    heading: string;
+                    body: string;
                 };
             };
         };
