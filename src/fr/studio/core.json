@@ -7,7 +7,8 @@
         "sections": {
             "general": "Général",
             "workspaces": "Espaces de travail",
-            "spaces": "Espaces"
+            "spaces": "Espaces",
+            "platform": "Plateforme"
         },
         "items": {
             "home": "Accueil",
@@ -18,7 +19,8 @@
             "space": "Espace",
             "collection": "Collection",
             "allWorkspaces": "Tous les espaces de travail",
-            "form": "Formulaire"
+            "form": "Formulaire",
+            "platformWorkspaces": "Gérer les espaces de travail"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -41,7 +43,8 @@
             "newForm": "Adgytec Studio : Nouveau formulaire",
             "editForm": "Adgytec Studio : Modifier le formulaire",
             "formResponses": "Adgytec Studio : Réponses du formulaire",
-            "answerForm": "Adgytec Studio : Répondre au formulaire"
+            "answerForm": "Adgytec Studio : Répondre au formulaire",
+            "platform": "Adgytec Studio : Plateforme"
         }
     },
     "requireAuth": {
@@ -197,7 +200,8 @@
             "none": "Aucun fichier choisi",
             "reason": {
                 "size": "Trop volumineux",
-                "count": "Trop de fichiers"
+                "count": "Trop de fichiers",
+                "type": "Type non autorisé"
             },
             "state": {
                 "done": "Téléversé",
@@ -246,6 +250,16 @@
                 "autoQuality": "Auto ({{quality}})"
             },
             "openOriginal": "Ouvrir l’original"
+        },
+        "selection": {
+            "label": "Éléments sélectionnés",
+            "clear": "Effacer la sélection",
+            "count_one": "{{count}} sélectionné",
+            "count_other": "{{count}} sélectionnés",
+            "heading": "Supprimer les éléments sélectionnés ?",
+            "body_one": "{{count}} élément sera supprimé. Cette action est irréversible. Son fichier n’est pas supprimé.",
+            "body_other": "{{count}} éléments seront supprimés. Cette action est irréversible. Leurs fichiers ne sont pas supprimés.",
+            "success": "Éléments supprimés."
         }
     },
     "forms": {
@@ -300,10 +314,8 @@
             "patternHint": "Une expression régulière à laquelle toute la réponse doit correspondre, comme [A-Z]{3}-[0-9]+",
             "minLength": "Minimum de caractères",
             "maxLength": "Maximum de caractères",
-            "min": "Plus petit",
-            "max": "Plus grand",
-            "earliest": "Au plus tôt",
-            "latest": "Au plus tard",
+            "min": "Minimum",
+            "max": "Maximum",
             "minSelected": "Minimum de choix",
             "maxSelected": "Maximum de choix",
             "maxFiles": "Maximum de fichiers",
@@ -463,7 +475,6 @@
             "noResults": "Aucune réponse trouvée",
             "loading": "Chargement des réponses...",
             "loadingOne": "Chargement de la réponse...",
-            "untitled": "Réponse sans texte",
             "submitted": "Envoyée le {{date}}",
             "noAnswer": "Sans réponse",
             "fileMissing": "Ce fichier est encore en cours de téléversement, ou il n'a pas été accepté.",
@@ -472,7 +483,9 @@
                 "heading": "Supprimer la réponse ?",
                 "body": "La réponse sera supprimée. Cette action est irréversible.",
                 "success": "Réponse supprimée."
-            }
+            },
+            "date": "Envoyée le",
+            "actions": "Actions"
         },
         "respond": {
             "title": "Répondre",
@@ -504,12 +517,20 @@
         },
         "allowedTypes": {
             "label": "Types autorisés",
-            "image": "Images",
+            "image": "Toutes les images",
             "imageHint": "Tous les formats d’image",
-            "video": "Vidéos",
+            "video": "Toutes les vidéos",
             "videoHint": "Tous les formats vidéo",
-            "files": "Documents et autres fichiers",
-            "filesHint": "Documents, audio, polices et texte"
+            "audio": "Tous les fichiers audio",
+            "audioHint": "Tous les formats audio",
+            "any": "Tout fichier",
+            "anyHint": "Fichiers de tous les types",
+            "advanced": "Avancé",
+            "custom": "Type personnalisé",
+            "customHint": "Un type tel que application/pdf, ou une famille entière telle que audio/",
+            "invalid": "Saisissez un type tel que application/pdf ou audio/",
+            "add": "Ajouter",
+            "fixed": "Ne peut plus être modifié après la création de la collection"
         },
         "tabs": {
             "label": "Paramètres",
@@ -522,6 +543,11 @@
             "fields": "Champs",
             "next": "Suivant",
             "back": "Retour"
+        }
+    },
+    "platform": {
+        "workspaces": {
+            "title": "Tous les espaces de travail"
         }
     }
 }

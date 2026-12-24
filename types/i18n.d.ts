@@ -1381,9 +1381,9 @@ export interface I18nResources {
         "name-already-exists": string;
         "space-not-found": string;
         "space-not-empty": string;
-        "invalid-space-kind": string;
-        limit: string;
+        "limit-reached": string;
         "collection-not-found": string;
+        "item-type-not-allowed": string;
         "collection-item-not-found": string;
         "form-not-found": string;
         "schema-structure-changed": string;
@@ -1399,6 +1399,7 @@ export interface I18nResources {
                 general: string;
                 workspaces: string;
                 spaces: string;
+                platform: string;
             };
             items: {
                 home: string;
@@ -1410,6 +1411,7 @@ export interface I18nResources {
                 collection: string;
                 allWorkspaces: string;
                 form: string;
+                platformWorkspaces: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1433,6 +1435,7 @@ export interface I18nResources {
                 editForm: string;
                 formResponses: string;
                 answerForm: string;
+                platform: string;
             };
         };
         requireAuth: {
@@ -1588,6 +1591,7 @@ export interface I18nResources {
                 reason: {
                     size: string;
                     count: string;
+                    type: string;
                 };
                 state: {
                     done: string;
@@ -1636,6 +1640,16 @@ export interface I18nResources {
                     autoQuality: string;
                 };
                 openOriginal: string;
+            };
+            selection: {
+                label: string;
+                clear: string;
+                count_one: string;
+                count_other: string;
+                heading: string;
+                body_one: string;
+                body_other: string;
+                success: string;
             };
         };
         forms: {
@@ -1692,8 +1706,6 @@ export interface I18nResources {
                 maxLength: string;
                 min: string;
                 max: string;
-                earliest: string;
-                latest: string;
                 minSelected: string;
                 maxSelected: string;
                 maxFiles: string;
@@ -1851,7 +1863,6 @@ export interface I18nResources {
                 noResults: string;
                 loading: string;
                 loadingOne: string;
-                untitled: string;
                 submitted: string;
                 noAnswer: string;
                 fileMissing: string;
@@ -1861,6 +1872,8 @@ export interface I18nResources {
                     body: string;
                     success: string;
                 };
+                date: string;
+                actions: string;
             };
             respond: {
                 title: string;
@@ -1896,8 +1909,16 @@ export interface I18nResources {
                 imageHint: string;
                 video: string;
                 videoHint: string;
-                files: string;
-                filesHint: string;
+                audio: string;
+                audioHint: string;
+                any: string;
+                anyHint: string;
+                advanced: string;
+                custom: string;
+                customHint: string;
+                invalid: string;
+                add: string;
+                fixed: string;
             };
             tabs: {
                 label: string;
@@ -1910,6 +1931,11 @@ export interface I18nResources {
                 fields: string;
                 next: string;
                 back: string;
+            };
+        };
+        platform: {
+            workspaces: {
+                title: string;
             };
         };
     };

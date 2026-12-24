@@ -7,7 +7,8 @@
         "sections": {
             "general": "General",
             "workspaces": "Workspaces",
-            "spaces": "Spaces"
+            "spaces": "Spaces",
+            "platform": "Platform"
         },
         "items": {
             "home": "Home",
@@ -18,7 +19,8 @@
             "space": "Space",
             "collection": "Collection",
             "allWorkspaces": "All workspaces",
-            "form": "Form"
+            "form": "Form",
+            "platformWorkspaces": "Manage workspaces"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -41,7 +43,8 @@
             "newForm": "Adgytec Studio: New Form",
             "editForm": "Adgytec Studio: Edit Form",
             "formResponses": "Adgytec Studio: Form Responses",
-            "answerForm": "Adgytec Studio: Answer Form"
+            "answerForm": "Adgytec Studio: Answer Form",
+            "platform": "Adgytec Studio: Platform"
         }
     },
     "requireAuth": {
@@ -196,7 +199,8 @@
             "none": "No files chosen",
             "reason": {
                 "size": "Too large",
-                "count": "Too many files"
+                "count": "Too many files",
+                "type": "Type not allowed"
             },
             "state": {
                 "done": "Uploaded",
@@ -245,6 +249,16 @@
                 "autoQuality": "Auto ({{quality}})"
             },
             "openOriginal": "Open original"
+        },
+        "selection": {
+            "label": "Selected items",
+            "clear": "Clear selection",
+            "count_one": "{{count}} selected",
+            "count_other": "{{count}} selected",
+            "heading": "Delete selected items?",
+            "body_one": "{{count}} item will be deleted. This cannot be undone. Its file is not removed.",
+            "body_other": "{{count}} items will be deleted. This cannot be undone. Their files are not removed.",
+            "success": "Items deleted."
         }
     },
     "forms": {
@@ -299,10 +313,8 @@
             "patternHint": "A regular expression the whole answer has to match, such as [A-Z]{3}-[0-9]+",
             "minLength": "Fewest characters",
             "maxLength": "Most characters",
-            "min": "Smallest",
-            "max": "Largest",
-            "earliest": "Earliest",
-            "latest": "Latest",
+            "min": "Minimum",
+            "max": "Maximum",
             "minSelected": "Fewest choices",
             "maxSelected": "Most choices",
             "maxFiles": "Most files",
@@ -460,7 +472,6 @@
             "noResults": "No responses found",
             "loading": "Loading responses...",
             "loadingOne": "Loading response...",
-            "untitled": "Response without texts",
             "submitted": "Submitted {{date}}",
             "noAnswer": "Not answered",
             "fileMissing": "This file is still uploading, or it was not accepted.",
@@ -469,7 +480,9 @@
                 "heading": "Delete response?",
                 "body": "The response will be deleted. This cannot be undone.",
                 "success": "Response deleted."
-            }
+            },
+            "date": "Submitted",
+            "actions": "Actions"
         },
         "respond": {
             "title": "Answer",
@@ -501,12 +514,20 @@
         },
         "allowedTypes": {
             "label": "Allowed types",
-            "image": "Images",
-            "imageHint": "All image formats",
-            "video": "Videos",
-            "videoHint": "All video formats",
-            "files": "Documents and other files",
-            "filesHint": "Documents, audio, fonts and text"
+            "image": "All images",
+            "imageHint": "Every image format",
+            "video": "All videos",
+            "videoHint": "Every video format",
+            "audio": "All audio",
+            "audioHint": "Every audio format",
+            "any": "Any file",
+            "anyHint": "Files of every type",
+            "advanced": "Advanced",
+            "custom": "Custom type",
+            "customHint": "A type such as application/pdf, or a whole family such as audio/",
+            "invalid": "Enter a type such as application/pdf or audio/",
+            "add": "Add",
+            "fixed": "Cannot be changed after the collection is created"
         },
         "tabs": {
             "label": "Settings",
@@ -519,6 +540,11 @@
             "fields": "Fields",
             "next": "Next",
             "back": "Back"
+        }
+    },
+    "platform": {
+        "workspaces": {
+            "title": "All workspaces"
         }
     }
 }
