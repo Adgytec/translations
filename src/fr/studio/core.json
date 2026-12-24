@@ -291,9 +291,6 @@
             "select": "Liste déroulante",
             "combobox": "Liste déroulante avec recherche"
         },
-        "groups": {
-            "responses": "Réponses"
-        },
         "settings": {
             "label": "Libellé",
             "help": "Texte d'aide (facultatif)",
@@ -316,10 +313,6 @@
             "maxSizeHint": "Jusqu'à 50 Mo",
             "display": "Affichage",
             "displayHint": "Au-delà de 5 options, elles s'affichent dans une liste déroulante.",
-            "search": "Recherche",
-            "searchHint": "Les réponses peuvent être trouvées grâce à ce champ.",
-            "filter": "Filtre",
-            "filterHint": "La liste des réponses peut être filtrée selon ce champ.",
             "id": "Identifiant du champ",
             "idHint": "Nomme la réponse dans l'API. Créé à partir du libellé s'il est laissé vide."
         },
@@ -376,8 +369,7 @@
             "fixedFields": "Les champs, leurs types et leurs identifiants. Aucun ne peut être ajouté ou retiré.",
             "fixedRules": "Les règles, comme obligatoire ou le maximum de caractères.",
             "fixedOptions": "Les options actuelles. De nouvelles peuvent être ajoutées.",
-            "fixedSearch": "Les réponses qui peuvent être recherchées.",
-            "editable": "Les noms, les libellés, les textes d'aide, l'ordre, les filtres et l'affichage des options peuvent changer plus tard."
+            "editable": "Les noms, les libellés, les textes d'aide, l'ordre et l'affichage des options peuvent changer plus tard."
         },
         "leave": {
             "heading": "Quitter sans enregistrer ?",
@@ -468,7 +460,6 @@
         "responses": {
             "title": "Réponses",
             "one": "Réponse",
-            "search": "Rechercher des réponses",
             "empty": "Aucune réponse pour le moment",
             "noResults": "Aucune réponse trouvée",
             "loading": "Chargement des réponses...",
@@ -525,6 +516,13 @@
             "label": "Paramètres",
             "details": "Détails",
             "rules": "Règles"
+        },
+        "steps": {
+            "label": "Étapes",
+            "details": "Détails du formulaire",
+            "fields": "Champs",
+            "next": "Suivant",
+            "back": "Retour"
         }
     }
 }

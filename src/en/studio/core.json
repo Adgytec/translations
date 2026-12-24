@@ -290,9 +290,6 @@
             "select": "Dropdown",
             "combobox": "Dropdown with search"
         },
-        "groups": {
-            "responses": "Responses"
-        },
         "settings": {
             "label": "Label",
             "help": "Help text (optional)",
@@ -315,10 +312,6 @@
             "maxSizeHint": "Up to 50 MB",
             "display": "Shown as",
             "displayHint": "More than 5 options are shown in a dropdown.",
-            "search": "Search",
-            "searchHint": "Responses can be found by this answer.",
-            "filter": "Filter",
-            "filterHint": "The list of responses can be filtered by this answer.",
             "id": "Field id",
             "idHint": "Names the answer in the API. Made from the label when left empty."
         },
@@ -375,8 +368,7 @@
             "fixedFields": "The fields, their types and their ids. None can be added or removed.",
             "fixedRules": "The rules, such as required or the most characters.",
             "fixedOptions": "The options there are now. New ones can be added.",
-            "fixedSearch": "Which answers can be searched.",
-            "editable": "Names, labels, help texts, the order, filters and how options are shown can change later."
+            "editable": "Names, labels, help texts, the order and how options are shown can change later."
         },
         "leave": {
             "heading": "Leave without saving?",
@@ -465,7 +457,6 @@
         "responses": {
             "title": "Responses",
             "one": "Response",
-            "search": "Search responses",
             "empty": "No responses yet",
             "noResults": "No responses found",
             "loading": "Loading responses...",
@@ -522,6 +513,13 @@
             "label": "Settings",
             "details": "Details",
             "rules": "Rules"
+        },
+        "steps": {
+            "label": "Steps",
+            "details": "Form details",
+            "fields": "Fields",
+            "next": "Next",
+            "back": "Back"
         }
     }
 }

@@ -1681,9 +1681,6 @@ export interface I18nResources {
                 select: string;
                 combobox: string;
             };
-            groups: {
-                responses: string;
-            };
             settings: {
                 label: string;
                 help: string;
@@ -1706,10 +1703,6 @@ export interface I18nResources {
                 maxSizeHint: string;
                 display: string;
                 displayHint: string;
-                search: string;
-                searchHint: string;
-                filter: string;
-                filterHint: string;
                 id: string;
                 idHint: string;
             };
@@ -1766,7 +1759,6 @@ export interface I18nResources {
                 fixedFields: string;
                 fixedRules: string;
                 fixedOptions: string;
-                fixedSearch: string;
                 editable: string;
             };
             leave: {
@@ -1856,7 +1848,6 @@ export interface I18nResources {
             responses: {
                 title: string;
                 one: string;
-                search: string;
                 empty: string;
                 noResults: string;
                 loading: string;
@@ -1913,6 +1904,13 @@ export interface I18nResources {
                 label: string;
                 details: string;
                 rules: string;
+            };
+            steps: {
+                label: string;
+                details: string;
+                fields: string;
+                next: string;
+                back: string;
             };
         };
     };
