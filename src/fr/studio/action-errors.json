@@ -8,5 +8,8 @@
     "collection-item-not-found": "L’élément est introuvable.",
     "form-not-found": "Le formulaire est introuvable.",
     "schema-structure-changed": "Ce formulaire a été modifié entre-temps. Rechargez la page et réessayez.",
-    "response-not-found": "La réponse est introuvable."
+    "response-not-found": "La réponse est introuvable.",
+    "response-update-not-allowed": "Ce formulaire ne permet pas de modifier les réponses.",
+    "response-not-own": "Seule la personne qui a envoyé une réponse peut la modifier.",
+    "response-changed": "Cette réponse a été modifiée entre-temps. Rechargez la page et réessayez."
 }

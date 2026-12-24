@@ -367,7 +367,9 @@
             "description": "Description (facultative)",
             "descriptionPlaceholder": "À quoi sert ce formulaire ?",
             "public": "Tout le monde peut répondre",
-            "publicHint": "Accepte les réponses sans connexion. Sinon, seuls les membres de l'espace de travail peuvent répondre."
+            "publicHint": "Accepte les réponses sans connexion. Sinon, seuls les membres de l'espace de travail peuvent répondre.",
+            "update": "Les réponses peuvent être modifiées",
+            "updateHint": "Les membres de l’espace de travail peuvent modifier les réponses qu’ils ont envoyées."
         },
         "create": {
             "title": "Nouveau formulaire",
@@ -485,7 +487,13 @@
                 "success": "Réponse supprimée."
             },
             "date": "Envoyée le",
-            "actions": "Actions"
+            "actions": "Actions",
+            "edit": "Modifier",
+            "editTitle": "Modifier la réponse",
+            "edited": "Modifiée le {{date}}",
+            "cancel": "Annuler",
+            "save": "Enregistrer",
+            "uploadedFile": "Fichier envoyé {{number}}"
         },
         "respond": {
             "title": "Répondre",

@@ -1388,6 +1388,9 @@ export interface I18nResources {
         "form-not-found": string;
         "schema-structure-changed": string;
         "response-not-found": string;
+        "response-update-not-allowed": string;
+        "response-not-own": string;
+        "response-changed": string;
     };
     "studio/core": {
         appName: string;
@@ -1758,6 +1761,8 @@ export interface I18nResources {
                 descriptionPlaceholder: string;
                 public: string;
                 publicHint: string;
+                update: string;
+                updateHint: string;
             };
             create: {
                 title: string;
@@ -1874,6 +1879,12 @@ export interface I18nResources {
                 };
                 date: string;
                 actions: string;
+                edit: string;
+                editTitle: string;
+                edited: string;
+                cancel: string;
+                save: string;
+                uploadedFile: string;
             };
             respond: {
                 title: string;

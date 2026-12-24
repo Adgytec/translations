@@ -366,7 +366,9 @@
             "description": "Description (optional)",
             "descriptionPlaceholder": "What is this form for?",
             "public": "Anyone can answer",
-            "publicHint": "Takes responses without signing in. Otherwise only members of the workspace can answer."
+            "publicHint": "Takes responses without signing in. Otherwise only members of the workspace can answer.",
+            "update": "Responses can be edited",
+            "updateHint": "Members of the workspace can change the responses they sent."
         },
         "create": {
             "title": "New form",
@@ -482,7 +484,13 @@
                 "success": "Response deleted."
             },
             "date": "Submitted",
-            "actions": "Actions"
+            "actions": "Actions",
+            "edit": "Edit",
+            "editTitle": "Edit response",
+            "edited": "Edited {{date}}",
+            "cancel": "Cancel",
+            "save": "Save",
+            "uploadedFile": "Uploaded file {{number}}"
         },
         "respond": {
             "title": "Answer",
