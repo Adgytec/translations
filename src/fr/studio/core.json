@@ -295,7 +295,6 @@
             "label": "Libellé",
             "help": "Texte d'aide (facultatif)",
             "required": "Obligatoire",
-            "mustBeTicked": "Doit être cochée",
             "textRule": "Ce qui peut être saisi",
             "pattern": "Modèle",
             "patternHint": "Une expression régulière à laquelle toute la réponse doit correspondre, comme [A-Z]{3}-[0-9]+",

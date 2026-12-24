@@ -1685,7 +1685,6 @@ export interface I18nResources {
                 label: string;
                 help: string;
                 required: string;
-                mustBeTicked: string;
                 textRule: string;
                 pattern: string;
                 patternHint: string;

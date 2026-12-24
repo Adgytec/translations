@@ -294,7 +294,6 @@
             "label": "Label",
             "help": "Help text (optional)",
             "required": "Required",
-            "mustBeTicked": "Has to be ticked",
             "textRule": "What can be entered",
             "pattern": "Pattern",
             "patternHint": "A regular expression the whole answer has to match, such as [A-Z]{3}-[0-9]+",
