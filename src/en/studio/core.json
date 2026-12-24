@@ -166,24 +166,7 @@
         },
         "detail": {
             "loading": "Loading collection...",
-            "noDescription": "No description",
-            "allowedTypes": "Allowed types"
-        },
-        "allowedTypes": {
-            "label": "Allowed types",
-            "hint": "Types can only be added later, never removed.",
-            "image": "Images",
-            "video": "Videos",
-            "files": "Documents and other files",
-            "other": "Other: {{types}}",
-            "button": "Add types",
-            "title": "Add allowed types",
-            "submit": "Save",
-            "success": "Allowed types updated.",
-            "imageHint": "All image formats",
-            "videoHint": "All video formats",
-            "filesHint": "Documents, audio, fonts and text",
-            "any": "Any file"
+            "noDescription": "No description"
         }
     },
     "items": {
@@ -212,7 +195,6 @@
             "remove": "Remove {{name}}",
             "none": "No files chosen",
             "reason": {
-                "type": "Type not allowed",
                 "size": "Too large",
                 "count": "Too many files"
             },
@@ -528,6 +510,15 @@
             "url": "Web address",
             "remove": "Remove link {{number}}",
             "add": "Add link"
+        },
+        "allowedTypes": {
+            "label": "Allowed types",
+            "image": "Images",
+            "imageHint": "All image formats",
+            "video": "Videos",
+            "videoHint": "All video formats",
+            "files": "Documents and other files",
+            "filesHint": "Documents, audio, fonts and text"
         }
     }
 }

@@ -1384,8 +1384,6 @@ export interface I18nResources {
         "invalid-space-kind": string;
         limit: string;
         "collection-not-found": string;
-        "allowed-types-not-extended": string;
-        "item-type-not-allowed": string;
         "collection-item-not-found": string;
         "form-not-found": string;
         "schema-structure-changed": string;
@@ -1560,23 +1558,6 @@ export interface I18nResources {
             detail: {
                 loading: string;
                 noDescription: string;
-                allowedTypes: string;
-            };
-            allowedTypes: {
-                label: string;
-                hint: string;
-                image: string;
-                video: string;
-                files: string;
-                other: string;
-                button: string;
-                title: string;
-                submit: string;
-                success: string;
-                imageHint: string;
-                videoHint: string;
-                filesHint: string;
-                any: string;
             };
         };
         items: {
@@ -1605,7 +1586,6 @@ export interface I18nResources {
                 remove: string;
                 none: string;
                 reason: {
-                    type: string;
                     size: string;
                     count: string;
                 };
@@ -1921,6 +1901,15 @@ export interface I18nResources {
                 url: string;
                 remove: string;
                 add: string;
+            };
+            allowedTypes: {
+                label: string;
+                image: string;
+                imageHint: string;
+                video: string;
+                videoHint: string;
+                files: string;
+                filesHint: string;
             };
         };
     };

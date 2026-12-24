@@ -166,24 +166,7 @@
         },
         "detail": {
             "loading": "Chargement de la collection...",
-            "noDescription": "Aucune description",
-            "allowedTypes": "Types autorisés"
-        },
-        "allowedTypes": {
-            "label": "Types autorisés",
-            "hint": "Des types pourront être ajoutés plus tard, jamais retirés.",
-            "image": "Images",
-            "video": "Vidéos",
-            "files": "Documents et autres fichiers",
-            "other": "Autres : {{types}}",
-            "button": "Ajouter des types",
-            "title": "Ajouter des types autorisés",
-            "submit": "Enregistrer",
-            "success": "Types autorisés mis à jour.",
-            "imageHint": "Tous les formats d’image",
-            "videoHint": "Tous les formats vidéo",
-            "filesHint": "Documents, audio, polices et texte",
-            "any": "Tout fichier"
+            "noDescription": "Aucune description"
         }
     },
     "items": {
@@ -213,7 +196,6 @@
             "remove": "Retirer {{name}}",
             "none": "Aucun fichier choisi",
             "reason": {
-                "type": "Type non autorisé",
                 "size": "Trop volumineux",
                 "count": "Trop de fichiers"
             },
@@ -531,6 +513,15 @@
             "url": "Adresse web",
             "remove": "Supprimer le lien {{number}}",
             "add": "Ajouter un lien"
+        },
+        "allowedTypes": {
+            "label": "Types autorisés",
+            "image": "Images",
+            "imageHint": "Tous les formats d’image",
+            "video": "Vidéos",
+            "videoHint": "Tous les formats vidéo",
+            "files": "Documents et autres fichiers",
+            "filesHint": "Documents, audio, polices et texte"
         }
     }
 }
