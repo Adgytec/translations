@@ -1655,9 +1655,8 @@ export interface I18nResources {
             };
             types: {
                 text: string;
-                long_text: string;
+                multiline_text: string;
                 number: string;
-                integer: string;
                 date: string;
                 datetime: string;
                 time: string;
@@ -1683,7 +1682,6 @@ export interface I18nResources {
                 combobox: string;
             };
             groups: {
-                rules: string;
                 responses: string;
             };
             settings: {
@@ -1910,6 +1908,11 @@ export interface I18nResources {
                 videoHint: string;
                 files: string;
                 filesHint: string;
+            };
+            tabs: {
+                label: string;
+                details: string;
+                rules: string;
             };
         };
     };

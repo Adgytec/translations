@@ -265,9 +265,8 @@
         },
         "types": {
             "text": "Texte court",
-            "long_text": "Texte long",
+            "multiline_text": "Texte multiligne",
             "number": "Nombre",
-            "integer": "Nombre entier",
             "date": "Date",
             "datetime": "Date et heure",
             "time": "Heure",
@@ -293,7 +292,6 @@
             "combobox": "Liste déroulante avec recherche"
         },
         "groups": {
-            "rules": "Règles",
             "responses": "Réponses"
         },
         "settings": {
@@ -507,7 +505,7 @@
         },
         "links": {
             "title": "Liens",
-            "hint": "Affichés sous le champ et ouverts dans un nouvel onglet, par exemple vos conditions d'utilisation.",
+            "hint": "Affichés sous la case à cocher et ouverts dans un nouvel onglet, par exemple vos conditions d'utilisation.",
             "link": "Lien {{number}}",
             "label": "Texte du lien",
             "url": "Adresse web",
@@ -522,6 +520,11 @@
             "videoHint": "Tous les formats vidéo",
             "files": "Documents et autres fichiers",
             "filesHint": "Documents, audio, polices et texte"
+        },
+        "tabs": {
+            "label": "Paramètres",
+            "details": "Détails",
+            "rules": "Règles"
         }
     }
 }

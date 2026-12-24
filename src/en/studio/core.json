@@ -264,9 +264,8 @@
         },
         "types": {
             "text": "Short text",
-            "long_text": "Long text",
+            "multiline_text": "Multiline text",
             "number": "Number",
-            "integer": "Whole number",
             "date": "Date",
             "datetime": "Date and time",
             "time": "Time",
@@ -292,7 +291,6 @@
             "combobox": "Dropdown with search"
         },
         "groups": {
-            "rules": "Rules",
             "responses": "Responses"
         },
         "settings": {
@@ -504,7 +502,7 @@
         },
         "links": {
             "title": "Links",
-            "hint": "Shown below the field and opened in a new tab, such as your terms of service.",
+            "hint": "Shown below the checkbox and opened in a new tab, such as your terms of service.",
             "link": "Link {{number}}",
             "label": "Link text",
             "url": "Web address",
@@ -519,6 +517,11 @@
             "videoHint": "All video formats",
             "files": "Documents and other files",
             "filesHint": "Documents, audio, fonts and text"
+        },
+        "tabs": {
+            "label": "Settings",
+            "details": "Details",
+            "rules": "Rules"
         }
     }
 }
