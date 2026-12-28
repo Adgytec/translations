@@ -47,7 +47,9 @@
             "answerForm": "Adgytec Studio : Répondre au formulaire",
             "platform": "Adgytec Studio : Plateforme",
             "blogs": "Adgytec Studio : Blogs",
-            "blog": "Adgytec Studio : Blog"
+            "blog": "Adgytec Studio : Blog",
+            "editBlog": "Adgytec Studio : Modifier le blog",
+            "newBlog": "Adgytec Studio : Nouveau blog"
         }
     },
     "requireAuth": {
@@ -613,7 +615,7 @@
         "unpublish": {
             "button": "Dépublier",
             "heading": "Dépublier le blog ?",
-            "body": "Il redevient un brouillon. Le publier à nouveau le compte comme nouveau.",
+            "body": "Sa publication est retirée. Le publier à nouveau le compte comme nouveau.",
             "success": "Blog dépublié."
         },
         "fields": {
@@ -642,9 +644,50 @@
             "chosenTags": "Étiquettes choisies"
         },
         "status": {
-            "draft": "Brouillon",
             "scheduledFor": "Programmé pour le {{date}}",
-            "publishedOn": "Publié le {{date}}"
+            "publishedOn": "Publié le {{date}}",
+            "unpublished": "Non publié"
+        },
+        "editor": {
+            "newTitle": "Nouveau blog",
+            "titleMissing": "Donnez un titre au blog.",
+            "tooManyTags": "Un blog peut avoir 10 étiquettes.",
+            "contentMissing": "Écrivez d'abord quelque chose.",
+            "saved": "Blog enregistré.",
+            "unsaved": "Modifications non enregistrées",
+            "view": "Voir",
+            "details": "Détails",
+            "save": "Enregistrer",
+            "recover": "Vous avez des modifications non enregistrées.",
+            "recoverStale": "Vous avez des modifications non enregistrées, et le blog a été enregistré depuis. Les restaurer remplace ce qui a été enregistré.",
+            "restore": "Restaurer",
+            "discard": "Abandonner",
+            "titlePlaceholder": "Saisissez le titre",
+            "summaryPlaceholder": "Dites de quoi parle le blog",
+            "authorPlaceholder": "Nom de l'auteur",
+            "publication": "Publication",
+            "saveOptions": "Options d'enregistrement",
+            "publishEffect": "Il est publié dès que vous appuyez sur Publier maintenant.",
+            "timeMissing": "Choisissez une date de publication dans le futur.",
+            "saveOnly": "Il est enregistré sans être publié.",
+            "saveFirst": "Enregistrez vos modifications avant de publier.",
+            "removeFile": "Retirer",
+            "cover": "Couverture",
+            "chooseCover": "Choisir une couverture",
+            "replaceCover": "Remplacer la couverture",
+            "fileAdded": "Envoyé à l'enregistrement.",
+            "fileUploading": "Envoi {{percent}} %",
+            "fileFailed": "L'envoi a échoué. Retirez-le puis ajoutez-le à nouveau.",
+            "fileTooLarge": "{{name}} est trop volumineux.",
+            "notAnImage": "{{name}} n'est pas une image.",
+            "coverMissing": "La couverture manque. Retirez-la puis choisissez-la à nouveau.",
+            "coverFailed": "L'envoi de la couverture a échoué. Retirez-la puis choisissez-la à nouveau."
+        },
+        "edit": {
+            "button": "Modifier"
+        },
+        "create": {
+            "button": "Nouveau blog"
         }
     }
 }

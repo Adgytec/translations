@@ -47,7 +47,9 @@
             "answerForm": "Adgytec Studio: Answer Form",
             "platform": "Adgytec Studio: Platform",
             "blogs": "Adgytec Studio: Blogs",
-            "blog": "Adgytec Studio: Blog"
+            "blog": "Adgytec Studio: Blog",
+            "editBlog": "Adgytec Studio: Edit blog",
+            "newBlog": "Adgytec Studio: New blog"
         }
     },
     "requireAuth": {
@@ -610,7 +612,7 @@
         "unpublish": {
             "button": "Unpublish",
             "heading": "Unpublish blog?",
-            "body": "It goes back to a draft. Publishing it again counts as new.",
+            "body": "It is taken back from being published. Publishing it again counts as new.",
             "success": "Blog unpublished."
         },
         "fields": {
@@ -639,9 +641,50 @@
             "chosenTags": "Chosen tags"
         },
         "status": {
-            "draft": "Draft",
             "scheduledFor": "Scheduled for {{date}}",
-            "publishedOn": "Published {{date}}"
+            "publishedOn": "Published {{date}}",
+            "unpublished": "Not published"
+        },
+        "editor": {
+            "newTitle": "New blog",
+            "titleMissing": "Give the blog a title.",
+            "tooManyTags": "A blog can have 10 tags.",
+            "contentMissing": "Write something first.",
+            "saved": "Blog saved.",
+            "unsaved": "Unsaved changes",
+            "view": "View",
+            "details": "Details",
+            "save": "Save",
+            "recover": "You have unsaved changes from before.",
+            "recoverStale": "You have unsaved changes from before, and the blog was saved since. Restoring them replaces what was saved.",
+            "restore": "Restore",
+            "discard": "Discard",
+            "titlePlaceholder": "Enter the title",
+            "summaryPlaceholder": "Say what the blog is about",
+            "authorPlaceholder": "Name of the author",
+            "publication": "Publishing",
+            "saveOptions": "Save options",
+            "publishEffect": "It is published as soon as you press Publish now.",
+            "timeMissing": "Choose a time in the future to publish at.",
+            "saveOnly": "It is saved without being published.",
+            "saveFirst": "Save your changes before publishing.",
+            "removeFile": "Remove",
+            "cover": "Cover",
+            "chooseCover": "Choose cover",
+            "replaceCover": "Replace cover",
+            "fileAdded": "Uploads when you save.",
+            "fileUploading": "Uploading {{percent}}%",
+            "fileFailed": "Upload failed. Remove it and add it again.",
+            "fileTooLarge": "{{name}} is too large.",
+            "notAnImage": "{{name}} is not an image.",
+            "coverMissing": "The cover is missing. Remove it and choose it again.",
+            "coverFailed": "The cover failed to upload. Remove it and choose it again."
+        },
+        "edit": {
+            "button": "Edit"
+        },
+        "create": {
+            "button": "New blog"
         }
     }
 }

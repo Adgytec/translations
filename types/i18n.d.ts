@@ -1561,6 +1561,8 @@ export interface I18nResources {
                 platform: string;
                 blogs: string;
                 blog: string;
+                editBlog: string;
+                newBlog: string;
             };
         };
         requireAuth: {
@@ -2152,9 +2154,50 @@ export interface I18nResources {
                 chosenTags: string;
             };
             status: {
-                draft: string;
                 scheduledFor: string;
                 publishedOn: string;
+                unpublished: string;
+            };
+            editor: {
+                newTitle: string;
+                titleMissing: string;
+                tooManyTags: string;
+                contentMissing: string;
+                saved: string;
+                unsaved: string;
+                view: string;
+                details: string;
+                save: string;
+                recover: string;
+                recoverStale: string;
+                restore: string;
+                discard: string;
+                titlePlaceholder: string;
+                summaryPlaceholder: string;
+                authorPlaceholder: string;
+                publication: string;
+                saveOptions: string;
+                publishEffect: string;
+                timeMissing: string;
+                saveOnly: string;
+                saveFirst: string;
+                removeFile: string;
+                cover: string;
+                chooseCover: string;
+                replaceCover: string;
+                fileAdded: string;
+                fileUploading: string;
+                fileFailed: string;
+                fileTooLarge: string;
+                notAnImage: string;
+                coverMissing: string;
+                coverFailed: string;
+            };
+            edit: {
+                button: string;
+            };
+            create: {
+                button: string;
             };
         };
     };
