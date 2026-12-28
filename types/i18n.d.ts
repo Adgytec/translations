@@ -1505,6 +1505,11 @@ export interface I18nResources {
         "response-update-not-allowed": string;
         "response-not-own": string;
         "response-changed": string;
+        "blog-not-found": string;
+        "blog-already-published": string;
+        "blog-not-published": string;
+        "tag-suggestion-exists": string;
+        "tag-suggestion-not-found": string;
     };
     "studio/core": {
         appName: string;
@@ -1529,6 +1534,7 @@ export interface I18nResources {
                 allWorkspaces: string;
                 form: string;
                 platformWorkspaces: string;
+                blog: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -1553,6 +1559,8 @@ export interface I18nResources {
                 formResponses: string;
                 answerForm: string;
                 platform: string;
+                blogs: string;
+                blog: string;
             };
         };
         requireAuth: {
@@ -1629,6 +1637,7 @@ export interface I18nResources {
                 empty: string;
                 collections: string;
                 forms: string;
+                blogs: string;
             };
         };
         pane: {
@@ -2068,6 +2077,84 @@ export interface I18nResources {
         platform: {
             workspaces: {
                 title: string;
+            };
+        };
+        blogs: {
+            view: {
+                fileNotReady: string;
+                openFile: string;
+                loading: string;
+                none: string;
+            };
+            title: string;
+            delete: {
+                success: string;
+                button: string;
+                heading: string;
+                body: string;
+                confirm: string;
+            };
+            tags: {
+                button: string;
+                field: string;
+                placeholder: string;
+                add: string;
+                loading: string;
+                empty: string;
+                remove: string;
+                removed: string;
+            };
+            list: {
+                noResults: string;
+                empty: string;
+            };
+            loading: string;
+            schedule: {
+                title: string;
+                button: string;
+                success: string;
+                when: string;
+                reschedule: string;
+            };
+            publish: {
+                success: string;
+                now: string;
+            };
+            unpublish: {
+                button: string;
+                heading: string;
+                body: string;
+                success: string;
+            };
+            fields: {
+                summary: string;
+                tags: string;
+                slug: string;
+                title: string;
+                author: string;
+            };
+            filters: {
+                searchAuthor: string;
+                searchTitle: string;
+                by: string;
+                tags: string;
+                match: string;
+                anyTag: string;
+                allTags: string;
+                status: string;
+                allBlogs: string;
+                published: string;
+                scheduled: string;
+                title: string;
+                apply: string;
+                clear: string;
+                buttonCount: string;
+                chosenTags: string;
+            };
+            status: {
+                draft: string;
+                scheduledFor: string;
+                publishedOn: string;
             };
         };
     };

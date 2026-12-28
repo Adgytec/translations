@@ -20,7 +20,8 @@
             "collection": "Collection",
             "allWorkspaces": "All workspaces",
             "form": "Form",
-            "platformWorkspaces": "Manage workspaces"
+            "platformWorkspaces": "Manage workspaces",
+            "blog": "Blog"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -44,7 +45,9 @@
             "editForm": "Adgytec Studio: Edit Form",
             "formResponses": "Adgytec Studio: Form Responses",
             "answerForm": "Adgytec Studio: Answer Form",
-            "platform": "Adgytec Studio: Platform"
+            "platform": "Adgytec Studio: Platform",
+            "blogs": "Adgytec Studio: Blogs",
+            "blog": "Adgytec Studio: Blog"
         }
     },
     "requireAuth": {
@@ -120,7 +123,8 @@
             "loading": "Loading content...",
             "empty": "This workspace has no content modules",
             "collections": "Images, videos and other files",
-            "forms": "Questions for visitors and their responses"
+            "forms": "Questions for visitors and their responses",
+            "blogs": "Articles to publish on a site"
         }
     },
     "pane": {
@@ -560,6 +564,84 @@
     "platform": {
         "workspaces": {
             "title": "All workspaces"
+        }
+    },
+    "blogs": {
+        "view": {
+            "fileNotReady": "This file is not ready yet.",
+            "openFile": "Open file",
+            "loading": "Loading blog...",
+            "none": "None"
+        },
+        "title": "Blogs",
+        "delete": {
+            "success": "Blog deleted.",
+            "button": "Delete",
+            "heading": "Delete blog?",
+            "body": "{{name}} and its files will be deleted. This cannot be undone.",
+            "confirm": "Delete"
+        },
+        "tags": {
+            "button": "Suggested tags",
+            "field": "New tag",
+            "placeholder": "news",
+            "add": "Add",
+            "loading": "Loading tags...",
+            "empty": "No suggested tags yet",
+            "remove": "Remove {{tag}}",
+            "removed": "Tag removed."
+        },
+        "list": {
+            "noResults": "No blogs found",
+            "empty": "No blogs yet"
+        },
+        "loading": "Loading blogs...",
+        "schedule": {
+            "title": "Schedule",
+            "button": "Schedule",
+            "success": "Blog scheduled.",
+            "when": "Publish at",
+            "reschedule": "Reschedule"
+        },
+        "publish": {
+            "success": "Blog published.",
+            "now": "Publish now"
+        },
+        "unpublish": {
+            "button": "Unpublish",
+            "heading": "Unpublish blog?",
+            "body": "It goes back to a draft. Publishing it again counts as new.",
+            "success": "Blog unpublished."
+        },
+        "fields": {
+            "summary": "Summary",
+            "tags": "Tags",
+            "slug": "Slug",
+            "title": "Title",
+            "author": "Author"
+        },
+        "filters": {
+            "searchAuthor": "Search by author",
+            "searchTitle": "Search by title",
+            "by": "Search in",
+            "tags": "Tags, comma separated",
+            "match": "Tag match",
+            "anyTag": "Any tag",
+            "allTags": "All tags",
+            "status": "Status",
+            "allBlogs": "All",
+            "published": "Published",
+            "scheduled": "Scheduled",
+            "title": "Filters",
+            "apply": "Apply",
+            "clear": "Clear all",
+            "buttonCount": "Filters ({{count}})",
+            "chosenTags": "Chosen tags"
+        },
+        "status": {
+            "draft": "Draft",
+            "scheduledFor": "Scheduled for {{date}}",
+            "publishedOn": "Published {{date}}"
         }
     }
 }

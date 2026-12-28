@@ -20,7 +20,8 @@
             "collection": "Collection",
             "allWorkspaces": "Tous les espaces de travail",
             "form": "Formulaire",
-            "platformWorkspaces": "Gérer les espaces de travail"
+            "platformWorkspaces": "Gérer les espaces de travail",
+            "blog": "Blog"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -44,7 +45,9 @@
             "editForm": "Adgytec Studio : Modifier le formulaire",
             "formResponses": "Adgytec Studio : Réponses du formulaire",
             "answerForm": "Adgytec Studio : Répondre au formulaire",
-            "platform": "Adgytec Studio : Plateforme"
+            "platform": "Adgytec Studio : Plateforme",
+            "blogs": "Adgytec Studio : Blogs",
+            "blog": "Adgytec Studio : Blog"
         }
     },
     "requireAuth": {
@@ -120,7 +123,8 @@
             "loading": "Chargement du contenu...",
             "empty": "Cet espace de travail n’a aucun module de contenu",
             "collections": "Images, vidéos et autres fichiers",
-            "forms": "Questions aux visiteurs et leurs réponses"
+            "forms": "Questions aux visiteurs et leurs réponses",
+            "blogs": "Des articles à publier sur un site"
         }
     },
     "pane": {
@@ -563,6 +567,84 @@
     "platform": {
         "workspaces": {
             "title": "Tous les espaces de travail"
+        }
+    },
+    "blogs": {
+        "view": {
+            "fileNotReady": "Ce fichier n'est pas encore prêt.",
+            "openFile": "Ouvrir le fichier",
+            "loading": "Chargement du blog...",
+            "none": "Aucun"
+        },
+        "title": "Blogs",
+        "delete": {
+            "success": "Blog supprimé.",
+            "button": "Supprimer",
+            "heading": "Supprimer le blog ?",
+            "body": "{{name}} et ses fichiers seront supprimés. Cette action est irréversible.",
+            "confirm": "Supprimer"
+        },
+        "tags": {
+            "button": "Étiquettes suggérées",
+            "field": "Nouvelle étiquette",
+            "placeholder": "actualités",
+            "add": "Ajouter",
+            "loading": "Chargement des étiquettes...",
+            "empty": "Aucune étiquette suggérée pour le moment",
+            "remove": "Retirer {{tag}}",
+            "removed": "Étiquette retirée."
+        },
+        "list": {
+            "noResults": "Aucun blog trouvé",
+            "empty": "Aucun blog pour le moment"
+        },
+        "loading": "Chargement des blogs...",
+        "schedule": {
+            "title": "Programmer",
+            "button": "Programmer",
+            "success": "Blog programmé.",
+            "when": "Publier le",
+            "reschedule": "Reprogrammer"
+        },
+        "publish": {
+            "success": "Blog publié.",
+            "now": "Publier maintenant"
+        },
+        "unpublish": {
+            "button": "Dépublier",
+            "heading": "Dépublier le blog ?",
+            "body": "Il redevient un brouillon. Le publier à nouveau le compte comme nouveau.",
+            "success": "Blog dépublié."
+        },
+        "fields": {
+            "summary": "Résumé",
+            "tags": "Étiquettes",
+            "slug": "Identifiant d'adresse",
+            "title": "Titre",
+            "author": "Auteur"
+        },
+        "filters": {
+            "searchAuthor": "Rechercher par auteur",
+            "searchTitle": "Rechercher par titre",
+            "by": "Rechercher dans",
+            "tags": "Étiquettes, séparées par des virgules",
+            "match": "Correspondance des étiquettes",
+            "anyTag": "Au moins une",
+            "allTags": "Toutes",
+            "status": "Statut",
+            "allBlogs": "Tous",
+            "published": "Publiés",
+            "scheduled": "Programmés",
+            "title": "Filtres",
+            "apply": "Appliquer",
+            "clear": "Tout effacer",
+            "buttonCount": "Filtres ({{count}})",
+            "chosenTags": "Étiquettes choisies"
+        },
+        "status": {
+            "draft": "Brouillon",
+            "scheduledFor": "Programmé pour le {{date}}",
+            "publishedOn": "Publié le {{date}}"
         }
     }
 }
