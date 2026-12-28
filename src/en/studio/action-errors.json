@@ -16,5 +16,8 @@
     "blog-already-published": "The blog is already published. Unpublish it first.",
     "blog-not-published": "The blog is neither published nor scheduled.",
     "tag-suggestion-exists": "This tag is already suggested.",
-    "tag-suggestion-not-found": "The suggested tag was not found."
+    "tag-suggestion-not-found": "The suggested tag was not found.",
+    "blog-media-changed": "The files of the blog changed while it was being saved. Try again.",
+    "media-type-conflict": "The same file is used in two kinds of block. Remove one and add it again.",
+    "too-many-new-files": "Too many new files at once. Save with fewer first."
 }

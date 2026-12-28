@@ -1510,6 +1510,9 @@ export interface I18nResources {
         "blog-not-published": string;
         "tag-suggestion-exists": string;
         "tag-suggestion-not-found": string;
+        "blog-media-changed": string;
+        "media-type-conflict": string;
+        "too-many-new-files": string;
     };
     "studio/core": {
         appName: string;
@@ -2192,6 +2195,119 @@ export interface I18nResources {
                 notAnImage: string;
                 coverMissing: string;
                 coverFailed: string;
+                content: string;
+                placeholder: string;
+                contentTooDeep: string;
+                cancel: string;
+                apply: string;
+                blocks: {
+                    text: string;
+                    heading: string;
+                    bullets: string;
+                    numbers: string;
+                    quote: string;
+                    divider: string;
+                    headings: string;
+                    lists: string;
+                    back: string;
+                    media: string;
+                    image: string;
+                    video: string;
+                    audio: string;
+                    file: string;
+                    code: string;
+                    table: string;
+                    embed: string;
+                };
+                block: {
+                    add: string;
+                    menu: string;
+                    turnInto: string;
+                    source: string;
+                    sourcePlaceholder: string;
+                    dividerStyle: string;
+                    line: string;
+                    dots: string;
+                    moveUp: string;
+                    moveDown: string;
+                    addBelow: string;
+                    duplicate: string;
+                    delete: string;
+                };
+                align: {
+                    label: string;
+                    start: string;
+                    center: string;
+                    end: string;
+                    justify: string;
+                };
+                format: {
+                    label: string;
+                    bold: string;
+                    italic: string;
+                    underline: string;
+                    strikethrough: string;
+                    overline: string;
+                    link: string;
+                    editLink: string;
+                    unlink: string;
+                    address: string;
+                    addressInvalid: string;
+                };
+                notAVideo: string;
+                notAudio: string;
+                fileMissing: string;
+                filesMissing: string;
+                filesFailed: string;
+                media: {
+                    alt: string;
+                    altPlaceholder: string;
+                    title: string;
+                    titlePlaceholder: string;
+                    titleMissing: string;
+                    caption: string;
+                    captionPlaceholder: string;
+                    width: string;
+                    widthAuto: string;
+                    widthOf: string;
+                    replace: string;
+                };
+                group: {
+                    label: string;
+                    withAbove: string;
+                    add: string;
+                    layout: string;
+                    grid: string;
+                    stack: string;
+                    columns: string;
+                    moveUp: string;
+                    moveDown: string;
+                    ungroup: string;
+                    delete: string;
+                };
+                code: {
+                    language: string;
+                    none: string;
+                };
+                embed: {
+                    address: string;
+                    addressInvalid: string;
+                    placeholder: string;
+                    shortMapLink: string;
+                };
+                table: {
+                    row: string;
+                    rowAbove: string;
+                    rowBelow: string;
+                    deleteRow: string;
+                    column: string;
+                    columnBefore: string;
+                    columnAfter: string;
+                    deleteColumn: string;
+                    addHeader: string;
+                    removeHeader: string;
+                    align: string;
+                };
             };
             edit: {
                 button: string;

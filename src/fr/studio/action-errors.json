@@ -16,5 +16,8 @@
     "blog-already-published": "Le blog est déjà publié. Dépubliez-le d'abord.",
     "blog-not-published": "Le blog n'est ni publié ni programmé.",
     "tag-suggestion-exists": "Cette étiquette est déjà suggérée.",
-    "tag-suggestion-not-found": "L'étiquette suggérée est introuvable."
+    "tag-suggestion-not-found": "L'étiquette suggérée est introuvable.",
+    "blog-media-changed": "Les fichiers du blog ont changé pendant l'enregistrement. Réessayez.",
+    "media-type-conflict": "Le même fichier est utilisé dans deux types de bloc. Retirez-en un puis ajoutez-le à nouveau.",
+    "too-many-new-files": "Trop de nouveaux fichiers à la fois. Enregistrez d'abord avec moins de fichiers."
 }
