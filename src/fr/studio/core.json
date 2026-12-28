@@ -325,7 +325,10 @@
             "display": "Affichage",
             "displayHint": "Au-delà de 5 options, elles s'affichent dans une liste déroulante.",
             "id": "Identifiant du champ",
-            "idHint": "Nomme la réponse dans l'API. Créé à partir du libellé s'il est laissé vide."
+            "idHint": "Nomme la réponse dans l'API. Créé à partir du libellé s'il est laissé vide.",
+            "labelPlaceholder": "Saisissez la question",
+            "helpPlaceholder": "Ajoutez une indication pour la personne qui répond",
+            "numberPlaceholder": "Saisissez un nombre"
         },
         "options": {
             "title": "Options",
@@ -440,7 +443,9 @@
             "no": "Non",
             "files_one": "{{count}} fichier",
             "files_other": "{{count}} fichiers",
-            "files_many": "{{count}} de fichiers"
+            "files_many": "{{count}} de fichiers",
+            "textPlaceholder": "Saisissez du texte",
+            "numberPlaceholder": "Saisissez un nombre"
         },
         "answerProblems": {
             "required": "Ceci est nécessaire.",
@@ -521,7 +526,8 @@
             "label": "Texte du lien",
             "url": "Adresse web",
             "remove": "Supprimer le lien {{number}}",
-            "add": "Ajouter un lien"
+            "add": "Ajouter un lien",
+            "labelPlaceholder": "Conditions générales"
         },
         "allowedTypes": {
             "label": "Types autorisés",
@@ -538,7 +544,8 @@
             "customHint": "Un type tel que application/pdf, ou une famille entière telle que audio/",
             "invalid": "Saisissez un type tel que application/pdf ou audio/",
             "add": "Ajouter",
-            "fixed": "Ne peut plus être modifié après la création de la collection"
+            "fixed": "Ne peut plus être modifié après la création de la collection",
+            "customPlaceholder": "application/pdf"
         },
         "tabs": {
             "label": "Paramètres",

@@ -115,6 +115,7 @@ export interface I18nResources {
             aboutPlaceholder: string;
             saveButton: string;
             updatedSuccess: string;
+            namePlaceholder: string;
         };
     };
     "accounts/security": {
@@ -171,6 +172,9 @@ export interface I18nResources {
             confirmPasswordLabel: string;
             submit: string;
             updatedSuccess: string;
+            oldPasswordPlaceholder: string;
+            newPasswordPlaceholder: string;
+            confirmPasswordPlaceholder: string;
         };
         mfa: {
             title: string;
@@ -969,6 +973,9 @@ export interface I18nResources {
             apply: string;
             clear: string;
             invalidID: string;
+            actorPlaceholder: string;
+            recordIdPlaceholder: string;
+            workspaceIdPlaceholder: string;
         };
         entry: {
             actorId: string;
@@ -981,6 +988,7 @@ export interface I18nResources {
             copied: string;
             copyFailed: string;
             close: string;
+            copyOf: string;
         };
         removedUser: string;
         retry: string;
@@ -1146,6 +1154,7 @@ export interface I18nResources {
             idLabel: string;
             invalidID: string;
             submit: string;
+            idPlaceholder: string;
         };
         item: {
             title: string;
@@ -1162,7 +1171,6 @@ export interface I18nResources {
             process: string;
             processingStarted: string;
             openFile: string;
-            close: string;
         };
         status: {
             pending: string;
@@ -1326,6 +1334,8 @@ export interface I18nResources {
             nameDescription: string;
             submitButton: string;
             createdSuccess: string;
+            emailPlaceholder: string;
+            namePlaceholder: string;
         };
         detail: {
             editButton: string;
@@ -1360,6 +1370,7 @@ export interface I18nResources {
                 aboutPlaceholder: string;
                 saveButton: string;
                 updatedSuccess: string;
+                namePlaceholder: string;
             };
         };
     };
@@ -1822,6 +1833,9 @@ export interface I18nResources {
                 displayHint: string;
                 id: string;
                 idHint: string;
+                labelPlaceholder: string;
+                helpPlaceholder: string;
+                numberPlaceholder: string;
             };
             options: {
                 title: string;
@@ -1935,6 +1949,8 @@ export interface I18nResources {
                 no: string;
                 files_one: string;
                 files_other: string;
+                textPlaceholder: string;
+                numberPlaceholder: string;
             };
             answerProblems: {
                 required: string;
@@ -2016,6 +2032,7 @@ export interface I18nResources {
                 url: string;
                 remove: string;
                 add: string;
+                labelPlaceholder: string;
             };
             allowedTypes: {
                 label: string;
@@ -2033,6 +2050,7 @@ export interface I18nResources {
                 invalid: string;
                 add: string;
                 fixed: string;
+                customPlaceholder: string;
             };
             tabs: {
                 label: string;

@@ -27,6 +27,7 @@
         "dobDescription": "Must be at least 13 years old.",
         "aboutPlaceholder": "Tell others a little about yourself...",
         "saveButton": "Save changes",
-        "updatedSuccess": "Profile updated successfully."
+        "updatedSuccess": "Profile updated successfully.",
+        "namePlaceholder": "Enter your name"
     }
 }

@@ -25,7 +25,10 @@
         },
         "apply": "Apply",
         "clear": "Clear",
-        "invalidID": "Enter a valid id."
+        "invalidID": "Enter a valid id.",
+        "actorPlaceholder": "Paste a user id",
+        "recordIdPlaceholder": "Paste the id of a record",
+        "workspaceIdPlaceholder": "Paste a workspace id"
     },
     "entry": {
         "actorId": "Actor id",
@@ -37,7 +40,8 @@
         "copy": "Copy",
         "copied": "Copied.",
         "copyFailed": "Failed to copy.",
-        "close": "Close"
+        "close": "Close",
+        "copyOf": "Copy {{label}}"
     },
     "removedUser": "Removed user",
     "retry": "Retry",

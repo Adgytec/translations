@@ -27,6 +27,7 @@
         "dobDescription": "Vous devez avoir au moins 13 ans.",
         "aboutPlaceholder": "Parlez un peu de vous...",
         "saveButton": "Enregistrer",
-        "updatedSuccess": "Profil mis à jour avec succès."
+        "updatedSuccess": "Profil mis à jour avec succès.",
+        "namePlaceholder": "Saisissez votre nom"
     }
 }

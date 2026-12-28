@@ -324,7 +324,10 @@
             "display": "Shown as",
             "displayHint": "More than 5 options are shown in a dropdown.",
             "id": "Field id",
-            "idHint": "Names the answer in the API. Made from the label when left empty."
+            "idHint": "Names the answer in the API. Made from the label when left empty.",
+            "labelPlaceholder": "Enter the question",
+            "helpPlaceholder": "Add a hint for whoever answers",
+            "numberPlaceholder": "Enter a number"
         },
         "options": {
             "title": "Options",
@@ -437,7 +440,9 @@
             "yes": "Yes",
             "no": "No",
             "files_one": "{{count}} file",
-            "files_other": "{{count}} files"
+            "files_other": "{{count}} files",
+            "textPlaceholder": "Enter text",
+            "numberPlaceholder": "Enter a number"
         },
         "answerProblems": {
             "required": "This is needed.",
@@ -518,7 +523,8 @@
             "label": "Link text",
             "url": "Web address",
             "remove": "Remove link {{number}}",
-            "add": "Add link"
+            "add": "Add link",
+            "labelPlaceholder": "Terms and conditions"
         },
         "allowedTypes": {
             "label": "Allowed types",
@@ -535,7 +541,8 @@
             "customHint": "A type such as application/pdf, or a whole family such as audio/",
             "invalid": "Enter a type such as application/pdf or audio/",
             "add": "Add",
-            "fixed": "Cannot be changed after the collection is created"
+            "fixed": "Cannot be changed after the collection is created",
+            "customPlaceholder": "application/pdf"
         },
         "tabs": {
             "label": "Settings",

@@ -51,7 +51,10 @@
         "newPasswordDescription": "Must be at least 8 characters and match your Cognito password policy.",
         "confirmPasswordLabel": "Confirm new password",
         "submit": "Update password",
-        "updatedSuccess": "Password updated successfully."
+        "updatedSuccess": "Password updated successfully.",
+        "oldPasswordPlaceholder": "Enter your current password",
+        "newPasswordPlaceholder": "Enter a new password",
+        "confirmPasswordPlaceholder": "Enter the new password again"
     },
     "mfa": {
         "title": "Multi-Factor Authentication (MFA)",

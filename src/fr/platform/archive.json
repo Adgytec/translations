@@ -25,7 +25,10 @@
         },
         "apply": "Appliquer",
         "clear": "Effacer",
-        "invalidID": "Saisissez un identifiant valide."
+        "invalidID": "Saisissez un identifiant valide.",
+        "actorPlaceholder": "Collez l'identifiant d'un utilisateur",
+        "recordIdPlaceholder": "Collez l'identifiant d'un enregistrement",
+        "workspaceIdPlaceholder": "Collez l'identifiant d'un espace de travail"
     },
     "entry": {
         "actorId": "Identifiant de l'auteur",
@@ -37,7 +40,8 @@
         "copy": "Copier",
         "copied": "Copié.",
         "copyFailed": "Échec de la copie.",
-        "close": "Fermer"
+        "close": "Fermer",
+        "copyOf": "Copier : {{label}}"
     },
     "removedUser": "Utilisateur supprimé",
     "retry": "Réessayer",

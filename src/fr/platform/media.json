@@ -12,7 +12,8 @@
         "description": "Trouvez un média par son identifiant pour voir son état et le traiter à nouveau.",
         "idLabel": "Identifiant du média",
         "invalidID": "Saisissez un identifiant valide.",
-        "submit": "Ouvrir"
+        "submit": "Ouvrir",
+        "idPlaceholder": "Collez l'identifiant d'un média"
     },
     "item": {
         "title": "Média",
@@ -28,8 +29,7 @@
         "previewAlt": "Aperçu du fichier",
         "process": "Traiter à nouveau",
         "processingStarted": "Le traitement a été relancé.",
-        "openFile": "Ouvrir le fichier",
-        "close": "Fermer"
+        "openFile": "Ouvrir le fichier"
     },
     "status": {
         "pending": "En attente d'envoi",

@@ -51,7 +51,9 @@
         "emailDescription": "A valid email address for the new user.",
         "nameDescription": "Between 2 and 128 characters.",
         "submitButton": "Create user",
-        "createdSuccess": "User created successfully."
+        "createdSuccess": "User created successfully.",
+        "emailPlaceholder": "name@example.com",
+        "namePlaceholder": "Enter full name"
     },
     "detail": {
         "editButton": "Edit user",
@@ -85,7 +87,8 @@
             "dobDescription": "Must be at least 13 years old.",
             "aboutPlaceholder": "Add a short bio for this user...",
             "saveButton": "Save changes",
-            "updatedSuccess": "User profile updated successfully."
+            "updatedSuccess": "User profile updated successfully.",
+            "namePlaceholder": "Enter full name"
         }
     }
 }

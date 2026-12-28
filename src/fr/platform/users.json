@@ -51,7 +51,9 @@
         "emailDescription": "Une adresse e-mail valide pour le nouvel utilisateur.",
         "nameDescription": "Entre 2 et 128 caractères.",
         "submitButton": "Créer un utilisateur",
-        "createdSuccess": "Utilisateur créé avec succès."
+        "createdSuccess": "Utilisateur créé avec succès.",
+        "emailPlaceholder": "nom@exemple.com",
+        "namePlaceholder": "Saisissez le nom complet"
     },
     "detail": {
         "editButton": "Modifier l'utilisateur",
@@ -85,7 +87,8 @@
             "dobDescription": "Doit avoir au moins 13 ans.",
             "aboutPlaceholder": "Ajoutez une courte biographie pour cet utilisateur...",
             "saveButton": "Enregistrer les modifications",
-            "updatedSuccess": "Profil utilisateur mis à jour avec succès."
+            "updatedSuccess": "Profil utilisateur mis à jour avec succès.",
+            "namePlaceholder": "Saisissez le nom complet"
         }
     }
 }

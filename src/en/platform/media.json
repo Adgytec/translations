@@ -12,7 +12,8 @@
         "description": "Find a media item by its id to see its status and process it again.",
         "idLabel": "Media id",
         "invalidID": "Enter a valid id.",
-        "submit": "Open"
+        "submit": "Open",
+        "idPlaceholder": "Paste the id of a media item"
     },
     "item": {
         "title": "Media item",
@@ -28,8 +29,7 @@
         "previewAlt": "Preview of the file",
         "process": "Process again",
         "processingStarted": "Processing started again.",
-        "openFile": "Open file",
-        "close": "Close"
+        "openFile": "Open file"
     },
     "status": {
         "pending": "Waiting for upload",

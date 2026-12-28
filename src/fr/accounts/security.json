@@ -51,7 +51,10 @@
         "newPasswordDescription": "Doit contenir au moins 8 caractères et respecter la politique de mot de passe Cognito.",
         "confirmPasswordLabel": "Confirmer le nouveau mot de passe",
         "submit": "Mettre à jour le mot de passe",
-        "updatedSuccess": "Mot de passe mis à jour avec succès."
+        "updatedSuccess": "Mot de passe mis à jour avec succès.",
+        "oldPasswordPlaceholder": "Saisissez votre mot de passe actuel",
+        "newPasswordPlaceholder": "Saisissez un nouveau mot de passe",
+        "confirmPasswordPlaceholder": "Saisissez à nouveau le nouveau mot de passe"
     },
     "mfa": {
         "title": "Authentification multifacteur (AMF)",
