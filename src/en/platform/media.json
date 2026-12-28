@@ -1,0 +1,42 @@
+{
+    "routes": {
+        "titles": {
+            "lookup": "Adgytec Platform: Media"
+        }
+    },
+    "common": {
+        "retry": "Retry"
+    },
+    "lookup": {
+        "title": "Media",
+        "description": "Find a media item by its id to see its status and process it again.",
+        "idLabel": "Media id",
+        "invalidID": "Enter a valid id.",
+        "submit": "Open"
+    },
+    "item": {
+        "title": "Media item",
+        "status": "Status",
+        "mimeType": "Type",
+        "size": "Size",
+        "maxSize": "Largest allowed",
+        "allowedTypes": "Allowed types",
+        "created": "Created",
+        "lastProcessed": "Last processed",
+        "processingError": "Processing error",
+        "none": "—",
+        "previewAlt": "Preview of the file",
+        "process": "Process again",
+        "processingStarted": "Processing started again.",
+        "openFile": "Open file",
+        "close": "Close"
+    },
+    "status": {
+        "pending": "Waiting for upload",
+        "validation-failed": "Validation failed",
+        "completed": "Completed",
+        "processing": "Processing",
+        "processing-failed": "Processing failed",
+        "processing-completed": "Processed"
+    }
+}

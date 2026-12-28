@@ -1,0 +1,42 @@
+{
+    "routes": {
+        "titles": {
+            "lookup": "Adgytec Platform : Médias"
+        }
+    },
+    "common": {
+        "retry": "Réessayer"
+    },
+    "lookup": {
+        "title": "Médias",
+        "description": "Trouvez un média par son identifiant pour voir son état et le traiter à nouveau.",
+        "idLabel": "Identifiant du média",
+        "invalidID": "Saisissez un identifiant valide.",
+        "submit": "Ouvrir"
+    },
+    "item": {
+        "title": "Média",
+        "status": "État",
+        "mimeType": "Type",
+        "size": "Taille",
+        "maxSize": "Taille maximale autorisée",
+        "allowedTypes": "Types autorisés",
+        "created": "Créé",
+        "lastProcessed": "Dernier traitement",
+        "processingError": "Erreur de traitement",
+        "none": "—",
+        "previewAlt": "Aperçu du fichier",
+        "process": "Traiter à nouveau",
+        "processingStarted": "Le traitement a été relancé.",
+        "openFile": "Ouvrir le fichier",
+        "close": "Fermer"
+    },
+    "status": {
+        "pending": "En attente d'envoi",
+        "validation-failed": "Échec de la validation",
+        "completed": "Terminé",
+        "processing": "En cours de traitement",
+        "processing-failed": "Échec du traitement",
+        "processing-completed": "Traité"
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "routes": {
+        "titles": {
+            "deleted": "Adgytec Platform: Deleted records",
+            "updated": "Adgytec Platform: Updated records"
+        }
+    },
+    "title": "Archive",
+    "description": "What was deleted or updated, and who did it. Records are kept for a limited time.",
+    "tabs": {
+        "ariaLabel": "Kinds of record",
+        "deleted": "Deleted",
+        "updated": "Updated"
+    },
+    "filters": {
+        "table": "Table",
+        "actor": "Actor id",
+        "recordId": "Record id",
+        "workspaceId": "Workspace id",
+        "dates": "Dates",
+        "orderLabel": "Sort order",
+        "order": {
+            "desc": "Newest first",
+            "asc": "Oldest first"
+        },
+        "apply": "Apply",
+        "clear": "Clear",
+        "invalidID": "Enter a valid id."
+    },
+    "entry": {
+        "actorId": "Actor id",
+        "media": "Media {{id}}",
+        "changes": "Changes",
+        "before": "Before",
+        "after": "After",
+        "record": "Record",
+        "copy": "Copy",
+        "copied": "Copied.",
+        "copyFailed": "Failed to copy.",
+        "close": "Close"
+    },
+    "removedUser": "Removed user",
+    "retry": "Retry",
+    "empty": "No records match.",
+    "listAriaLabel": "Archive records"
+}

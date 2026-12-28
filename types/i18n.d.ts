@@ -938,6 +938,55 @@ export interface I18nResources {
             };
         };
     };
+    "platform/archive-action-errors": {
+        "archive-record-not-found": string;
+    };
+    "platform/archive": {
+        routes: {
+            titles: {
+                deleted: string;
+                updated: string;
+            };
+        };
+        title: string;
+        description: string;
+        tabs: {
+            ariaLabel: string;
+            deleted: string;
+            updated: string;
+        };
+        filters: {
+            table: string;
+            actor: string;
+            recordId: string;
+            workspaceId: string;
+            dates: string;
+            orderLabel: string;
+            order: {
+                desc: string;
+                asc: string;
+            };
+            apply: string;
+            clear: string;
+            invalidID: string;
+        };
+        entry: {
+            actorId: string;
+            media: string;
+            changes: string;
+            before: string;
+            after: string;
+            record: string;
+            copy: string;
+            copied: string;
+            copyFailed: string;
+            close: string;
+        };
+        removedUser: string;
+        retry: string;
+        empty: string;
+        listAriaLabel: string;
+    };
     "platform/core": {
         "user-info": string;
         appName: string;
@@ -952,6 +1001,8 @@ export interface I18nResources {
                 user: string;
                 module: string;
                 workspace: string;
+                media: string;
+                archive: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -987,6 +1038,12 @@ export interface I18nResources {
                     description: string;
                 };
                 cors: {
+                    description: string;
+                };
+                media: {
+                    description: string;
+                };
+                archive: {
                     description: string;
                 };
             };
@@ -1068,6 +1125,52 @@ export interface I18nResources {
             originDescription: string;
             submitButton: string;
             createdSuccess: string;
+        };
+    };
+    "platform/media-action-errors": {
+        "media-item-not-found": string;
+        "media-processing-not-allowed": string;
+    };
+    "platform/media": {
+        routes: {
+            titles: {
+                lookup: string;
+            };
+        };
+        common: {
+            retry: string;
+        };
+        lookup: {
+            title: string;
+            description: string;
+            idLabel: string;
+            invalidID: string;
+            submit: string;
+        };
+        item: {
+            title: string;
+            status: string;
+            mimeType: string;
+            size: string;
+            maxSize: string;
+            allowedTypes: string;
+            created: string;
+            lastProcessed: string;
+            processingError: string;
+            none: string;
+            previewAlt: string;
+            process: string;
+            processingStarted: string;
+            openFile: string;
+            close: string;
+        };
+        status: {
+            pending: string;
+            "validation-failed": string;
+            completed: string;
+            processing: string;
+            "processing-failed": string;
+            "processing-completed": string;
         };
     };
     "platform/modules": {

@@ -11,7 +11,9 @@
             "workspaces": "Espaces de travail",
             "user": "Utilisateur",
             "module": "Module",
-            "workspace": "Espace de travail"
+            "workspace": "Espace de travail",
+            "media": "Médias",
+            "archive": "Archives"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -48,6 +50,12 @@
             },
             "cors": {
                 "description": "Configurez les origines HTTP et HTTPS autorisées pour les requêtes multi-origines de la plateforme."
+            },
+            "media": {
+                "description": "Recherchez un média, consultez le résultat de son traitement et relancez-le."
+            },
+            "archive": {
+                "description": "Consultez ce qui a été supprimé ou modifié, et par qui."
             }
         }
     },

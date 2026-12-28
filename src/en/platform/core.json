@@ -11,7 +11,9 @@
             "workspaces": "Workspaces",
             "user": "User",
             "module": "Module",
-            "workspace": "Workspace"
+            "workspace": "Workspace",
+            "media": "Media",
+            "archive": "Archive"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -48,6 +50,12 @@
             },
             "cors": {
                 "description": "Configure allowed HTTP and HTTPS origins for cross-origin platform requests."
+            },
+            "media": {
+                "description": "Look up a media item, see how its processing went and process it again."
+            },
+            "archive": {
+                "description": "See what was deleted or updated, and who did it."
             }
         }
     },
