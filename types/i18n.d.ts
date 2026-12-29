@@ -1890,8 +1890,6 @@ export interface I18nResources {
                 namePlaceholder: string;
                 description: string;
                 descriptionPlaceholder: string;
-                public: string;
-                publicHint: string;
                 update: string;
                 updateHint: string;
             };

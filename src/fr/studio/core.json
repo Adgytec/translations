@@ -375,8 +375,6 @@
             "namePlaceholder": "p. ex. Nous contacter",
             "description": "Description (facultative)",
             "descriptionPlaceholder": "À quoi sert ce formulaire ?",
-            "public": "Tout le monde peut répondre",
-            "publicHint": "Accepte les réponses sans connexion. Sinon, seuls les membres de l'espace de travail peuvent répondre.",
             "update": "Les réponses peuvent être modifiées",
             "updateHint": "Les membres de l’espace de travail peuvent modifier les réponses après leur envoi."
         },

@@ -374,8 +374,6 @@
             "namePlaceholder": "e.g. Contact us",
             "description": "Description (optional)",
             "descriptionPlaceholder": "What is this form for?",
-            "public": "Anyone can answer",
-            "publicHint": "Takes responses without signing in. Otherwise only members of the workspace can answer.",
             "update": "Responses can be edited",
             "updateHint": "Members of the workspace can change responses after they are sent."
         },
