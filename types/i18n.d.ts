@@ -1503,7 +1503,6 @@ export interface I18nResources {
         "schema-structure-changed": string;
         "response-not-found": string;
         "response-update-not-allowed": string;
-        "response-not-own": string;
         "response-changed": string;
         "blog-not-found": string;
         "blog-already-published": string;
@@ -2233,6 +2232,7 @@ export interface I18nResources {
                     addBelow: string;
                     duplicate: string;
                     delete: string;
+                    drag: string;
                 };
                 align: {
                     label: string;

@@ -378,7 +378,7 @@
             "public": "Tout le monde peut répondre",
             "publicHint": "Accepte les réponses sans connexion. Sinon, seuls les membres de l'espace de travail peuvent répondre.",
             "update": "Les réponses peuvent être modifiées",
-            "updateHint": "Les membres de l’espace de travail peuvent modifier les réponses qu’ils ont envoyées."
+            "updateHint": "Les membres de l’espace de travail peuvent modifier les réponses après leur envoi."
         },
         "create": {
             "title": "Nouveau formulaire",
@@ -719,7 +719,8 @@
                 "moveDown": "Déplacer vers le bas",
                 "addBelow": "Ajouter une ligne en dessous",
                 "duplicate": "Dupliquer",
-                "delete": "Supprimer"
+                "delete": "Supprimer",
+                "drag": "Glisser pour déplacer"
             },
             "align": {
                 "label": "Alignement",
