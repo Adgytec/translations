@@ -650,6 +650,7 @@
         },
         "editor": {
             "newTitle": "Nouveau blog",
+            "titleWildcard": "Le titre ne peut pas contenir *.",
             "titleMissing": "Donnez un titre au blog.",
             "tooManyTags": "Un blog peut avoir 10 étiquettes.",
             "contentMissing": "Écrivez d'abord quelque chose.",

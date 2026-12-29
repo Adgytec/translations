@@ -12,6 +12,7 @@
     "response-update-not-allowed": "Ce formulaire ne permet pas de modifier les réponses.",
     "response-changed": "Cette réponse a été modifiée entre-temps. Rechargez la page et réessayez.",
     "blog-not-found": "Le blog est introuvable.",
+    "title-already-exists": "Un autre blog de cet espace porte ce titre.",
     "blog-already-published": "Le blog est déjà publié. Dépubliez-le d'abord.",
     "blog-not-published": "Le blog n'est ni publié ni programmé.",
     "tag-suggestion-exists": "Cette étiquette est déjà suggérée.",

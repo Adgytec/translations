@@ -647,6 +647,7 @@
         },
         "editor": {
             "newTitle": "New blog",
+            "titleWildcard": "The title cannot contain *.",
             "titleMissing": "Give the blog a title.",
             "tooManyTags": "A blog can have 10 tags.",
             "contentMissing": "Write something first.",

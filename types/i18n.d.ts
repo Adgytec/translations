@@ -1505,6 +1505,7 @@ export interface I18nResources {
         "response-update-not-allowed": string;
         "response-changed": string;
         "blog-not-found": string;
+        "title-already-exists": string;
         "blog-already-published": string;
         "blog-not-published": string;
         "tag-suggestion-exists": string;
@@ -2162,6 +2163,7 @@ export interface I18nResources {
             };
             editor: {
                 newTitle: string;
+                titleWildcard: string;
                 titleMissing: string;
                 tooManyTags: string;
                 contentMissing: string;
