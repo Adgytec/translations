@@ -19,7 +19,7 @@
             "space": "Space",
             "collection": "Collection",
             "allWorkspaces": "All workspaces",
-            "form": "Form",
+            "dataset": "Dataset",
             "platformWorkspaces": "Manage workspaces",
             "blog": "Blog"
         },
@@ -40,11 +40,11 @@
             "space": "Adgytec Studio: Space",
             "collection": "Adgytec Studio: Collection",
             "collections": "Adgytec Studio: Collections",
-            "forms": "Adgytec Studio: Forms",
-            "newForm": "Adgytec Studio: New Form",
-            "editForm": "Adgytec Studio: Edit Form",
-            "formResponses": "Adgytec Studio: Form Responses",
-            "answerForm": "Adgytec Studio: Answer Form",
+            "datasets": "Adgytec Studio: Datasets",
+            "newDataset": "Adgytec Studio: New Dataset",
+            "editDataset": "Adgytec Studio: Edit Dataset",
+            "datasetEntries": "Adgytec Studio: Dataset Entries",
+            "addEntry": "Adgytec Studio: Add Entry",
             "platform": "Adgytec Studio: Platform",
             "blogs": "Adgytec Studio: Blogs",
             "blog": "Adgytec Studio: Blog",
@@ -55,10 +55,10 @@
     "requireAuth": {
         "eyebrow": "Authentication required",
         "heading": "Sign in to Adgytec Studio",
-        "description": "Sign in with your Adgytec account to manage spaces, collections, and forms.",
+        "description": "Sign in with your Adgytec account to manage spaces, collections, and datasets.",
         "highlights": {
             "identity": "Unified sign-in powered by Adgytec Accounts",
-            "content": "Manage spaces, collections, and forms",
+            "content": "Manage spaces, collections, and datasets",
             "preferences": "Synced theme and language preferences across apps"
         },
         "actionNote": "You will be redirected to secure sign-in.",
@@ -125,7 +125,7 @@
             "loading": "Loading content...",
             "empty": "This workspace has no content modules",
             "collections": "Images, videos and other files",
-            "forms": "Questions for visitors and their responses",
+            "datasets": "Organized data to show on a website or collect from visitors",
             "blogs": "Articles to publish on a site"
         }
     },
@@ -267,20 +267,20 @@
             "success": "Items deleted."
         }
     },
-    "forms": {
-        "title": "Forms",
-        "loading": "Loading forms...",
+    "datasets": {
+        "title": "Datasets",
+        "loading": "Loading datasets...",
         "list": {
-            "searchLabel": "Search forms",
-            "empty": "No forms yet",
-            "noResults": "No forms found"
+            "searchLabel": "Search datasets",
+            "empty": "No datasets yet",
+            "noResults": "No datasets found"
         },
         "delete": {
             "button": "Delete",
-            "heading": "Delete form?",
-            "body": "{{name}} and its responses will be deleted. This cannot be undone.",
+            "heading": "Delete dataset?",
+            "body": "{{name}} and its entries will be deleted. This cannot be undone.",
             "confirm": "Delete",
-            "success": "Form deleted."
+            "success": "Dataset deleted."
         },
         "types": {
             "text": "Short text",
@@ -316,7 +316,7 @@
             "required": "Required",
             "textRule": "What can be entered",
             "pattern": "Pattern",
-            "patternHint": "A regular expression the whole answer has to match, such as [A-Z]{3}-[0-9]+",
+            "patternHint": "A regular expression the whole value has to match, such as [A-Z]{3}-[0-9]+",
             "minLength": "Fewest characters",
             "maxLength": "Most characters",
             "min": "Minimum",
@@ -324,15 +324,15 @@
             "minSelected": "Fewest choices",
             "maxSelected": "Most choices",
             "maxFiles": "Most files",
-            "maxFilesHint": "Up to 10 over all file fields of the form",
+            "maxFilesHint": "Up to 10 over all file fields of the dataset",
             "maxSize": "Largest file, in MB",
             "maxSizeHint": "Up to 50 MB",
             "display": "Shown as",
             "displayHint": "More than 5 options are shown in a dropdown.",
             "id": "Field id",
-            "idHint": "Names the answer in the API. Made from the label when left empty.",
-            "labelPlaceholder": "Enter the question",
-            "helpPlaceholder": "Add a hint for whoever answers",
+            "idHint": "Names the value in the API. Made from the label when left empty.",
+            "labelPlaceholder": "Enter the name of the field",
+            "helpPlaceholder": "Add a hint for whoever fills this in",
             "numberPlaceholder": "Enter a number"
         },
         "options": {
@@ -346,9 +346,9 @@
         "when": {
             "label": "Shown when “{{label}}” is",
             "ticked": "Shown when “{{label}}” is ticked.",
-            "choose": "Choose answers",
+            "choose": "Choose values",
             "search": "Search countries",
-            "selected": "Chosen answers"
+            "selected": "Chosen values"
         },
         "row": {
             "required": "Required",
@@ -369,22 +369,22 @@
         "fields": "Fields",
         "fieldCount": "{{used}} of {{max}}",
         "noFields": "No fields yet",
-        "noFieldsHint": "Add the first thing this form asks for.",
+        "noFieldsHint": "Add the first thing each entry of this dataset holds.",
         "details": {
-            "namePlaceholder": "e.g. Contact us",
+            "namePlaceholder": "e.g. Team members",
             "description": "Description (optional)",
-            "descriptionPlaceholder": "What is this form for?",
-            "update": "Responses can be edited",
-            "updateHint": "Members of the workspace can change responses after they are sent."
+            "descriptionPlaceholder": "What is this dataset for?",
+            "update": "Entries can be edited",
+            "updateHint": "Members of the workspace can change entries after they are added."
         },
         "create": {
-            "title": "New form",
-            "submit": "Create form",
-            "confirm": "Create form",
-            "success": "Form created.",
-            "problems": "Some parts of the form need attention first.",
-            "heading": "Create this form?",
-            "fixed": "These cannot change once the form is created:",
+            "title": "New dataset",
+            "submit": "Create dataset",
+            "confirm": "Create dataset",
+            "success": "Dataset created.",
+            "problems": "Some parts of the dataset need attention first.",
+            "heading": "Create this dataset?",
+            "fixed": "These cannot change once the dataset is created:",
             "fixedFields": "The fields, their types and their ids. None can be added or removed.",
             "fixedRules": "The rules, such as required or the most characters.",
             "fixedOptions": "The options there are now. New ones can be added.",
@@ -392,7 +392,7 @@
         },
         "leave": {
             "heading": "Leave without saving?",
-            "body": "Your changes to this form will be lost if you leave.",
+            "body": "Your changes to this dataset will be lost if you leave.",
             "confirm": "Leave"
         },
         "problems": {
@@ -409,30 +409,30 @@
             "noOptions": "Add at least one option.",
             "tooManyOptions": "There can be at most {{max, number}} options.",
             "optionRepeated": "This option is already in the list.",
-            "noAnswers": "Choose at least one answer.",
-            "tooManyAnswers": "Choose at most {{max, number}} answers.",
+            "noAnswers": "Choose at least one value.",
+            "tooManyAnswers": "Choose at most {{max, number}} values.",
             "noFields": "Add at least one field.",
-            "tooManyFields": "A form can have at most {{max, number}} fields.",
+            "tooManyFields": "A dataset can have at most {{max, number}} fields.",
             "tooManyFiles": "All file fields together can take at most {{max, number}} files.",
             "optionTaken": "A saved option was first created with this name. Use another one.",
             "webAddress": "Enter a full address, such as https://example.com/terms."
         },
         "edit": {
-            "title": "Edit form",
+            "title": "Edit dataset",
             "button": "Edit",
-            "success": "Form updated.",
-            "locked": "The fields, their rules and the saved options are fixed, so that earlier answers stay valid. Duplicate the form to change them."
+            "success": "Dataset updated.",
+            "locked": "The fields, their rules and the saved options are fixed, so that earlier entries stay valid. Duplicate the dataset to change them."
         },
         "duplicate": {
             "button": "Duplicate",
             "name": "{{name}} copy"
         },
-        "loadingOne": "Loading form...",
+        "loadingOne": "Loading dataset...",
         "preview": {
             "title": "Preview",
-            "check": "Check answers",
-            "hint": "This is how the form asks its questions. Nothing you enter here is sent.",
-            "accepted": "These answers would be accepted."
+            "check": "Check values",
+            "hint": "This is how an entry is filled in. Nothing you enter here is saved.",
+            "accepted": "These values would be accepted."
         },
         "answer": {
             "search": "Search",
@@ -440,7 +440,7 @@
             "removeFile": "Remove {{name}}",
             "fileLimits_one": "One file of up to {{size}}.",
             "fileLimits_other": "Up to {{count}} files of up to {{size}} each.",
-            "requiredHint": "* Needs an answer",
+            "requiredHint": "* Needs a value",
             "yes": "Yes",
             "no": "No",
             "files_one": "{{count}} file",
@@ -466,7 +466,7 @@
             "tooManyFiles": "Choose at most {{limit}} files.",
             "fileType": "“{{file}}” is not of an allowed type.",
             "fileSize": "“{{file}}” is larger than {{limit}}.",
-            "refused": "This answer was not accepted."
+            "refused": "This value was not accepted."
         },
         "filters": {
             "title": "Filters",
@@ -476,48 +476,48 @@
             "apply": "Apply",
             "clear": "Clear all"
         },
-        "responses": {
-            "title": "Responses",
-            "one": "Response",
-            "empty": "No responses yet",
-            "noResults": "No responses found",
-            "loading": "Loading responses...",
-            "loadingOne": "Loading response...",
-            "submitted": "Submitted {{date}}",
-            "noAnswer": "Not answered",
+        "entries": {
+            "title": "Entries",
+            "one": "Entry",
+            "empty": "No entries yet",
+            "noResults": "No entries found",
+            "loading": "Loading entries...",
+            "loadingOne": "Loading entry...",
+            "submitted": "Added {{date}}",
+            "noAnswer": "No value",
             "fileMissing": "This file is still uploading, or it was not accepted.",
             "delete": {
                 "button": "Delete",
-                "heading": "Delete response?",
-                "body": "The response will be deleted. This cannot be undone.",
-                "success": "Response deleted."
+                "heading": "Delete entry?",
+                "body": "The entry will be deleted. This cannot be undone.",
+                "success": "Entry deleted."
             },
-            "date": "Submitted",
+            "date": "Added",
             "actions": "Actions",
             "edit": "Edit",
-            "editTitle": "Edit response",
+            "editTitle": "Edit entry",
             "edited": "Edited {{date}}",
             "cancel": "Cancel",
             "save": "Save",
             "uploadedFile": "Uploaded file {{number}}"
         },
-        "respond": {
-            "title": "Answer",
-            "submit": "Send response",
+        "addEntry": {
+            "title": "Add entry",
+            "submit": "Add entry",
             "uploading": "Uploading files...",
-            "failed": "Your answers are saved, but these files could not be uploaded:",
+            "failed": "The entry is saved, but these files could not be uploaded:",
             "retry": "Try again",
-            "sent": "Response sent",
-            "sentHint": "Your answers are saved.",
-            "again": "Send another response",
-            "seeResponses": "See responses",
+            "sent": "Entry added",
+            "sentHint": "The entry is saved.",
+            "again": "Add another entry",
+            "seeEntries": "See entries",
             "leave": {
-                "heading": "Leave the form?",
-                "body": "Your answers are not sent. They will be lost if you leave."
+                "heading": "Leave without adding the entry?",
+                "body": "The entry is not saved. What you entered will be lost if you leave."
             },
             "leaveFiles": {
                 "heading": "Leave without the files?",
-                "body": "The answers are saved, but not all files are uploaded. They cannot be added later."
+                "body": "The entry is saved, but not all files are uploaded. They cannot be added later."
             }
         },
         "links": {
@@ -555,7 +555,7 @@
         },
         "steps": {
             "label": "Steps",
-            "details": "Form details",
+            "details": "Dataset details",
             "fields": "Fields",
             "next": "Next",
             "back": "Back"

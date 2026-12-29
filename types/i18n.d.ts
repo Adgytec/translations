@@ -1499,11 +1499,11 @@ export interface I18nResources {
         "collection-not-found": string;
         "item-type-not-allowed": string;
         "collection-item-not-found": string;
-        "form-not-found": string;
+        "dataset-not-found": string;
         "schema-structure-changed": string;
-        "response-not-found": string;
-        "response-update-not-allowed": string;
-        "response-changed": string;
+        "entry-not-found": string;
+        "entry-update-not-allowed": string;
+        "entry-changed": string;
         "blog-not-found": string;
         "title-already-exists": string;
         "blog-already-published": string;
@@ -1535,7 +1535,7 @@ export interface I18nResources {
                 space: string;
                 collection: string;
                 allWorkspaces: string;
-                form: string;
+                dataset: string;
                 platformWorkspaces: string;
                 blog: string;
             };
@@ -1556,11 +1556,11 @@ export interface I18nResources {
                 space: string;
                 collection: string;
                 collections: string;
-                forms: string;
-                newForm: string;
-                editForm: string;
-                formResponses: string;
-                answerForm: string;
+                datasets: string;
+                newDataset: string;
+                editDataset: string;
+                datasetEntries: string;
+                addEntry: string;
                 platform: string;
                 blogs: string;
                 blog: string;
@@ -1641,7 +1641,7 @@ export interface I18nResources {
                 loading: string;
                 empty: string;
                 collections: string;
-                forms: string;
+                datasets: string;
                 blogs: string;
             };
         };
@@ -1783,7 +1783,7 @@ export interface I18nResources {
                 success: string;
             };
         };
-        forms: {
+        datasets: {
             title: string;
             loading: string;
             list: {
@@ -1992,7 +1992,7 @@ export interface I18nResources {
                 apply: string;
                 clear: string;
             };
-            responses: {
+            entries: {
                 title: string;
                 one: string;
                 empty: string;
@@ -2017,7 +2017,7 @@ export interface I18nResources {
                 save: string;
                 uploadedFile: string;
             };
-            respond: {
+            addEntry: {
                 title: string;
                 submit: string;
                 uploading: string;
@@ -2026,7 +2026,7 @@ export interface I18nResources {
                 sent: string;
                 sentHint: string;
                 again: string;
-                seeResponses: string;
+                seeEntries: string;
                 leave: {
                     heading: string;
                     body: string;

@@ -19,7 +19,7 @@
             "space": "Espace",
             "collection": "Collection",
             "allWorkspaces": "Tous les espaces de travail",
-            "form": "Formulaire",
+            "dataset": "Jeu de données",
             "platformWorkspaces": "Gérer les espaces de travail",
             "blog": "Blog"
         },
@@ -40,11 +40,11 @@
             "space": "Adgytec Studio : Espace",
             "collection": "Adgytec Studio : Collection",
             "collections": "Adgytec Studio : Collections",
-            "forms": "Adgytec Studio : Formulaires",
-            "newForm": "Adgytec Studio : Nouveau formulaire",
-            "editForm": "Adgytec Studio : Modifier le formulaire",
-            "formResponses": "Adgytec Studio : Réponses du formulaire",
-            "answerForm": "Adgytec Studio : Répondre au formulaire",
+            "datasets": "Adgytec Studio : Jeux de données",
+            "newDataset": "Adgytec Studio : Nouveau jeu de données",
+            "editDataset": "Adgytec Studio : Modifier le jeu de données",
+            "datasetEntries": "Adgytec Studio : Entrées du jeu de données",
+            "addEntry": "Adgytec Studio : Ajouter une entrée",
             "platform": "Adgytec Studio : Plateforme",
             "blogs": "Adgytec Studio : Blogs",
             "blog": "Adgytec Studio : Blog",
@@ -55,10 +55,10 @@
     "requireAuth": {
         "eyebrow": "Authentification requise",
         "heading": "Connectez-vous à Adgytec Studio",
-        "description": "Connectez-vous avec votre compte Adgytec pour gérer les espaces, les collections et les formulaires.",
+        "description": "Connectez-vous avec votre compte Adgytec pour gérer les espaces, les collections et les jeux de données.",
         "highlights": {
             "identity": "Connexion unifiée propulsée par Comptes Adgytec",
-            "content": "Gérez les espaces, les collections et les formulaires",
+            "content": "Gérez les espaces, les collections et les jeux de données",
             "preferences": "Préférences de thème et de langue synchronisées entre les applications"
         },
         "actionNote": "Vous serez redirigé vers la connexion sécurisée.",
@@ -125,7 +125,7 @@
             "loading": "Chargement du contenu...",
             "empty": "Cet espace de travail n’a aucun module de contenu",
             "collections": "Images, vidéos et autres fichiers",
-            "forms": "Questions aux visiteurs et leurs réponses",
+            "datasets": "Données organisées à afficher sur un site ou à recueillir auprès des visiteurs",
             "blogs": "Des articles à publier sur un site"
         }
     },
@@ -268,20 +268,20 @@
             "success": "Éléments supprimés."
         }
     },
-    "forms": {
-        "title": "Formulaires",
-        "loading": "Chargement des formulaires...",
+    "datasets": {
+        "title": "Jeux de données",
+        "loading": "Chargement des jeux de données...",
         "list": {
-            "searchLabel": "Rechercher des formulaires",
-            "empty": "Aucun formulaire pour le moment",
-            "noResults": "Aucun formulaire trouvé"
+            "searchLabel": "Rechercher des jeux de données",
+            "empty": "Aucun jeu de données pour le moment",
+            "noResults": "Aucun jeu de données trouvé"
         },
         "delete": {
             "button": "Supprimer",
-            "heading": "Supprimer le formulaire ?",
-            "body": "{{name}} et ses réponses seront supprimés. Cette action est irréversible.",
+            "heading": "Supprimer le jeu de données ?",
+            "body": "{{name}} et ses entrées seront supprimés. Cette action est irréversible.",
             "confirm": "Supprimer",
-            "success": "Formulaire supprimé."
+            "success": "Jeu de données supprimé."
         },
         "types": {
             "text": "Texte court",
@@ -317,7 +317,7 @@
             "required": "Obligatoire",
             "textRule": "Ce qui peut être saisi",
             "pattern": "Modèle",
-            "patternHint": "Une expression régulière à laquelle toute la réponse doit correspondre, comme [A-Z]{3}-[0-9]+",
+            "patternHint": "Une expression régulière à laquelle toute la valeur doit correspondre, comme [A-Z]{3}-[0-9]+",
             "minLength": "Minimum de caractères",
             "maxLength": "Maximum de caractères",
             "min": "Minimum",
@@ -325,15 +325,15 @@
             "minSelected": "Minimum de choix",
             "maxSelected": "Maximum de choix",
             "maxFiles": "Maximum de fichiers",
-            "maxFilesHint": "Jusqu'à 10 pour tous les champs de fichiers du formulaire",
+            "maxFilesHint": "Jusqu'à 10 pour tous les champs de fichiers du jeu de données",
             "maxSize": "Taille maximale d'un fichier, en Mo",
             "maxSizeHint": "Jusqu'à 50 Mo",
             "display": "Affichage",
             "displayHint": "Au-delà de 5 options, elles s'affichent dans une liste déroulante.",
             "id": "Identifiant du champ",
-            "idHint": "Nomme la réponse dans l'API. Créé à partir du libellé s'il est laissé vide.",
-            "labelPlaceholder": "Saisissez la question",
-            "helpPlaceholder": "Ajoutez une indication pour la personne qui répond",
+            "idHint": "Nomme la valeur dans l'API. Créé à partir du libellé s'il est laissé vide.",
+            "labelPlaceholder": "Saisissez le nom du champ",
+            "helpPlaceholder": "Ajoutez une indication pour la personne qui remplit ce champ",
             "numberPlaceholder": "Saisissez un nombre"
         },
         "options": {
@@ -347,9 +347,9 @@
         "when": {
             "label": "Affiché lorsque « {{label}} » est",
             "ticked": "Affiché lorsque « {{label}} » est cochée.",
-            "choose": "Choisir des réponses",
+            "choose": "Choisir des valeurs",
             "search": "Rechercher des pays",
-            "selected": "Réponses choisies"
+            "selected": "Valeurs choisies"
         },
         "row": {
             "required": "Obligatoire",
@@ -370,22 +370,22 @@
         "fields": "Champs",
         "fieldCount": "{{used}} sur {{max}}",
         "noFields": "Aucun champ pour le moment",
-        "noFieldsHint": "Ajoutez la première chose que ce formulaire demande.",
+        "noFieldsHint": "Ajoutez la première chose que contient chaque entrée de ce jeu de données.",
         "details": {
-            "namePlaceholder": "p. ex. Nous contacter",
+            "namePlaceholder": "p. ex. Membres de l'équipe",
             "description": "Description (facultative)",
-            "descriptionPlaceholder": "À quoi sert ce formulaire ?",
-            "update": "Les réponses peuvent être modifiées",
-            "updateHint": "Les membres de l’espace de travail peuvent modifier les réponses après leur envoi."
+            "descriptionPlaceholder": "À quoi sert ce jeu de données ?",
+            "update": "Les entrées peuvent être modifiées",
+            "updateHint": "Les membres de l’espace de travail peuvent modifier les entrées après leur ajout."
         },
         "create": {
-            "title": "Nouveau formulaire",
-            "submit": "Créer le formulaire",
-            "confirm": "Créer le formulaire",
-            "success": "Formulaire créé.",
-            "problems": "Certaines parties du formulaire sont d'abord à corriger.",
-            "heading": "Créer ce formulaire ?",
-            "fixed": "Ces éléments ne peuvent plus changer une fois le formulaire créé :",
+            "title": "Nouveau jeu de données",
+            "submit": "Créer le jeu de données",
+            "confirm": "Créer le jeu de données",
+            "success": "Jeu de données créé.",
+            "problems": "Certaines parties du jeu de données sont d'abord à corriger.",
+            "heading": "Créer ce jeu de données ?",
+            "fixed": "Ces éléments ne peuvent plus changer une fois le jeu de données créé :",
             "fixedFields": "Les champs, leurs types et leurs identifiants. Aucun ne peut être ajouté ou retiré.",
             "fixedRules": "Les règles, comme obligatoire ou le maximum de caractères.",
             "fixedOptions": "Les options actuelles. De nouvelles peuvent être ajoutées.",
@@ -393,7 +393,7 @@
         },
         "leave": {
             "heading": "Quitter sans enregistrer ?",
-            "body": "Vos modifications de ce formulaire seront perdues si vous quittez.",
+            "body": "Vos modifications de ce jeu de données seront perdues si vous quittez.",
             "confirm": "Quitter"
         },
         "problems": {
@@ -410,30 +410,30 @@
             "noOptions": "Ajoutez au moins une option.",
             "tooManyOptions": "Il peut y avoir au plus {{max, number}} options.",
             "optionRepeated": "Cette option est déjà dans la liste.",
-            "noAnswers": "Choisissez au moins une réponse.",
-            "tooManyAnswers": "Choisissez au plus {{max, number}} réponses.",
+            "noAnswers": "Choisissez au moins une valeur.",
+            "tooManyAnswers": "Choisissez au plus {{max, number}} valeurs.",
             "noFields": "Ajoutez au moins un champ.",
-            "tooManyFields": "Un formulaire peut avoir au plus {{max, number}} champs.",
+            "tooManyFields": "Un jeu de données peut avoir au plus {{max, number}} champs.",
             "tooManyFiles": "Tous les champs de fichiers réunis peuvent accepter au plus {{max, number}} fichiers.",
             "optionTaken": "Une option enregistrée a d'abord été créée avec ce nom. Utilisez-en un autre.",
             "webAddress": "Saisissez une adresse complète, par exemple https://example.com/terms."
         },
         "edit": {
-            "title": "Modifier le formulaire",
+            "title": "Modifier le jeu de données",
             "button": "Modifier",
-            "success": "Formulaire mis à jour.",
-            "locked": "Les champs, leurs règles et les options enregistrées sont fixes, afin que les réponses précédentes restent valides. Dupliquez le formulaire pour les changer."
+            "success": "Jeu de données mis à jour.",
+            "locked": "Les champs, leurs règles et les options enregistrées sont fixes, afin que les entrées précédentes restent valides. Dupliquez le jeu de données pour les changer."
         },
         "duplicate": {
             "button": "Dupliquer",
             "name": "{{name}} copie"
         },
-        "loadingOne": "Chargement du formulaire...",
+        "loadingOne": "Chargement du jeu de données...",
         "preview": {
             "title": "Aperçu",
-            "check": "Vérifier les réponses",
-            "hint": "Voici comment le formulaire pose ses questions. Rien de ce que vous saisissez ici n'est envoyé.",
-            "accepted": "Ces réponses seraient acceptées."
+            "check": "Vérifier les valeurs",
+            "hint": "Voici comment une entrée est remplie. Rien de ce que vous saisissez ici n'est enregistré.",
+            "accepted": "Ces valeurs seraient acceptées."
         },
         "answer": {
             "search": "Rechercher",
@@ -442,7 +442,7 @@
             "fileLimits_one": "Un fichier de {{size}} au plus.",
             "fileLimits_many": "Jusqu'à {{count}} de fichiers de {{size}} au plus chacun.",
             "fileLimits_other": "Jusqu'à {{count}} fichiers de {{size}} au plus chacun.",
-            "requiredHint": "* Réponse nécessaire",
+            "requiredHint": "* Valeur nécessaire",
             "yes": "Oui",
             "no": "Non",
             "files_one": "{{count}} fichier",
@@ -469,7 +469,7 @@
             "tooManyFiles": "Choisissez au plus {{limit}} fichiers.",
             "fileType": "« {{file}} » n'est pas d'un type autorisé.",
             "fileSize": "« {{file}} » dépasse {{limit}}.",
-            "refused": "Cette réponse n'a pas été acceptée."
+            "refused": "Cette valeur n'a pas été acceptée."
         },
         "filters": {
             "title": "Filtres",
@@ -479,48 +479,48 @@
             "apply": "Appliquer",
             "clear": "Tout effacer"
         },
-        "responses": {
-            "title": "Réponses",
-            "one": "Réponse",
-            "empty": "Aucune réponse pour le moment",
-            "noResults": "Aucune réponse trouvée",
-            "loading": "Chargement des réponses...",
-            "loadingOne": "Chargement de la réponse...",
-            "submitted": "Envoyée le {{date}}",
-            "noAnswer": "Sans réponse",
+        "entries": {
+            "title": "Entrées",
+            "one": "Entrée",
+            "empty": "Aucune entrée pour le moment",
+            "noResults": "Aucune entrée trouvée",
+            "loading": "Chargement des entrées...",
+            "loadingOne": "Chargement de l'entrée...",
+            "submitted": "Ajoutée le {{date}}",
+            "noAnswer": "Aucune valeur",
             "fileMissing": "Ce fichier est encore en cours de téléversement, ou il n'a pas été accepté.",
             "delete": {
                 "button": "Supprimer",
-                "heading": "Supprimer la réponse ?",
-                "body": "La réponse sera supprimée. Cette action est irréversible.",
-                "success": "Réponse supprimée."
+                "heading": "Supprimer l'entrée ?",
+                "body": "L'entrée sera supprimée. Cette action est irréversible.",
+                "success": "Entrée supprimée."
             },
-            "date": "Envoyée le",
+            "date": "Ajoutée le",
             "actions": "Actions",
             "edit": "Modifier",
-            "editTitle": "Modifier la réponse",
+            "editTitle": "Modifier l'entrée",
             "edited": "Modifiée le {{date}}",
             "cancel": "Annuler",
             "save": "Enregistrer",
             "uploadedFile": "Fichier envoyé {{number}}"
         },
-        "respond": {
-            "title": "Répondre",
-            "submit": "Envoyer la réponse",
+        "addEntry": {
+            "title": "Ajouter une entrée",
+            "submit": "Ajouter l'entrée",
             "uploading": "Téléversement des fichiers...",
-            "failed": "Vos réponses sont enregistrées, mais ces fichiers n'ont pas pu être téléversés :",
+            "failed": "L'entrée est enregistrée, mais ces fichiers n'ont pas pu être téléversés :",
             "retry": "Réessayer",
-            "sent": "Réponse envoyée",
-            "sentHint": "Vos réponses sont enregistrées.",
-            "again": "Envoyer une autre réponse",
-            "seeResponses": "Voir les réponses",
+            "sent": "Entrée ajoutée",
+            "sentHint": "L'entrée est enregistrée.",
+            "again": "Ajouter une autre entrée",
+            "seeEntries": "Voir les entrées",
             "leave": {
-                "heading": "Quitter le formulaire ?",
-                "body": "Vos réponses ne sont pas envoyées. Elles seront perdues si vous quittez."
+                "heading": "Quitter sans ajouter l'entrée ?",
+                "body": "L'entrée n'est pas enregistrée. Votre saisie sera perdue si vous quittez."
             },
             "leaveFiles": {
                 "heading": "Quitter sans les fichiers ?",
-                "body": "Les réponses sont enregistrées, mais tous les fichiers ne sont pas téléversés. Ils ne pourront pas être ajoutés plus tard."
+                "body": "L'entrée est enregistrée, mais tous les fichiers ne sont pas téléversés. Ils ne pourront pas être ajoutés plus tard."
             }
         },
         "links": {
@@ -558,7 +558,7 @@
         },
         "steps": {
             "label": "Étapes",
-            "details": "Détails du formulaire",
+            "details": "Détails du jeu de données",
             "fields": "Champs",
             "next": "Suivant",
             "back": "Retour"
