@@ -425,6 +425,14 @@ export interface I18nResources {
         "update-user-group-assigned-role-details": string;
         "list-user-group-assigned-roles": string;
         "list-role-assigned-user-groups": string;
+        "create-credential": string;
+        "update-credential": string;
+        "get-credential": string;
+        "delete-credential": string;
+        "list-credentials": string;
+        "assign-role-to-credential": string;
+        "remove-role-from-credential": string;
+        "list-credential-assigned-roles": string;
         "create-policy": string;
         "update-policy": string;
         "get-policy-details": string;
@@ -496,6 +504,7 @@ export interface I18nResources {
         "user-group-not-found": string;
         "role-not-found": string;
         "user-group-assigned-role-not-found": string;
+        "credential-not-found": string;
         "policy-not-found": string;
         "role-assigned-policy-not-found": string;
         "permission-not-found": string;
@@ -531,6 +540,7 @@ export interface I18nResources {
                 invites: string;
                 workspace: string;
                 userGroup: string;
+                credential: string;
                 role: string;
                 policy: string;
                 module: string;
@@ -556,6 +566,8 @@ export interface I18nResources {
                 userDetail: string;
                 userGroups: string;
                 userGroup: string;
+                credentials: string;
+                credential: string;
                 roles: string;
                 role: string;
                 policies: string;
@@ -816,6 +828,47 @@ export interface I18nResources {
                 confirmBody: string;
             };
         };
+        credentials: {
+            title: string;
+            neverExpires: string;
+            expiresOn: string;
+            expiredOn: string;
+            enabled: string;
+            disabled: string;
+            fields: {
+                namePlaceholder: string;
+                expires: string;
+                expiresAt: string;
+            };
+            create: {
+                title: string;
+                success: string;
+            };
+            list: {
+                searchLabel: string;
+                empty: string;
+            };
+            edit: {
+                title: string;
+                success: string;
+            };
+            delete: {
+                success: string;
+                confirmTitle: string;
+                confirmBody: string;
+            };
+            secret: {
+                label: string;
+                show: string;
+                hide: string;
+                copy: string;
+                copied: string;
+                copyFailed: string;
+            };
+            roles: {
+                confirmBody: string;
+            };
+        };
         roles: {
             namePlaceholder: string;
             summary: string;
@@ -894,6 +947,9 @@ export interface I18nResources {
                     placeholder: string;
                 };
                 userGroupName: {
+                    label: string;
+                };
+                credentialName: {
                     label: string;
                 };
                 roleName: {

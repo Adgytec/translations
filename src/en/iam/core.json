@@ -14,6 +14,7 @@
             "invites": "Invites",
             "workspace": "Workspace",
             "userGroup": "User group",
+            "credential": "Credential",
             "role": "Role",
             "policy": "Policy",
             "module": "Module",
@@ -39,6 +40,8 @@
             "userDetail": "Adgytec IAM: User",
             "userGroups": "Adgytec IAM: User groups",
             "userGroup": "Adgytec IAM: User group",
+            "credentials": "Adgytec IAM: Credentials",
+            "credential": "Adgytec IAM: Credential",
             "roles": "Adgytec IAM: Roles",
             "role": "Adgytec IAM: Role",
             "policies": "Adgytec IAM: Policies",
@@ -299,6 +302,47 @@
             "confirmBody": "{{name}} will be removed from this group."
         }
     },
+    "credentials": {
+        "title": "Credentials",
+        "neverExpires": "Never expires",
+        "expiresOn": "Expires {{date, datetime}}",
+        "expiredOn": "Expired {{date, datetime}}",
+        "enabled": "Credential enabled.",
+        "disabled": "Credential disabled.",
+        "fields": {
+            "namePlaceholder": "e.g. Company website",
+            "expires": "Has an expiry date",
+            "expiresAt": "Expires on"
+        },
+        "create": {
+            "title": "New credential",
+            "success": "Credential created."
+        },
+        "list": {
+            "searchLabel": "Search credentials",
+            "empty": "No credentials found"
+        },
+        "edit": {
+            "title": "Edit credential",
+            "success": "Credential updated."
+        },
+        "delete": {
+            "success": "Credential deleted.",
+            "confirmTitle": "Delete credential?",
+            "confirmBody": "{{name}} will be deleted. Websites and other clients that use its secret stop working right away."
+        },
+        "secret": {
+            "label": "Secret",
+            "show": "Show secret",
+            "hide": "Hide secret",
+            "copy": "Copy secret",
+            "copied": "Secret copied.",
+            "copyFailed": "Couldn't copy the secret."
+        },
+        "roles": {
+            "confirmBody": "{{name}} will be removed from this credential."
+        }
+    },
     "roles": {
         "namePlaceholder": "e.g. Content editor",
         "summary": "Policies: {{policies, number}}",
@@ -378,6 +422,9 @@
             },
             "userGroupName": {
                 "label": "User group"
+            },
+            "credentialName": {
+                "label": "Credential"
             },
             "roleName": {
                 "label": "Role"

@@ -3,6 +3,7 @@
     "user-group-not-found": "Le groupe d'utilisateurs est introuvable.",
     "role-not-found": "Le rôle est introuvable.",
     "user-group-assigned-role-not-found": "Le rôle attribué est introuvable sur ce groupe d'utilisateurs.",
+    "credential-not-found": "L'identifiant d'accès est introuvable.",
     "policy-not-found": "La politique est introuvable.",
     "role-assigned-policy-not-found": "La politique attribuée est introuvable sur ce rôle.",
     "permission-not-found": "La permission est introuvable.",

@@ -3,6 +3,7 @@
     "user-group-not-found": "The user group was not found.",
     "role-not-found": "The role was not found.",
     "user-group-assigned-role-not-found": "The assigned role was not found on this user group.",
+    "credential-not-found": "The credential was not found.",
     "policy-not-found": "The policy was not found.",
     "role-assigned-policy-not-found": "The assigned policy was not found on this role.",
     "permission-not-found": "The permission was not found.",

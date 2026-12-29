@@ -14,6 +14,7 @@
             "invites": "Invitations",
             "workspace": "Espace de travail",
             "userGroup": "Groupe d'utilisateurs",
+            "credential": "Identifiant d'accès",
             "role": "Rôle",
             "policy": "Politique",
             "module": "Module",
@@ -39,6 +40,8 @@
             "userDetail": "Adgytec IAM : Utilisateur",
             "userGroups": "Adgytec IAM : Groupes d'utilisateurs",
             "userGroup": "Adgytec IAM : Groupe d'utilisateurs",
+            "credentials": "Adgytec IAM : Identifiants d'accès",
+            "credential": "Adgytec IAM : Identifiant d'accès",
             "roles": "Adgytec IAM : Rôles",
             "role": "Adgytec IAM : Rôle",
             "policies": "Adgytec IAM : Politiques",
@@ -299,6 +302,47 @@
             "confirmBody": "{{name}} sera retiré de ce groupe."
         }
     },
+    "credentials": {
+        "title": "Identifiants d'accès",
+        "neverExpires": "N'expire jamais",
+        "expiresOn": "Expire le {{date, datetime}}",
+        "expiredOn": "Expiré le {{date, datetime}}",
+        "enabled": "Identifiant d'accès activé.",
+        "disabled": "Identifiant d'accès désactivé.",
+        "fields": {
+            "namePlaceholder": "p. ex. Site de l'entreprise",
+            "expires": "A une date d'expiration",
+            "expiresAt": "Expire le"
+        },
+        "create": {
+            "title": "Nouvel identifiant d'accès",
+            "success": "Identifiant d'accès créé."
+        },
+        "list": {
+            "searchLabel": "Rechercher des identifiants d'accès",
+            "empty": "Aucun identifiant d'accès trouvé"
+        },
+        "edit": {
+            "title": "Modifier l'identifiant d'accès",
+            "success": "Identifiant d'accès mis à jour."
+        },
+        "delete": {
+            "success": "Identifiant d'accès supprimé.",
+            "confirmTitle": "Supprimer l'identifiant d'accès ?",
+            "confirmBody": "{{name}} sera supprimé. Les sites web et autres clients qui utilisent son secret cesseront immédiatement de fonctionner."
+        },
+        "secret": {
+            "label": "Secret",
+            "show": "Afficher le secret",
+            "hide": "Masquer le secret",
+            "copy": "Copier le secret",
+            "copied": "Secret copié.",
+            "copyFailed": "Impossible de copier le secret."
+        },
+        "roles": {
+            "confirmBody": "{{name}} sera retiré de cet identifiant d'accès."
+        }
+    },
     "roles": {
         "namePlaceholder": "p. ex. Éditeur de contenu",
         "summary": "Politiques : {{policies, number}}",
@@ -378,6 +422,9 @@
             },
             "userGroupName": {
                 "label": "Groupe d'utilisateurs"
+            },
+            "credentialName": {
+                "label": "Identifiant d'accès"
             },
             "roleName": {
                 "label": "Rôle"
