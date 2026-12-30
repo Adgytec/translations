@@ -1,0 +1,11 @@
+{
+    "openFile": "Ouvrir le fichier",
+    "fileNotReady": "Ce fichier n’est pas encore prêt.",
+    "player": {
+        "settings": "Paramètres",
+        "speed": "Vitesse de lecture",
+        "quality": "Qualité",
+        "auto": "Auto",
+        "autoQuality": "Auto ({{quality}})"
+    }
+}

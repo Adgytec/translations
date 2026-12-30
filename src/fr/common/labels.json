@@ -6,5 +6,9 @@
     "name": "Nom",
     "about": "À propos",
     "dob": "Date de naissance",
-    "moreActions": "Plus d’actions"
+    "moreActions": "Plus d’actions",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "retry": "Réessayer"
 }

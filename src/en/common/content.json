@@ -1,0 +1,11 @@
+{
+    "openFile": "Open file",
+    "fileNotReady": "This file is not ready yet.",
+    "player": {
+        "settings": "Settings",
+        "speed": "Playback speed",
+        "quality": "Quality",
+        "auto": "Auto",
+        "autoQuality": "Auto ({{quality}})"
+    }
+}

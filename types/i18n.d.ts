@@ -250,10 +250,44 @@ export interface I18nResources {
     "accounts/user-action-errors": {
         "user-not-found": string;
     };
+    "common/app": {
+        navigation: {
+            open: string;
+            menu: string;
+            breadcrumbs: string;
+        };
+        account: {
+            menu: string;
+            profile: string;
+        };
+        signIn: {
+            eyebrow: string;
+            note: string;
+            button: string;
+        };
+        sortOrder: {
+            label: string;
+            newest: string;
+            oldest: string;
+            az: string;
+            za: string;
+        };
+    };
     "common/constraints": {
         "max-user-groups": string;
         "max-user-group-users": string;
         "max-user-group-roles": string;
+    };
+    "common/content": {
+        openFile: string;
+        fileNotReady: string;
+        player: {
+            settings: string;
+            speed: string;
+            quality: string;
+            auto: string;
+            autoQuality: string;
+        };
     };
     "common/do-auth": {
         heading: string;
@@ -395,6 +429,10 @@ export interface I18nResources {
         about: string;
         dob: string;
         moreActions: string;
+        cancel: string;
+        close: string;
+        save: string;
+        retry: string;
     };
     "common/permissions": {
         "invite-user": string;

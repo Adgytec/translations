@@ -1,0 +1,23 @@
+{
+    "navigation": {
+        "open": "Open navigation",
+        "menu": "Menu",
+        "breadcrumbs": "Breadcrumbs"
+    },
+    "account": {
+        "menu": "Account menu",
+        "profile": "Account profile"
+    },
+    "signIn": {
+        "eyebrow": "Authentication required",
+        "note": "You will be redirected to secure sign-in.",
+        "button": "Sign in"
+    },
+    "sortOrder": {
+        "label": "Sort order",
+        "newest": "Newest first",
+        "oldest": "Oldest first",
+        "az": "A–Z",
+        "za": "Z–A"
+    }
+}

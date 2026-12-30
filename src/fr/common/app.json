@@ -1,0 +1,23 @@
+{
+    "navigation": {
+        "open": "Ouvrir la navigation",
+        "menu": "Menu",
+        "breadcrumbs": "Fil d’Ariane"
+    },
+    "account": {
+        "menu": "Menu du compte",
+        "profile": "Profil du compte"
+    },
+    "signIn": {
+        "eyebrow": "Authentification requise",
+        "note": "Vous serez redirigé vers la connexion sécurisée.",
+        "button": "Se connecter"
+    },
+    "sortOrder": {
+        "label": "Ordre de tri",
+        "newest": "Plus récents d’abord",
+        "oldest": "Plus anciens d’abord",
+        "az": "A–Z",
+        "za": "Z–A"
+    }
+}
