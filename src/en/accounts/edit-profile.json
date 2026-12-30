@@ -7,6 +7,9 @@
         "chooseButton": "Choose photo",
         "changeButton": "Change photo",
         "uploadButton": "Upload",
+        "uploadPhoto": "Upload photo",
+        "editButton": "Edit photo",
+        "saveButton": "Save photo",
         "clearButton": "Clear",
         "removeButton": "Remove photo",
         "uploadingProgressAriaLabel": "Uploading profile picture",
@@ -26,6 +29,7 @@
         "nameDescription": "Between 2 and 128 characters.",
         "dobDescription": "Must be at least 13 years old.",
         "aboutPlaceholder": "Tell others a little about yourself...",
+        "discardButton": "Discard",
         "saveButton": "Save changes",
         "updatedSuccess": "Profile updated successfully.",
         "namePlaceholder": "Enter your name"

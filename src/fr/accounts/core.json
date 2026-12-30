@@ -6,6 +6,16 @@
     },
     "user-info": "Informations utilisateur",
     "appName": "Comptes Adgytec",
+    "overview": {
+        "personalDetails": "Informations personnelles",
+        "memberSince": "Membre depuis",
+        "addDateOfBirth": "Ajouter votre date de naissance",
+        "addAbout": "Ajouter une présentation",
+        "showMore": "Afficher plus",
+        "showLess": "Afficher moins",
+        "changePassword": "Modifier",
+        "statusUnavailable": "Chargement impossible"
+    },
     "nav": {
         "primaryAriaLabel": "Navigation principale",
         "sections": {

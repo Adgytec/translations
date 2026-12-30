@@ -41,7 +41,14 @@
         "resendCode": "Resend code",
         "codeSentWithDestination": "Verification code sent to {{destination}}.",
         "codeSentGeneric": "Verification code sent to your email.",
-        "verifiedSuccess": "Email address verified."
+        "verifiedSuccess": "Email address verified.",
+        "verifyButton": "Verify",
+        "verifyReason": "Verify your email so we can send you codes for signing in and for multi-factor authentication (MFA).",
+        "uses": {
+            "heading": "What we use it for",
+            "signIn": "Signing in with a one-time code",
+            "mfa": "Codes for multi-factor authentication (MFA)"
+        }
     },
     "password": {
         "title": "Password",
@@ -54,7 +61,10 @@
         "updatedSuccess": "Password updated successfully.",
         "oldPasswordPlaceholder": "Enter your current password",
         "newPasswordPlaceholder": "Enter a new password",
-        "confirmPasswordPlaceholder": "Enter the new password again"
+        "confirmPasswordPlaceholder": "Enter the new password again",
+        "rules": "At least 8 characters, with an uppercase letter, a lowercase letter, a number and a symbol.",
+        "oldPasswordIncorrect": "The current password is incorrect.",
+        "mismatch": "The passwords don't match."
     },
     "mfa": {
         "title": "Multi-Factor Authentication (MFA)",
@@ -64,7 +74,8 @@
             "off": "Off",
             "preferred": "Preferred: {{method}}",
             "active_one": "{{count}} active",
-            "active_other": "{{count}} active"
+            "active_other": "{{count}} active",
+            "on": "On"
         },
         "types": {
             "EMAIL": "Email OTP",
@@ -101,7 +112,39 @@
             "description": "Choose which enabled factor Cognito prompts first during sign-in.",
             "none": "No preference"
         },
-        "preferencesUpdatedSuccess": "MFA preferences updated."
+        "preferencesUpdatedSuccess": "MFA preferences updated.",
+        "heading": "Multi-factor authentication",
+        "intro": "After your password, we also ask for a code.",
+        "noPasswordless": "While this is on, you can't use passwordless sign-in (email code or passkey).",
+        "updatedSuccess": "Multi-factor authentication updated.",
+        "methods": {
+            "email": "Email",
+            "emailDescription": "We send a code to {{email}}.",
+            "emailUnverified": "You need a verified email address for this.",
+            "openEmail": "Go to Email",
+            "app": "Authenticator app",
+            "appDescription": "Get codes from an app like 1Password, Authy or Google Authenticator.",
+            "setUpAgain": "Set up again"
+        },
+        "app": {
+            "setUp": "Set up authenticator app",
+            "scan": "Scan this QR code with your authenticator app, or enter the key there yourself.",
+            "qrAlt": "QR code for your authenticator app",
+            "codeLabel": "Code from the app",
+            "codeInvalid": "Enter the 6-digit code.",
+            "verify": "Verify",
+            "success": "Authenticator app set up.",
+            "codeIncorrect": "The code is incorrect."
+        },
+        "first": {
+            "label": "Which code to ask for first",
+            "none": "Let me choose each time"
+        },
+        "turnOff": {
+            "heading": "Turn off multi-factor authentication?",
+            "description": "We won't ask for a code anymore when you sign in.",
+            "confirm": "Turn off"
+        }
     },
     "passkeys": {
         "title": "Passkeys (WebAuthn)",
@@ -122,8 +165,14 @@
         "deleteModal": {
             "title": "Remove passkey?",
             "confirmDescription": "Are you sure you want to remove {{name}}? You will no longer be able to use it to sign in.",
-            "fallbackName": "this passkey"
+            "fallbackName": "this passkey",
+            "effect": "You can't use {{name}} to sign in anymore.",
+            "onDevice": "You can also delete it from your device's password settings."
         },
-        "removedSuccess": "Passkey removed."
+        "removedSuccess": "Passkey removed.",
+        "heading": "Sign in without a password.",
+        "how": "Use your fingerprint, face or screen lock, or a security key.",
+        "mfaNote": "You can't sign in with a passkey while multi-factor authentication is on.",
+        "openMfa": "Go to MFA"
     }
 }

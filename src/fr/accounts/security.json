@@ -41,7 +41,14 @@
         "resendCode": "Renvoyer le code",
         "codeSentWithDestination": "Code de vérification envoyé à {{destination}}.",
         "codeSentGeneric": "Code de vérification envoyé à votre adresse e-mail.",
-        "verifiedSuccess": "Adresse e-mail vérifiée."
+        "verifiedSuccess": "Adresse e-mail vérifiée.",
+        "verifyButton": "Vérifier",
+        "verifyReason": "Vérifiez votre adresse e-mail pour que nous puissions vous envoyer des codes de connexion et d'authentification multifacteur (AMF).",
+        "uses": {
+            "heading": "À quoi elle nous sert",
+            "signIn": "La connexion avec un code à usage unique",
+            "mfa": "Les codes d'authentification multifacteur (AMF)"
+        }
     },
     "password": {
         "title": "Mot de passe",
@@ -54,7 +61,10 @@
         "updatedSuccess": "Mot de passe mis à jour avec succès.",
         "oldPasswordPlaceholder": "Saisissez votre mot de passe actuel",
         "newPasswordPlaceholder": "Saisissez un nouveau mot de passe",
-        "confirmPasswordPlaceholder": "Saisissez à nouveau le nouveau mot de passe"
+        "confirmPasswordPlaceholder": "Saisissez à nouveau le nouveau mot de passe",
+        "rules": "Au moins 8 caractères, avec une majuscule, une minuscule, un chiffre et un symbole.",
+        "oldPasswordIncorrect": "Le mot de passe actuel est incorrect.",
+        "mismatch": "Les mots de passe ne correspondent pas."
     },
     "mfa": {
         "title": "Authentification multifacteur (AMF)",
@@ -64,7 +74,8 @@
             "off": "Désactivée",
             "preferred": "Préférée : {{method}}",
             "active_one": "{{count}} active",
-            "active_other": "{{count}} actives"
+            "active_other": "{{count}} actives",
+            "on": "Activée"
         },
         "types": {
             "EMAIL": "Code OTP par e-mail",
@@ -101,7 +112,39 @@
             "description": "Choisissez le facteur activé que Cognito demande en premier lors de la connexion.",
             "none": "Aucune préférence"
         },
-        "preferencesUpdatedSuccess": "Préférences AMF mises à jour."
+        "preferencesUpdatedSuccess": "Préférences AMF mises à jour.",
+        "heading": "Authentification multifacteur",
+        "intro": "Après votre mot de passe, nous vous demandons aussi un code.",
+        "noPasswordless": "Tant qu'elle est activée, vous ne pouvez pas vous connecter sans mot de passe (code par e-mail ou clé d'accès).",
+        "updatedSuccess": "Authentification multifacteur mise à jour.",
+        "methods": {
+            "email": "E-mail",
+            "emailDescription": "Nous envoyons un code à {{email}}.",
+            "emailUnverified": "Il vous faut pour cela une adresse e-mail vérifiée.",
+            "openEmail": "Ouvrir la page E-mail",
+            "app": "Application d'authentification",
+            "appDescription": "Obtenez des codes dans une application comme 1Password, Authy ou Google Authenticator.",
+            "setUpAgain": "Configurer à nouveau"
+        },
+        "app": {
+            "setUp": "Configurer l'application d'authentification",
+            "scan": "Scannez ce code QR avec votre application d'authentification, ou saisissez-y la clé vous-même.",
+            "qrAlt": "Code QR pour votre application d'authentification",
+            "codeLabel": "Code de l'application",
+            "codeInvalid": "Saisissez le code à 6 chiffres.",
+            "verify": "Vérifier",
+            "success": "Application d'authentification configurée.",
+            "codeIncorrect": "Le code est incorrect."
+        },
+        "first": {
+            "label": "Code à demander en premier",
+            "none": "Me laisser choisir à chaque fois"
+        },
+        "turnOff": {
+            "heading": "Désactiver l'authentification multifacteur ?",
+            "description": "Nous ne vous demanderons plus de code lors de la connexion.",
+            "confirm": "Désactiver"
+        }
     },
     "passkeys": {
         "title": "Clés d'accès (WebAuthn)",
@@ -122,8 +165,14 @@
         "deleteModal": {
             "title": "Supprimer la clé d'accès ?",
             "confirmDescription": "Voulez-vous vraiment supprimer {{name}} ? Vous ne pourrez plus l'utiliser pour vous connecter.",
-            "fallbackName": "cette clé d'accès"
+            "fallbackName": "cette clé d'accès",
+            "effect": "Vous ne pourrez plus vous connecter avec {{name}}.",
+            "onDevice": "Vous pouvez aussi la supprimer dans les réglages des mots de passe de votre appareil."
         },
-        "removedSuccess": "Clé d'accès supprimée."
+        "removedSuccess": "Clé d'accès supprimée.",
+        "heading": "Connectez-vous sans mot de passe.",
+        "how": "Utilisez votre empreinte, votre visage, le verrouillage de l'écran ou une clé de sécurité.",
+        "mfaNote": "Vous ne pouvez pas vous connecter avec une clé d'accès tant que l'authentification multifacteur est activée.",
+        "openMfa": "Ouvrir la page AMF"
     }
 }

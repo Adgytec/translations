@@ -43,6 +43,16 @@ export interface I18nResources {
         };
         "user-info": string;
         appName: string;
+        overview: {
+            personalDetails: string;
+            memberSince: string;
+            addDateOfBirth: string;
+            addAbout: string;
+            showMore: string;
+            showLess: string;
+            changePassword: string;
+            statusUnavailable: string;
+        };
         nav: {
             primaryAriaLabel: string;
             sections: {
@@ -94,6 +104,9 @@ export interface I18nResources {
             chooseButton: string;
             changeButton: string;
             uploadButton: string;
+            uploadPhoto: string;
+            editButton: string;
+            saveButton: string;
             clearButton: string;
             removeButton: string;
             uploadingProgressAriaLabel: string;
@@ -113,6 +126,7 @@ export interface I18nResources {
             nameDescription: string;
             dobDescription: string;
             aboutPlaceholder: string;
+            discardButton: string;
             saveButton: string;
             updatedSuccess: string;
             namePlaceholder: string;
@@ -162,6 +176,13 @@ export interface I18nResources {
             codeSentWithDestination: string;
             codeSentGeneric: string;
             verifiedSuccess: string;
+            verifyButton: string;
+            verifyReason: string;
+            uses: {
+                heading: string;
+                signIn: string;
+                mfa: string;
+            };
         };
         password: {
             title: string;
@@ -175,6 +196,9 @@ export interface I18nResources {
             oldPasswordPlaceholder: string;
             newPasswordPlaceholder: string;
             confirmPasswordPlaceholder: string;
+            rules: string;
+            oldPasswordIncorrect: string;
+            mismatch: string;
         };
         mfa: {
             title: string;
@@ -185,6 +209,7 @@ export interface I18nResources {
                 preferred: string;
                 active_one: string;
                 active_other: string;
+                on: string;
             };
             types: {
                 EMAIL: string;
@@ -222,6 +247,38 @@ export interface I18nResources {
                 none: string;
             };
             preferencesUpdatedSuccess: string;
+            heading: string;
+            intro: string;
+            noPasswordless: string;
+            updatedSuccess: string;
+            methods: {
+                email: string;
+                emailDescription: string;
+                emailUnverified: string;
+                openEmail: string;
+                app: string;
+                appDescription: string;
+                setUpAgain: string;
+            };
+            app: {
+                setUp: string;
+                scan: string;
+                qrAlt: string;
+                codeLabel: string;
+                codeInvalid: string;
+                verify: string;
+                success: string;
+                codeIncorrect: string;
+            };
+            first: {
+                label: string;
+                none: string;
+            };
+            turnOff: {
+                heading: string;
+                description: string;
+                confirm: string;
+            };
         };
         passkeys: {
             title: string;
@@ -243,8 +300,14 @@ export interface I18nResources {
                 title: string;
                 confirmDescription: string;
                 fallbackName: string;
+                effect: string;
+                onDevice: string;
             };
             removedSuccess: string;
+            heading: string;
+            how: string;
+            mfaNote: string;
+            openMfa: string;
         };
     };
     "accounts/user-action-errors": {

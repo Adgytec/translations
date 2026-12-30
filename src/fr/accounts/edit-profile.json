@@ -7,6 +7,9 @@
         "chooseButton": "Choisir une photo",
         "changeButton": "Changer de photo",
         "uploadButton": "Téléverser",
+        "uploadPhoto": "Téléverser une photo",
+        "editButton": "Modifier la photo",
+        "saveButton": "Enregistrer",
         "clearButton": "Effacer",
         "removeButton": "Supprimer la photo",
         "uploadingProgressAriaLabel": "Téléversement de la photo de profil",
@@ -26,6 +29,7 @@
         "nameDescription": "Entre 2 et 128 caractères.",
         "dobDescription": "Vous devez avoir au moins 13 ans.",
         "aboutPlaceholder": "Parlez un peu de vous...",
+        "discardButton": "Annuler",
         "saveButton": "Enregistrer",
         "updatedSuccess": "Profil mis à jour avec succès.",
         "namePlaceholder": "Saisissez votre nom"
