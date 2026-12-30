@@ -571,7 +571,9 @@
             "fileNotReady": "This file is not ready yet.",
             "openFile": "Open file",
             "loading": "Loading blog...",
-            "none": "None"
+            "none": "None",
+            "created": "Created {{date}}",
+            "updated": "Last updated {{date}}"
         },
         "title": "Blogs",
         "delete": {
@@ -764,6 +766,9 @@
                 "grid": "Side by side",
                 "stack": "One below another",
                 "columns": "Columns",
+                "vertical": "Vertical alignment",
+                "top": "Top",
+                "bottom": "Bottom",
                 "moveUp": "Move group up",
                 "moveDown": "Move group down",
                 "ungroup": "Ungroup",

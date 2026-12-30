@@ -574,7 +574,9 @@
             "fileNotReady": "Ce fichier n'est pas encore prêt.",
             "openFile": "Ouvrir le fichier",
             "loading": "Chargement du blog...",
-            "none": "Aucun"
+            "none": "Aucun",
+            "created": "Créé le {{date}}",
+            "updated": "Dernière modification le {{date}}"
         },
         "title": "Blogs",
         "delete": {
@@ -767,6 +769,9 @@
                 "grid": "Côte à côte",
                 "stack": "L'un sous l'autre",
                 "columns": "Colonnes",
+                "vertical": "Alignement vertical",
+                "top": "Haut",
+                "bottom": "Bas",
                 "moveUp": "Déplacer le groupe vers le haut",
                 "moveDown": "Déplacer le groupe vers le bas",
                 "ungroup": "Dégrouper",

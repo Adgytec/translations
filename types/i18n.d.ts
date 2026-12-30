@@ -2144,6 +2144,8 @@ export interface I18nResources {
                 openFile: string;
                 loading: string;
                 none: string;
+                created: string;
+                updated: string;
             };
             title: string;
             delete: {
@@ -2336,6 +2338,9 @@ export interface I18nResources {
                     grid: string;
                     stack: string;
                     columns: string;
+                    vertical: string;
+                    top: string;
+                    bottom: string;
                     moveUp: string;
                     moveDown: string;
                     ungroup: string;
