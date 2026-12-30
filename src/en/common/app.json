@@ -19,5 +19,11 @@
         "oldest": "Oldest first",
         "az": "A–Z",
         "za": "Z–A"
+    },
+    "notFound": {
+        "title": "We can't find this page",
+        "description": "The address may be wrong, or the page was moved or removed.",
+        "home": "Go to home",
+        "goBack": "Go back"
     }
 }

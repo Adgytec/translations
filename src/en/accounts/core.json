@@ -56,5 +56,10 @@
         "idTokenMissing": "No ID token available.",
         "idTokenCopied": "ID token copied.",
         "idTokenCopyFailed": "Failed to copy ID token."
+    },
+    "routes": {
+        "titles": {
+            "notFound": "Adgytec Accounts: Page not found"
+        }
     }
 }

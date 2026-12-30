@@ -49,7 +49,8 @@
             "blogs": "Adgytec Studio: Blogs",
             "blog": "Adgytec Studio: Blog",
             "editBlog": "Adgytec Studio: Edit blog",
-            "newBlog": "Adgytec Studio: New blog"
+            "newBlog": "Adgytec Studio: New blog",
+            "notFound": "Adgytec Studio: Page not found"
         }
     },
     "requireAuth": {

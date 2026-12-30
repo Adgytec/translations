@@ -45,7 +45,8 @@
             "roles": "Adgytec IAM: Roles",
             "role": "Adgytec IAM: Role",
             "policies": "Adgytec IAM: Policies",
-            "policy": "Adgytec IAM: Policy"
+            "policy": "Adgytec IAM: Policy",
+            "notFound": "Adgytec IAM: Page not found"
         }
     },
     "requireAuth": {

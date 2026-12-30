@@ -56,5 +56,10 @@
         "idTokenMissing": "Aucun jeton d'ID disponible.",
         "idTokenCopied": "Jeton d'ID copié.",
         "idTokenCopyFailed": "Échec de la copie du jeton d'ID."
+    },
+    "routes": {
+        "titles": {
+            "notFound": "Adgytec Accounts : Page introuvable"
+        }
     }
 }

@@ -25,7 +25,8 @@
     },
     "routes": {
         "titles": {
-            "home": "Plateforme Adgytec : Accueil"
+            "home": "Plateforme Adgytec : Accueil",
+            "notFound": "Plateforme Adgytec : Page introuvable"
         }
     },
     "home": {

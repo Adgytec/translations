@@ -94,6 +94,11 @@ export interface I18nResources {
             idTokenCopied: string;
             idTokenCopyFailed: string;
         };
+        routes: {
+            titles: {
+                notFound: string;
+            };
+        };
     };
     "accounts/edit-profile": {
         title: string;
@@ -334,6 +339,12 @@ export interface I18nResources {
             oldest: string;
             az: string;
             za: string;
+        };
+        notFound: {
+            title: string;
+            description: string;
+            home: string;
+            goBack: string;
         };
     };
     "common/constraints": {
@@ -673,6 +684,7 @@ export interface I18nResources {
                 role: string;
                 policies: string;
                 policy: string;
+                notFound: string;
             };
         };
         requireAuth: {
@@ -1180,6 +1192,7 @@ export interface I18nResources {
         routes: {
             titles: {
                 home: string;
+                notFound: string;
             };
         };
         home: {
@@ -1723,6 +1736,7 @@ export interface I18nResources {
                 blog: string;
                 editBlog: string;
                 newBlog: string;
+                notFound: string;
             };
         };
         requireAuth: {

@@ -19,5 +19,11 @@
         "oldest": "Plus anciens d’abord",
         "az": "A–Z",
         "za": "Z–A"
+    },
+    "notFound": {
+        "title": "Page introuvable",
+        "description": "L’adresse est peut-être incorrecte, ou la page a été déplacée ou supprimée.",
+        "home": "Aller à l’accueil",
+        "goBack": "Revenir en arrière"
     }
 }
