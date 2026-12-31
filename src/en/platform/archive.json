@@ -28,7 +28,11 @@
         "invalidID": "Enter a valid id.",
         "actorPlaceholder": "Paste a user id",
         "recordIdPlaceholder": "Paste the id of a record",
-        "workspaceIdPlaceholder": "Paste a workspace id"
+        "workspaceIdPlaceholder": "Paste a workspace id",
+        "title": "Filters",
+        "tablePlaceholder": "Choose or type a table",
+        "from": "From",
+        "to": "Until"
     },
     "entry": {
         "actorId": "Actor id",
@@ -41,10 +45,21 @@
         "copied": "Copied.",
         "copyFailed": "Failed to copy.",
         "close": "Close",
-        "copyOf": "Copy {{label}}"
+        "copyOf": "Copy {{label}}",
+        "details": "Details",
+        "actor": "By",
+        "actorEmail": "Email",
+        "deletedAt": "Deleted",
+        "updatedAt": "Updated",
+        "history": "More from this record",
+        "noChanges": "No field has another value.",
+        "empty": "Empty",
+        "hidden": "Hidden",
+        "json": "Full record as JSON"
     },
     "removedUser": "Removed user",
     "retry": "Retry",
     "empty": "No records match.",
-    "listAriaLabel": "Archive records"
+    "listAriaLabel": "Archive records",
+    "emptyArchive": "There are no records yet."
 }

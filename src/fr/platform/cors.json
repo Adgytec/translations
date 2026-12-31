@@ -38,7 +38,16 @@
             "title": "Supprimer l'origine CORS ?",
             "confirmDescription": "Voulez-vous vraiment supprimer « {{origin}} » des origines CORS autorisées ?"
         },
-        "deletedSuccess": "Origine CORS supprimée."
+        "deletedSuccess": "Origine CORS supprimée.",
+        "info": {
+            "action": "Infos",
+            "title": "Origine CORS",
+            "origin": "Origine",
+            "added": "Ajoutée le",
+            "copy": "Copier l'origine",
+            "copied": "Origine copiée.",
+            "copyFailed": "Impossible de copier l'origine."
+        }
     },
     "new": {
         "title": "Ajouter une origine CORS",
@@ -47,7 +56,7 @@
         "cardDescription": "Saisissez une URL HTTP ou HTTPS valide. Seuls le schéma, l'hôte et le port sont enregistrés.",
         "originLabel": "URL d'origine",
         "originPlaceholder": "https://app.example.com",
-        "originDescription": "Incluez le schéma et l'hôte (par exemple, https://example.com ou http://localhost:3000).",
+        "originDescription": "Seuls le schéma, l'hôte et le port sont enregistrés.",
         "submitButton": "Ajouter une origine",
         "createdSuccess": "Origine CORS ajoutée."
     }

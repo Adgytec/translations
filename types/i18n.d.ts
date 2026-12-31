@@ -351,11 +351,27 @@ export interface I18nResources {
         "max-user-groups": string;
         "max-user-group-users": string;
         "max-user-group-roles": string;
+        "max-blogs": string;
+        "max-blog-media": string;
+        "max-collection-items": string;
     };
     "common/content": {
         openFile: string;
         fileNotReady: string;
         player: {
+            play: string;
+            pause: string;
+            replay: string;
+            retry: string;
+            mute: string;
+            unmute: string;
+            seek: string;
+            elapsed: string;
+            duration: string;
+            volume: string;
+            loading: string;
+            error: string;
+            fullScreen: string;
             settings: string;
             speed: string;
             quality: string;
@@ -372,8 +388,10 @@ export interface I18nResources {
         "invalid-id": string;
         "validation-failed": string;
         "permission-denied": string;
+        "permission-denied_labelled": string;
         "workspace-not-found": string;
         "limit-reached": string;
+        "limit-reached_labelled": string;
         "media-too-large": string;
         "duplicate-media-id": string;
         "workspace-forbidden": string;
@@ -585,6 +603,44 @@ export interface I18nResources {
         "list-workspace-modules": string;
         "list-workspace-module-constraints": string;
         "get-workspace": string;
+        "list-spaces": string;
+        "get-space": string;
+        "create-space": string;
+        "update-space": string;
+        "delete-space": string;
+        "list-collections": string;
+        "get-collection": string;
+        "create-collection": string;
+        "update-collection": string;
+        "delete-collection": string;
+        "list-collection-items": string;
+        "create-collection-items": string;
+        "update-collection-item": string;
+        "delete-collection-item": string;
+        "list-datasets": string;
+        "get-dataset": string;
+        "create-dataset": string;
+        "update-dataset": string;
+        "delete-dataset": string;
+        "list-dataset-entries": string;
+        "get-dataset-entry": string;
+        "create-dataset-entry": string;
+        "update-dataset-entry": string;
+        "delete-dataset-entry": string;
+        "list-blogs": string;
+        "get-blog": string;
+        "create-blog": string;
+        "update-blog": string;
+        "delete-blog": string;
+        "publish-blog": string;
+        "list-published-blogs": string;
+        "get-published-blog": string;
+        "list-scheduled-blogs": string;
+        "list-tag-suggestions": string;
+        "create-tag-suggestion": string;
+        "delete-tag-suggestion": string;
+        "list-deleted-records": string;
+        "list-updated-records": string;
     };
     "common/settings": {
         heading: string;
@@ -1145,6 +1201,10 @@ export interface I18nResources {
             actorPlaceholder: string;
             recordIdPlaceholder: string;
             workspaceIdPlaceholder: string;
+            title: string;
+            tablePlaceholder: string;
+            from: string;
+            to: string;
         };
         entry: {
             actorId: string;
@@ -1158,11 +1218,22 @@ export interface I18nResources {
             copyFailed: string;
             close: string;
             copyOf: string;
+            details: string;
+            actor: string;
+            actorEmail: string;
+            deletedAt: string;
+            updatedAt: string;
+            history: string;
+            noChanges: string;
+            empty: string;
+            hidden: string;
+            json: string;
         };
         removedUser: string;
         retry: string;
         empty: string;
         listAriaLabel: string;
+        emptyArchive: string;
     };
     "platform/core": {
         "user-info": string;
@@ -1224,6 +1295,16 @@ export interface I18nResources {
                 archive: {
                     description: string;
                 };
+            };
+            welcomeNoName: string;
+            seeAll: string;
+            newWorkspaces: {
+                title: string;
+                seeAll: string;
+            };
+            newUsers: {
+                title: string;
+                seeAll: string;
             };
         };
         requireAuth: {
@@ -1292,6 +1373,15 @@ export interface I18nResources {
                 confirmDescription: string;
             };
             deletedSuccess: string;
+            info: {
+                action: string;
+                title: string;
+                origin: string;
+                added: string;
+                copy: string;
+                copied: string;
+                copyFailed: string;
+            };
         };
         "new": {
             title: string;
@@ -1341,6 +1431,23 @@ export interface I18nResources {
             process: string;
             processingStarted: string;
             openFile: string;
+            copyID: string;
+            idCopied: string;
+            idCopyFailed: string;
+            processFrom: string;
+            processTooOld: string;
+            details: string;
+            metadata: string;
+            refresh: string;
+            openOriginal: string;
+            imageSizes: string;
+            imageSize: {
+                extraSmall: string;
+                small: string;
+                medium: string;
+                large: string;
+                extraLarge: string;
+            };
         };
         status: {
             pending: string;
@@ -1354,6 +1461,7 @@ export interface I18nResources {
     "platform/modules": {
         routes: {
             titles: {
+                list: string;
                 platform: string;
                 workspace: string;
                 permissions: string;
@@ -1494,6 +1602,8 @@ export interface I18nResources {
             clearFilters: string;
             loadMore: string;
             joinedMeta: string;
+            searchByName: string;
+            searchByEmail: string;
         };
         "new": {
             title: string;
@@ -1511,6 +1621,10 @@ export interface I18nResources {
             editButton: string;
             infoHeading: string;
             joinedLabel: string;
+            title: string;
+            personalDetails: string;
+            showMore: string;
+            showLess: string;
         };
         edit: {
             title: string;
@@ -1591,6 +1705,13 @@ export interface I18nResources {
             removeCover: string;
             coverPreview: string;
             nameDescription: string;
+            preview: string;
+            previewName: string;
+            change: string;
+            remove: string;
+            tryAgain: string;
+            continueWithoutCover: string;
+            coverFailed: string;
         };
         details: {
             title: string;
@@ -1603,6 +1724,13 @@ export interface I18nResources {
             groups: string;
             roles: string;
             policies: string;
+            workspace: string;
+            id: string;
+            copyId: string;
+            idCopied: string;
+            copyFailed: string;
+            showMore: string;
+            showLess: string;
         };
         root: {
             title: string;
@@ -1611,6 +1739,9 @@ export interface I18nResources {
             saved: string;
             namePlaceholder: string;
             emailPlaceholder: string;
+            confirm: string;
+            sameUser: string;
+            nameDescription: string;
         };
         modules: {
             title: string;
@@ -1652,6 +1783,15 @@ export interface I18nResources {
             limitPlaceholder: string;
             alreadyEnabled: string;
             alreadyEnabledDescription: string;
+            module: string;
+            saveLimits: string;
+            limitsSaved: string;
+            limitFailed: string;
+            chooseLimit: string;
+            confirmRemove: string;
+            removeEffect: string;
+            count: string;
+            countMore: string;
         };
         order: {
             label: string;

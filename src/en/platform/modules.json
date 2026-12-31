@@ -1,6 +1,7 @@
 {
     "routes": {
         "titles": {
+            "list": "Adgytec Platform: Modules",
             "platform": "Adgytec Platform: Platform Modules",
             "workspace": "Adgytec Platform: Workspace Modules",
             "permissions": "Adgytec Platform: Module Permissions",

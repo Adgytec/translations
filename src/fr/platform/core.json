@@ -58,6 +58,16 @@
             "archive": {
                 "description": "Consultez ce qui a été supprimé ou modifié, et par qui."
             }
+        },
+        "welcomeNoName": "Bon retour",
+        "seeAll": "Tout voir",
+        "newWorkspaces": {
+            "title": "Nouveaux espaces de travail",
+            "seeAll": "Tout voir : espaces de travail"
+        },
+        "newUsers": {
+            "title": "Nouveaux utilisateurs",
+            "seeAll": "Tout voir : utilisateurs"
         }
     },
     "requireAuth": {

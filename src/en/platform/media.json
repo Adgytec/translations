@@ -29,7 +29,24 @@
         "previewAlt": "Preview of the file",
         "process": "Process again",
         "processingStarted": "Processing started again.",
-        "openFile": "Open file"
+        "openFile": "Open file",
+        "copyID": "Copy media id",
+        "idCopied": "Media id copied.",
+        "idCopyFailed": "Failed to copy the media id.",
+        "processFrom": "It can be processed again from {{time}}.",
+        "processTooOld": "It can no longer be processed again, as that is only possible within 7 days of the upload.",
+        "details": "Details",
+        "metadata": "Metadata",
+        "refresh": "Refresh status",
+        "openOriginal": "Open original",
+        "imageSizes": "Open another size",
+        "imageSize": {
+            "extraSmall": "Extra small",
+            "small": "Small",
+            "medium": "Medium",
+            "large": "Large",
+            "extraLarge": "Extra large"
+        }
     },
     "status": {
         "pending": "Waiting for upload",

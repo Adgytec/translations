@@ -2,7 +2,7 @@
     "routes": {
         "titles": {
             "list": "Adgytec Platform: Users",
-            "new": "Adgytec Platform: Create User",
+            "new": "Adgytec Platform: Create user",
             "detail": "Adgytec Platform: User Profile",
             "edit": "Adgytec Platform: Edit User"
         }
@@ -41,10 +41,12 @@
         "emptySearchDescription": "Try adjusting your search query or filter.",
         "clearFilters": "Clear search",
         "loadMore": "Load more",
-        "joinedMeta": "Joined {{date, datetime}}"
+        "joinedMeta": "Joined {{date, datetime}}",
+        "searchByName": "Search by name",
+        "searchByEmail": "Search by e-mail"
     },
     "new": {
-        "title": "Create User",
+        "title": "Create user",
         "description": "Register a new user account in the platform.",
         "cardTitle": "User Details",
         "cardDescription": "Enter the user's email address and full name.",
@@ -58,10 +60,14 @@
     "detail": {
         "editButton": "Edit user",
         "infoHeading": "User Info",
-        "joinedLabel": "Joined"
+        "joinedLabel": "Joined",
+        "title": "User profile",
+        "personalDetails": "Personal details",
+        "showMore": "Show more",
+        "showLess": "Show less"
     },
     "edit": {
-        "title": "Edit User",
+        "title": "Edit user",
         "description": "Update the user's profile picture and account details.",
         "avatar": {
             "title": "Profile Picture",

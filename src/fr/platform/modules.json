@@ -1,6 +1,7 @@
 {
     "routes": {
         "titles": {
+            "list": "Plateforme Adgytec : Modules",
             "platform": "Plateforme Adgytec : Modules de plateforme",
             "workspace": "Plateforme Adgytec : Modules d'espace de travail",
             "permissions": "Plateforme Adgytec : Permissions du module",
@@ -14,8 +15,8 @@
         "close": "Fermer",
         "orderLabel": "Ordre de tri",
         "order": {
-            "desc": "Plus récents d'abord",
-            "asc": "Plus anciens d'abord"
+            "desc": "Plus récents",
+            "asc": "Plus anciens"
         }
     },
     "catalog": {

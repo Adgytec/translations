@@ -38,7 +38,16 @@
             "title": "Delete CORS origin?",
             "confirmDescription": "Are you sure you want to remove \"{{origin}}\" from allowed CORS origins?"
         },
-        "deletedSuccess": "CORS origin deleted."
+        "deletedSuccess": "CORS origin deleted.",
+        "info": {
+            "action": "Info",
+            "title": "CORS origin",
+            "origin": "Origin",
+            "added": "Added",
+            "copy": "Copy origin",
+            "copied": "Origin copied.",
+            "copyFailed": "Failed to copy the origin."
+        }
     },
     "new": {
         "title": "Add CORS Origin",
@@ -47,7 +56,7 @@
         "cardDescription": "Enter a valid HTTP or HTTPS origin URL. Only scheme, host, and port are stored.",
         "originLabel": "Origin URL",
         "originPlaceholder": "https://app.example.com",
-        "originDescription": "Include the scheme and host (for example, https://example.com or http://localhost:3000).",
+        "originDescription": "Only the scheme, host and port are saved.",
         "submitButton": "Add origin",
         "createdSuccess": "CORS origin added."
     }

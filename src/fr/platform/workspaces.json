@@ -44,7 +44,14 @@
         "changeCover": "Changer l’image de couverture",
         "removeCover": "Retirer l’image de couverture",
         "coverPreview": "Aperçu de l’image de couverture",
-        "nameDescription": "Entre 1 et 256 caractères."
+        "nameDescription": "Entre 1 et 256 caractères.",
+        "preview": "Aperçu",
+        "previewName": "Nom de l’espace de travail",
+        "change": "Changer",
+        "remove": "Retirer",
+        "tryAgain": "Réessayer",
+        "continueWithoutCover": "Continuer sans image de couverture",
+        "coverFailed": "L’espace de travail a été créé, mais son image de couverture n’a pas pu être téléversée."
     },
     "details": {
         "title": "Détails",
@@ -56,7 +63,14 @@
         "users": "Utilisateurs",
         "groups": "Groupes d’utilisateurs",
         "roles": "Rôles",
-        "policies": "Politiques"
+        "policies": "Politiques",
+        "workspace": "Espace de travail",
+        "id": "Identifiant de l'espace de travail",
+        "copyId": "Copier l'identifiant de l'espace de travail",
+        "idCopied": "Identifiant copié.",
+        "copyFailed": "Échec de la copie de l'identifiant.",
+        "showMore": "Afficher plus",
+        "showLess": "Afficher moins"
     },
     "root": {
         "title": "Utilisateur racine",
@@ -64,7 +78,10 @@
         "submit": "Changer l’utilisateur racine",
         "saved": "Utilisateur racine mis à jour.",
         "namePlaceholder": "Saisissez le nom complet",
-        "emailPlaceholder": "nom@example.com"
+        "emailPlaceholder": "nom@example.com",
+        "confirm": "Changer",
+        "sameUser": "Cette personne est déjà l'utilisateur racine.",
+        "nameDescription": "Utilisé uniquement si cet e-mail n'a pas encore de compte."
     },
     "modules": {
         "title": "Modules",
@@ -105,7 +122,16 @@
         "moduleId": "ID du module",
         "limitPlaceholder": "0",
         "alreadyEnabled": "Ce module est déjà activé pour cet espace de travail.",
-        "alreadyEnabledDescription": "Vous pouvez consulter ou modifier ses contraintes sur la page de gestion du module."
+        "alreadyEnabledDescription": "Vous pouvez consulter ou modifier ses contraintes sur la page de gestion du module.",
+        "module": "Module",
+        "saveLimits": "Enregistrer",
+        "limitsSaved": "Limites enregistrées.",
+        "limitFailed": "{{name}} : non enregistré.",
+        "chooseLimit": "Choisissez Illimité ou définissez une limite.",
+        "confirmRemove": "Retirer {{name}} ?",
+        "removeEffect": "L'espace de travail ne pourra plus utiliser ce module et ses limites seront supprimées.",
+        "count": "{{label}} ({{value, number}})",
+        "countMore": "{{label}} ({{value, number}}+)"
     },
     "order": {
         "label": "Ordre de tri",

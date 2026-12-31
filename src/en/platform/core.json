@@ -58,6 +58,16 @@
             "archive": {
                 "description": "See what was deleted or updated, and who did it."
             }
+        },
+        "welcomeNoName": "Welcome back",
+        "seeAll": "See all",
+        "newWorkspaces": {
+            "title": "New workspaces",
+            "seeAll": "See all workspaces"
+        },
+        "newUsers": {
+            "title": "New users",
+            "seeAll": "See all users"
         }
     },
     "requireAuth": {

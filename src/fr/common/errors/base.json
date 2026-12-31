@@ -7,9 +7,11 @@
     "validation-failed": "La validation des données fournies a échoué.",
 
     "permission-denied": "Vous n'avez pas la permission requise '{{permissionKey}}' pour effectuer cette action.",
+    "permission-denied_labelled": "Vous avez besoin de la permission « {{label}} » ({{permissionKey}}) pour effectuer cette action.",
     "workspace-not-found": "L'espace de travail demandé est introuvable.",
 
     "limit-reached": "Limite atteinte pour '{{constraintKey}}' : la limite autorisée est de {{limit, number}}, et la valeur actuelle est de {{currentValue, number}}.",
+    "limit-reached_labelled": "Limite atteinte pour « {{label}} » ({{constraintKey}}) : la limite autorisée est de {{limit, number}}, et la valeur actuelle est de {{currentValue, number}}.",
 
     "media-too-large": "Le fichier est trop volumineux ({{size, filesize}}). La taille maximale autorisée est de {{maxSupportedSize, filesize}}.",
     "duplicate-media-id": "Un élément média avec l'identifiant '{{mediaID}}' existe déjà.",

@@ -44,7 +44,14 @@
         "changeCover": "Change cover",
         "removeCover": "Remove cover",
         "coverPreview": "Cover image preview",
-        "nameDescription": "Between 1 and 256 characters."
+        "nameDescription": "Between 1 and 256 characters.",
+        "preview": "Preview",
+        "previewName": "Workspace name",
+        "change": "Change",
+        "remove": "Remove",
+        "tryAgain": "Try again",
+        "continueWithoutCover": "Continue without cover",
+        "coverFailed": "The workspace was created, but its cover could not be uploaded."
     },
     "details": {
         "title": "Details",
@@ -56,7 +63,14 @@
         "users": "Users",
         "groups": "User groups",
         "roles": "Roles",
-        "policies": "Policies"
+        "policies": "Policies",
+        "workspace": "Workspace",
+        "id": "Workspace id",
+        "copyId": "Copy workspace id",
+        "idCopied": "Id copied.",
+        "copyFailed": "Failed to copy the id.",
+        "showMore": "Show more",
+        "showLess": "Show less"
     },
     "root": {
         "title": "Root user",
@@ -64,7 +78,10 @@
         "submit": "Change root user",
         "saved": "Root user updated.",
         "namePlaceholder": "Enter full name",
-        "emailPlaceholder": "name@example.com"
+        "emailPlaceholder": "name@example.com",
+        "confirm": "Change",
+        "sameUser": "This is the root user already.",
+        "nameDescription": "Only used if this email has no account yet."
     },
     "modules": {
         "title": "Modules",
@@ -105,7 +122,16 @@
         "moduleId": "Module ID",
         "limitPlaceholder": "0",
         "alreadyEnabled": "This module is already enabled for this workspace.",
-        "alreadyEnabledDescription": "You can review or update its constraints on the module management page."
+        "alreadyEnabledDescription": "You can review or update its constraints on the module management page.",
+        "module": "Module",
+        "saveLimits": "Save",
+        "limitsSaved": "Limits saved.",
+        "limitFailed": "{{name}} was not saved.",
+        "chooseLimit": "Choose Unlimited or set a limit.",
+        "confirmRemove": "Remove {{name}}?",
+        "removeEffect": "The workspace can no longer use this module, and its limits are deleted.",
+        "count": "{{label}} ({{value, number}})",
+        "countMore": "{{label}} ({{value, number}}+)"
     },
     "order": {
         "label": "Sort order",

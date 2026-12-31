@@ -20,15 +20,19 @@
         "dates": "Dates",
         "orderLabel": "Ordre de tri",
         "order": {
-            "desc": "Les plus récents d'abord",
-            "asc": "Les plus anciens d'abord"
+            "desc": "Plus récents",
+            "asc": "Plus anciens"
         },
         "apply": "Appliquer",
         "clear": "Effacer",
         "invalidID": "Saisissez un identifiant valide.",
         "actorPlaceholder": "Collez l'identifiant d'un utilisateur",
         "recordIdPlaceholder": "Collez l'identifiant d'un enregistrement",
-        "workspaceIdPlaceholder": "Collez l'identifiant d'un espace de travail"
+        "workspaceIdPlaceholder": "Collez l'identifiant d'un espace de travail",
+        "title": "Filtres",
+        "tablePlaceholder": "Choisissez ou saisissez une table",
+        "from": "Du",
+        "to": "Au"
     },
     "entry": {
         "actorId": "Identifiant de l'auteur",
@@ -41,10 +45,21 @@
         "copied": "Copié.",
         "copyFailed": "Échec de la copie.",
         "close": "Fermer",
-        "copyOf": "Copier : {{label}}"
+        "copyOf": "Copier : {{label}}",
+        "details": "Détails",
+        "actor": "Par",
+        "actorEmail": "E-mail",
+        "deletedAt": "Supprimé",
+        "updatedAt": "Modifié",
+        "history": "Voir l'historique",
+        "noChanges": "Aucun champ n'a changé de valeur.",
+        "empty": "Vide",
+        "hidden": "Masqué",
+        "json": "Enregistrement complet en JSON"
     },
     "removedUser": "Utilisateur supprimé",
     "retry": "Réessayer",
     "empty": "Aucun enregistrement ne correspond.",
-    "listAriaLabel": "Enregistrements archivés"
+    "listAriaLabel": "Enregistrements archivés",
+    "emptyArchive": "Il n'y a pas encore d'enregistrements."
 }

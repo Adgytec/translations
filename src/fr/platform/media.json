@@ -29,7 +29,24 @@
         "previewAlt": "Aperçu du fichier",
         "process": "Traiter à nouveau",
         "processingStarted": "Le traitement a été relancé.",
-        "openFile": "Ouvrir le fichier"
+        "openFile": "Ouvrir le fichier",
+        "copyID": "Copier l'identifiant du média",
+        "idCopied": "Identifiant du média copié.",
+        "idCopyFailed": "Impossible de copier l'identifiant du média.",
+        "processFrom": "Il pourra être traité à nouveau à partir du {{time}}.",
+        "processTooOld": "Il ne peut plus être traité à nouveau : cela n'est possible que dans les 7 jours suivant l'envoi.",
+        "details": "Détails",
+        "metadata": "Métadonnées",
+        "refresh": "Actualiser l'état",
+        "openOriginal": "Ouvrir l'original",
+        "imageSizes": "Ouvrir une autre taille",
+        "imageSize": {
+            "extraSmall": "Très petite",
+            "small": "Petite",
+            "medium": "Moyenne",
+            "large": "Grande",
+            "extraLarge": "Très grande"
+        }
     },
     "status": {
         "pending": "En attente d'envoi",

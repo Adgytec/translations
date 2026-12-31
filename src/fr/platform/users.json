@@ -21,15 +21,15 @@
         "listAriaLabel": "Utilisateurs",
         "searchPlaceholder": "Rechercher par {{field}}",
         "searchAriaLabel": "Rechercher des utilisateurs",
-        "searchByLabel": "Rechercher par",
+        "searchByLabel": "Champ",
         "searchBy": {
             "name": "Nom",
             "email": "E-mail"
         },
         "orderLabel": "Ordre de tri",
         "order": {
-            "desc": "Plus récents d'abord",
-            "asc": "Plus anciens d'abord",
+            "desc": "Plus récents",
+            "asc": "Plus anciens",
             "nameDesc": "Nom (Z–A)",
             "nameAsc": "Nom (A–Z)",
             "emailDesc": "E-mail (Z–A)",
@@ -41,7 +41,9 @@
         "emptySearchDescription": "Essayez d'ajuster votre recherche ou vos filtres.",
         "clearFilters": "Effacer la recherche",
         "loadMore": "Charger plus",
-        "joinedMeta": "Inscrit le {{date, datetime}}"
+        "joinedMeta": "Inscrit le {{date, datetime}}",
+        "searchByName": "Rechercher par nom",
+        "searchByEmail": "Rechercher par e-mail"
     },
     "new": {
         "title": "Créer un utilisateur",
@@ -58,7 +60,11 @@
     "detail": {
         "editButton": "Modifier l'utilisateur",
         "infoHeading": "Informations utilisateur",
-        "joinedLabel": "Inscrit le"
+        "joinedLabel": "Inscrit le",
+        "title": "Profil utilisateur",
+        "personalDetails": "Informations personnelles",
+        "showMore": "Afficher plus",
+        "showLess": "Afficher moins"
     },
     "edit": {
         "title": "Modifier l'utilisateur",
