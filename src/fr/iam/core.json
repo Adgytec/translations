@@ -18,7 +18,8 @@
             "role": "Rôle",
             "policy": "Politique",
             "module": "Module",
-            "allWorkspaces": "Tous les espaces de travail"
+            "allWorkspaces": "Tous les espaces de travail",
+            "overview": "Vue d'ensemble"
         },
         "openMenuAriaLabel": "Ouvrir la navigation",
         "menuTooltip": "Menu",
@@ -73,14 +74,21 @@
         "acceptedSuccess": "Vous avez rejoint {{workspace}}.",
         "order": {
             "label": "Ordre de tri",
-            "newest": "Plus récentes d'abord",
-            "oldest": "Plus anciennes d'abord"
+            "newest": "Plus récentes",
+            "oldest": "Plus anciennes"
         },
         "meta": {
             "accepted": "Invité par {{inviter}} · Acceptée le {{date, datetime}}",
             "expires": "Invité par {{inviter}} · Expire le {{date, datetime}}",
             "expired": "Invité par {{inviter}} · Expirée le {{date, datetime}}"
-        }
+        },
+        "pending": "En attente",
+        "invitedBy": "Invité par {{inviter}}",
+        "expiresIn": "Expire {{time, relativetime}}",
+        "accepted": "Acceptée",
+        "date": "{{date, datetime}}",
+        "confirmTitle": "Accepter l'invitation ?",
+        "confirmBody": "Vous rejoindrez {{workspace}}."
     },
     "workspaces": {
         "subtitle": "Gérez les détails de l'espace de travail et les modules activés.",
@@ -94,14 +102,20 @@
             "overview": "Aperçu",
             "overviewSubtitle": "Profil de l'espace de travail, image de couverture et compteurs de ressources.",
             "noDescription": "Aucune description fournie.",
-            "createdLabel": "Créé",
+            "createdLabel": "Date de création",
             "createdAt": "Créé le {{date, datetime}}",
             "metricsAriaLabel": "Ressources de l'espace de travail",
             "users": "Utilisateurs",
             "groups": "Groupes d'utilisateurs",
             "roles": "Rôles",
             "policies": "Politiques",
-            "count": "{{value, number}}"
+            "count": "{{value, number}}",
+            "id": "Identifiant de l'espace de travail",
+            "copyId": "Copier l'identifiant de l'espace de travail",
+            "idCopied": "Identifiant copié.",
+            "copyFailed": "Échec de la copie de l'identifiant.",
+            "showMore": "Afficher plus",
+            "showLess": "Afficher moins"
         },
         "edit": {
             "button": "Modifier les détails",
@@ -123,10 +137,18 @@
             "clearButton": "Effacer",
             "uploading": "Téléversement de l'image de couverture",
             "uploadSuccess": "Couverture de l'espace de travail mise à jour.",
-            "invalidFileType": "Veuillez sélectionner un fichier image."
+            "invalidFileType": "Veuillez sélectionner un fichier image.",
+            "edit": "Modifier la couverture",
+            "upload": "Importer une couverture",
+            "save": "Enregistrer",
+            "uploaded": "Couverture importée. Le traitement peut prendre un moment.",
+            "remove": "Supprimer la couverture",
+            "removed": "Couverture supprimée.",
+            "removeTitle": "Supprimer la couverture ?",
+            "removeBody": "La première lettre du nom de l'espace de travail s'affichera à la place."
         },
         "root": {
-            "title": "Administrateur principal",
+            "title": "Utilisateur racine",
             "subtitle": "Administrateur principal de cet espace de travail."
         },
         "modules": {
@@ -183,7 +205,9 @@
             "codeCopied": "Code copié.",
             "codeCopyFailed": "Échec de la copie du code.",
             "permissionPoliciesAriaLabel": "Voir les politiques avec {{permission}}",
-            "permissionPoliciesTooltip": "Politiques"
+            "permissionPoliciesTooltip": "Politiques",
+            "count": "{{label}} ({{value, number}})",
+            "countMore": "{{label}} ({{value, number}}+)"
         }
     },
     "users": {
@@ -213,7 +237,8 @@
             },
             "empty": "Aucun utilisateur trouvé",
             "addedOn": "Ajouté le {{date, datetime}}",
-            "disabledOn": "Désactivé le {{date, datetime}}"
+            "disabledOn": "Désactivé le {{date, datetime}}",
+            "searchByName": "Rechercher par nom"
         },
         "invite": {
             "button": "Inviter un utilisateur",
@@ -223,7 +248,15 @@
             "sent": "Invitation envoyée à {{email}}.",
             "namePlaceholder": "p. ex. Marie Dupont",
             "emailPlaceholder": "nom@exemple.com",
-            "activeForPlaceholder": "p. ex. 1440"
+            "activeForPlaceholder": "p. ex. 1440",
+            "validForLabel": "Validité",
+            "units": {
+                "minutes": "Minutes",
+                "hours": "Heures",
+                "days": "Jours"
+            },
+            "durationRange": "De {{min, number}} à {{max, number}}",
+            "durationLabel": "Durée"
         },
         "invites": {
             "tab": "Invitations",
@@ -232,7 +265,15 @@
             "revoke": "Révoquer",
             "revoked": "Invitation révoquée.",
             "confirmTitle": "Révoquer l'invitation ?",
-            "confirmBody": "L'invitation envoyée à {{email}} ne fonctionnera plus."
+            "confirmBody": "L'invitation envoyée à {{email}} ne fonctionnera plus.",
+            "details": {
+                "title": "Détails de l'invitation",
+                "invitedAt": "Envoyée le",
+                "acceptedAt": "Acceptée le",
+                "expiresAt": "Expire le",
+                "expiredAt": "Expirée le",
+                "invitedBy": "Invité par"
+            }
         },
         "detail": {
             "date": "{{date, datetime}}",
@@ -247,7 +288,14 @@
             "removedSuccess": "Utilisateur retiré de l'espace de travail.",
             "confirmTitle": "Retirer l'utilisateur ?",
             "confirmBody": "{{name}} perdra l'accès à cet espace de travail.",
-            "paneTitle": "Détails de l’utilisateur"
+            "paneTitle": "Détails de l’utilisateur",
+            "groupsTab": "Groupes d'utilisateurs ({{value, number}})"
+        },
+        "filters": {
+            "title": "Filtres",
+            "apply": "Appliquer",
+            "clear": "Effacer",
+            "tag": "{{filter}} : {{value}}"
         }
     },
     "userGroups": {
@@ -267,7 +315,9 @@
             "empty": "Aucun groupe d'utilisateurs trouvé"
         },
         "detail": {
-            "summary": "Membres : {{members, number}} · Rôles : {{roles, number}}"
+            "summary": "Membres : {{members, number}} · Rôles : {{roles, number}}",
+            "membersTab": "Membres ({{value, number}})",
+            "rolesTab": "Rôles ({{value, number}})"
         },
         "edit": {
             "button": "Modifier",
@@ -300,7 +350,10 @@
             "search": "Rechercher des rôles",
             "none": "Aucun rôle trouvé",
             "confirmTitle": "Retirer le rôle ?",
-            "confirmBody": "{{name}} sera retiré de ce groupe."
+            "confirmBody": "{{name}} sera retiré de ce groupe.",
+            "step": "Rôle",
+            "submitDescribed": "Attribuer avec description",
+            "submitOptions": "Options d'attribution"
         }
     },
     "credentials": {
@@ -342,6 +395,10 @@
         },
         "roles": {
             "confirmBody": "{{name}} sera retiré de cet identifiant d'accès."
+        },
+        "disable": {
+            "confirmTitle": "Désactiver l'identifiant d'accès ?",
+            "confirmBody": "Les sites web et autres clients qui utilisent le secret de {{name}} cesseront de fonctionner jusqu'à ce que vous le réactiviez."
         }
     },
     "roles": {
@@ -358,7 +415,7 @@
         "delete": {
             "success": "Rôle supprimé.",
             "confirmTitle": "Supprimer le rôle ?",
-            "confirmBody": "{{name}} sera supprimé. Les groupes qui l'ont perdront les accès qu'il accordait."
+            "confirmBody": "{{name}} sera supprimé. Les groupes et les identifiants d'accès qui l'ont perdront les accès qu'il accordait."
         },
         "policies": {
             "assign": "Attribuer une politique",
@@ -368,7 +425,11 @@
             "search": "Rechercher des politiques",
             "none": "Aucune politique trouvée",
             "confirmTitle": "Retirer la politique ?",
-            "confirmBody": "{{name}} sera retirée de ce rôle."
+            "confirmBody": "{{name}} sera retirée de ce rôle.",
+            "step": "Politique"
+        },
+        "detail": {
+            "policiesTab": "Politiques ({{value, number}})"
         }
     },
     "policies": {
@@ -414,7 +475,11 @@
             "notNeeded": "Cette autorisation n'accepte aucune règle.",
             "unavailable": "Impossible d'ajouter des règles : cette autorisation ne figure dans aucun module de l'espace de travail.",
             "confirmTitle": "Retirer la règle ?",
-            "confirmBody": "Cette règle sera retirée de l'autorisation."
+            "confirmBody": "Cette règle sera retirée de l'autorisation.",
+            "wildcard": "Utilisez * pour tout",
+            "setAll": "Tout inclure (*)",
+            "setAllField": "{{label}} : tout inclure (*)",
+            "create": "Nouvelle règle"
         },
         "identifiers": {
             "email": {
@@ -436,6 +501,38 @@
             "permissionKey": {
                 "label": "Autorisation",
                 "placeholder": "Clé d'autorisation"
+            },
+            "workspaceID": {
+                "label": "Espace de travail",
+                "placeholder": "ID de l'espace de travail"
+            },
+            "moduleID": {
+                "label": "Module",
+                "placeholder": "ID du module"
+            },
+            "spaceName": {
+                "label": "Espace",
+                "placeholder": "p. ex. Site web"
+            },
+            "blogName": {
+                "label": "Blog",
+                "placeholder": "Titre du blog"
+            },
+            "collectionName": {
+                "label": "Collection",
+                "placeholder": "p. ex. Photos de presse"
+            },
+            "datasetName": {
+                "label": "Jeu de données",
+                "placeholder": "p. ex. Demandes de contact"
+            },
+            "name": {
+                "label": "Nom",
+                "placeholder": "p. ex. Site web"
+            },
+            "origin": {
+                "label": "Origine",
+                "placeholder": "p. ex. https://www.example.com"
             }
         },
         "assign": {
@@ -469,7 +566,12 @@
                 "az": "A–Z",
                 "za": "Z–A"
             },
-            "createdOn": "Créé le {{date, datetime}}"
+            "createdOn": "Créé le {{date, datetime}}",
+            "emptyDescription": "Vous rejoignez un espace de travail en acceptant une invitation.",
+            "viewInvites": "Voir les invitations"
+        },
+        "platform": {
+            "description": "Gérez qui a accès à la plateforme et ce que chacun peut y faire."
         }
     }
 }

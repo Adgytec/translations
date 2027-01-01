@@ -563,6 +563,7 @@ export interface I18nResources {
         "assign-role-to-credential": string;
         "remove-role-from-credential": string;
         "list-credential-assigned-roles": string;
+        "list-role-assigned-credentials": string;
         "create-policy": string;
         "update-policy": string;
         "get-policy-details": string;
@@ -612,6 +613,7 @@ export interface I18nResources {
         "get-collection": string;
         "create-collection": string;
         "update-collection": string;
+        "update-collection-allowed-types": string;
         "delete-collection": string;
         "list-collection-items": string;
         "create-collection-items": string;
@@ -713,6 +715,7 @@ export interface I18nResources {
                 policy: string;
                 module: string;
                 allWorkspaces: string;
+                overview: string;
             };
             openMenuAriaLabel: string;
             menuTooltip: string;
@@ -775,6 +778,13 @@ export interface I18nResources {
                 expires: string;
                 expired: string;
             };
+            pending: string;
+            invitedBy: string;
+            expiresIn: string;
+            accepted: string;
+            date: string;
+            confirmTitle: string;
+            confirmBody: string;
         };
         workspaces: {
             subtitle: string;
@@ -796,6 +806,12 @@ export interface I18nResources {
                 roles: string;
                 policies: string;
                 count: string;
+                id: string;
+                copyId: string;
+                idCopied: string;
+                copyFailed: string;
+                showMore: string;
+                showLess: string;
             };
             edit: {
                 button: string;
@@ -818,6 +834,14 @@ export interface I18nResources {
                 uploading: string;
                 uploadSuccess: string;
                 invalidFileType: string;
+                edit: string;
+                upload: string;
+                save: string;
+                uploaded: string;
+                remove: string;
+                removed: string;
+                removeTitle: string;
+                removeBody: string;
             };
             root: {
                 title: string;
@@ -878,6 +902,8 @@ export interface I18nResources {
                 codeCopyFailed: string;
                 permissionPoliciesAriaLabel: string;
                 permissionPoliciesTooltip: string;
+                count: string;
+                countMore: string;
             };
         };
         users: {
@@ -908,6 +934,7 @@ export interface I18nResources {
                 empty: string;
                 addedOn: string;
                 disabledOn: string;
+                searchByName: string;
             };
             invite: {
                 button: string;
@@ -918,6 +945,14 @@ export interface I18nResources {
                 namePlaceholder: string;
                 emailPlaceholder: string;
                 activeForPlaceholder: string;
+                validForLabel: string;
+                units: {
+                    minutes: string;
+                    hours: string;
+                    days: string;
+                };
+                durationRange: string;
+                durationLabel: string;
             };
             invites: {
                 tab: string;
@@ -927,6 +962,14 @@ export interface I18nResources {
                 revoked: string;
                 confirmTitle: string;
                 confirmBody: string;
+                details: {
+                    title: string;
+                    invitedAt: string;
+                    acceptedAt: string;
+                    expiresAt: string;
+                    expiredAt: string;
+                    invitedBy: string;
+                };
             };
             detail: {
                 date: string;
@@ -942,6 +985,13 @@ export interface I18nResources {
                 confirmTitle: string;
                 confirmBody: string;
                 paneTitle: string;
+                groupsTab: string;
+            };
+            filters: {
+                title: string;
+                apply: string;
+                clear: string;
+                tag: string;
             };
         };
         userGroups: {
@@ -962,6 +1012,8 @@ export interface I18nResources {
             };
             detail: {
                 summary: string;
+                membersTab: string;
+                rolesTab: string;
             };
             edit: {
                 button: string;
@@ -995,6 +1047,9 @@ export interface I18nResources {
                 none: string;
                 confirmTitle: string;
                 confirmBody: string;
+                step: string;
+                submitDescribed: string;
+                submitOptions: string;
             };
         };
         credentials: {
@@ -1037,6 +1092,10 @@ export interface I18nResources {
             roles: {
                 confirmBody: string;
             };
+            disable: {
+                confirmTitle: string;
+                confirmBody: string;
+            };
         };
         roles: {
             namePlaceholder: string;
@@ -1063,6 +1122,10 @@ export interface I18nResources {
                 none: string;
                 confirmTitle: string;
                 confirmBody: string;
+                step: string;
+            };
+            detail: {
+                policiesTab: string;
             };
         };
         policies: {
@@ -1109,6 +1172,10 @@ export interface I18nResources {
                 unavailable: string;
                 confirmTitle: string;
                 confirmBody: string;
+                wildcard: string;
+                setAll: string;
+                setAllField: string;
+                create: string;
             };
             identifiers: {
                 email: {
@@ -1128,6 +1195,38 @@ export interface I18nResources {
                     label: string;
                 };
                 permissionKey: {
+                    label: string;
+                    placeholder: string;
+                };
+                workspaceID: {
+                    label: string;
+                    placeholder: string;
+                };
+                moduleID: {
+                    label: string;
+                    placeholder: string;
+                };
+                spaceName: {
+                    label: string;
+                    placeholder: string;
+                };
+                blogName: {
+                    label: string;
+                    placeholder: string;
+                };
+                collectionName: {
+                    label: string;
+                    placeholder: string;
+                };
+                datasetName: {
+                    label: string;
+                    placeholder: string;
+                };
+                name: {
+                    label: string;
+                    placeholder: string;
+                };
+                origin: {
                     label: string;
                     placeholder: string;
                 };
@@ -1164,6 +1263,11 @@ export interface I18nResources {
                     za: string;
                 };
                 createdOn: string;
+                emptyDescription: string;
+                viewInvites: string;
+            };
+            platform: {
+                description: string;
             };
         };
     };

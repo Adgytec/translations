@@ -18,7 +18,8 @@
             "role": "Role",
             "policy": "Policy",
             "module": "Module",
-            "allWorkspaces": "All workspaces"
+            "allWorkspaces": "All workspaces",
+            "overview": "Overview"
         },
         "openMenuAriaLabel": "Open navigation",
         "menuTooltip": "Menu",
@@ -80,7 +81,14 @@
             "accepted": "Invited by {{inviter}} · Accepted {{date, datetime}}",
             "expires": "Invited by {{inviter}} · Expires {{date, datetime}}",
             "expired": "Invited by {{inviter}} · Expired {{date, datetime}}"
-        }
+        },
+        "pending": "Pending",
+        "invitedBy": "Invited by {{inviter}}",
+        "expiresIn": "Expires {{time, relativetime}}",
+        "accepted": "Accepted",
+        "date": "{{date, datetime}}",
+        "confirmTitle": "Accept invitation?",
+        "confirmBody": "You will join {{workspace}}."
     },
     "workspaces": {
         "subtitle": "Manage workspace details and enabled modules.",
@@ -101,7 +109,13 @@
             "groups": "User groups",
             "roles": "Roles",
             "policies": "Policies",
-            "count": "{{value, number}}"
+            "count": "{{value, number}}",
+            "id": "Workspace id",
+            "copyId": "Copy workspace id",
+            "idCopied": "Id copied.",
+            "copyFailed": "Failed to copy the id.",
+            "showMore": "Show more",
+            "showLess": "Show less"
         },
         "edit": {
             "button": "Edit details",
@@ -123,10 +137,18 @@
             "clearButton": "Clear",
             "uploading": "Uploading cover image",
             "uploadSuccess": "Workspace cover updated.",
-            "invalidFileType": "Please select an image file."
+            "invalidFileType": "Please select an image file.",
+            "edit": "Edit cover",
+            "upload": "Upload cover",
+            "save": "Save cover",
+            "uploaded": "Cover uploaded. Processing may take a moment.",
+            "remove": "Remove cover",
+            "removed": "Cover removed.",
+            "removeTitle": "Remove cover?",
+            "removeBody": "The workspace will show its first letter instead."
         },
         "root": {
-            "title": "Root administrator",
+            "title": "Root user",
             "subtitle": "Primary administrator for this workspace."
         },
         "modules": {
@@ -183,7 +205,9 @@
             "codeCopied": "Code copied.",
             "codeCopyFailed": "Failed to copy code.",
             "permissionPoliciesAriaLabel": "View policies with {{permission}}",
-            "permissionPoliciesTooltip": "Policies"
+            "permissionPoliciesTooltip": "Policies",
+            "count": "{{label}} ({{value, number}})",
+            "countMore": "{{label}} ({{value, number}}+)"
         }
     },
     "users": {
@@ -213,7 +237,8 @@
             },
             "empty": "No users found",
             "addedOn": "Added {{date, datetime}}",
-            "disabledOn": "Disabled {{date, datetime}}"
+            "disabledOn": "Disabled {{date, datetime}}",
+            "searchByName": "Search by name"
         },
         "invite": {
             "button": "Invite user",
@@ -223,7 +248,15 @@
             "sent": "Invitation sent to {{email}}.",
             "namePlaceholder": "e.g. Jane Doe",
             "emailPlaceholder": "name@example.com",
-            "activeForPlaceholder": "e.g. 1440"
+            "activeForPlaceholder": "e.g. 1440",
+            "validForLabel": "Valid for",
+            "units": {
+                "minutes": "Minutes",
+                "hours": "Hours",
+                "days": "Days"
+            },
+            "durationRange": "{{min, number}} to {{max, number}}",
+            "durationLabel": "Duration"
         },
         "invites": {
             "tab": "Invitations",
@@ -232,7 +265,15 @@
             "revoke": "Revoke",
             "revoked": "Invitation revoked.",
             "confirmTitle": "Revoke invitation?",
-            "confirmBody": "The invitation sent to {{email}} will no longer work."
+            "confirmBody": "The invitation sent to {{email}} will no longer work.",
+            "details": {
+                "title": "Invitation details",
+                "invitedAt": "Invited at",
+                "acceptedAt": "Accepted at",
+                "expiresAt": "Expires at",
+                "expiredAt": "Expired at",
+                "invitedBy": "Invited by"
+            }
         },
         "detail": {
             "date": "{{date, datetime}}",
@@ -247,7 +288,14 @@
             "removedSuccess": "User removed from the workspace.",
             "confirmTitle": "Remove user?",
             "confirmBody": "{{name}} will lose access to this workspace.",
-            "paneTitle": "User details"
+            "paneTitle": "User details",
+            "groupsTab": "User groups ({{value, number}})"
+        },
+        "filters": {
+            "title": "Filters",
+            "apply": "Apply",
+            "clear": "Clear",
+            "tag": "{{filter}}: {{value}}"
         }
     },
     "userGroups": {
@@ -267,7 +315,9 @@
             "empty": "No user groups found"
         },
         "detail": {
-            "summary": "Members: {{members, number}} · Roles: {{roles, number}}"
+            "summary": "Members: {{members, number}} · Roles: {{roles, number}}",
+            "membersTab": "Members ({{value, number}})",
+            "rolesTab": "Roles ({{value, number}})"
         },
         "edit": {
             "button": "Edit",
@@ -300,7 +350,10 @@
             "search": "Search roles",
             "none": "No roles found",
             "confirmTitle": "Remove role?",
-            "confirmBody": "{{name}} will be removed from this group."
+            "confirmBody": "{{name}} will be removed from this group.",
+            "step": "Role",
+            "submitDescribed": "Assign with description",
+            "submitOptions": "Assign options"
         }
     },
     "credentials": {
@@ -342,6 +395,10 @@
         },
         "roles": {
             "confirmBody": "{{name}} will be removed from this credential."
+        },
+        "disable": {
+            "confirmTitle": "Disable credential?",
+            "confirmBody": "Websites and other clients that use the secret of {{name}} stop working until you enable it again."
         }
     },
     "roles": {
@@ -358,7 +415,7 @@
         "delete": {
             "success": "Role deleted.",
             "confirmTitle": "Delete role?",
-            "confirmBody": "{{name}} will be deleted. User groups that have it lose the access it gave them."
+            "confirmBody": "{{name}} will be deleted. User groups and credentials that have it lose the access it gave them."
         },
         "policies": {
             "assign": "Assign policy",
@@ -368,7 +425,11 @@
             "search": "Search policies",
             "none": "No policies found",
             "confirmTitle": "Remove policy?",
-            "confirmBody": "{{name}} will be removed from this role."
+            "confirmBody": "{{name}} will be removed from this role.",
+            "step": "Policy"
+        },
+        "detail": {
+            "policiesTab": "Policies ({{value, number}})"
         }
     },
     "policies": {
@@ -414,7 +475,11 @@
             "notNeeded": "This permission takes no rules.",
             "unavailable": "Rules cannot be added: this permission is not in any module of the workspace.",
             "confirmTitle": "Remove rule?",
-            "confirmBody": "This rule will be removed from the permission."
+            "confirmBody": "This rule will be removed from the permission.",
+            "wildcard": "Use * for all",
+            "setAll": "Set to all (*)",
+            "setAllField": "Set {{label}} to all (*)",
+            "create": "New rule"
         },
         "identifiers": {
             "email": {
@@ -436,6 +501,38 @@
             "permissionKey": {
                 "label": "Permission",
                 "placeholder": "Permission key"
+            },
+            "workspaceID": {
+                "label": "Workspace",
+                "placeholder": "Workspace ID"
+            },
+            "moduleID": {
+                "label": "Module",
+                "placeholder": "Module ID"
+            },
+            "spaceName": {
+                "label": "Space",
+                "placeholder": "e.g. Website"
+            },
+            "blogName": {
+                "label": "Blog",
+                "placeholder": "Title of the blog"
+            },
+            "collectionName": {
+                "label": "Collection",
+                "placeholder": "e.g. Press photos"
+            },
+            "datasetName": {
+                "label": "Dataset",
+                "placeholder": "e.g. Contact requests"
+            },
+            "name": {
+                "label": "Name",
+                "placeholder": "e.g. Website"
+            },
+            "origin": {
+                "label": "Origin",
+                "placeholder": "e.g. https://www.example.com"
             }
         },
         "assign": {
@@ -469,7 +566,12 @@
                 "az": "A–Z",
                 "za": "Z–A"
             },
-            "createdOn": "Created {{date, datetime}}"
+            "createdOn": "Created {{date, datetime}}",
+            "emptyDescription": "You join a workspace by accepting an invitation.",
+            "viewInvites": "View invitations"
+        },
+        "platform": {
+            "description": "Manage who has access to the platform and what they can do."
         }
     }
 }
