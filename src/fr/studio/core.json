@@ -175,6 +175,7 @@
             "descriptionPlaceholder": "Que contient cette collection ?"
         },
         "detail": {
+            "allowed": "Autorisés : {{types}}",
             "loading": "Chargement de la collection...",
             "noDescription": "Aucune description"
         }
@@ -549,6 +550,7 @@
             "customHint": "Un type tel que application/pdf, ou une famille entière telle que audio/",
             "invalid": "Saisissez un type tel que application/pdf ou audio/",
             "add": "Ajouter",
+            "required": "Choisissez au moins un type.",
             "fixed": "Ne peut plus être modifié après la création de la collection",
             "customPlaceholder": "application/pdf"
         },

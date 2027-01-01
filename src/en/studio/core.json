@@ -175,6 +175,7 @@
             "descriptionPlaceholder": "What is kept in this collection?"
         },
         "detail": {
+            "allowed": "Allowed: {{types}}",
             "loading": "Loading collection...",
             "noDescription": "No description"
         }
@@ -546,6 +547,7 @@
             "customHint": "A type such as application/pdf, or a whole family such as audio/",
             "invalid": "Enter a type such as application/pdf or audio/",
             "add": "Add",
+            "required": "Choose at least one type.",
             "fixed": "Cannot be changed after the collection is created",
             "customPlaceholder": "application/pdf"
         },

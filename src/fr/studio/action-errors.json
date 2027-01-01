@@ -1,7 +1,7 @@
 {
     "name-already-exists": "Ce nom est déjà utilisé.",
     "space-not-found": "L’espace est introuvable.",
-    "space-not-empty": "L’espace contient encore du contenu. Supprimez d’abord ses collections et ses jeux de données.",
+    "space-not-empty": "L’espace contient encore du contenu. Videz d’abord l’espace.",
     "limit-reached": "Cet espace de travail a atteint sa limite ({{limit}}).",
     "collection-not-found": "La collection est introuvable.",
     "item-type-not-allowed": "Cette collection n’accepte pas ce type de fichier.",

@@ -2105,6 +2105,7 @@ export interface I18nResources {
                 descriptionPlaceholder: string;
             };
             detail: {
+                allowed: string;
                 loading: string;
                 noDescription: string;
             };
@@ -2476,6 +2477,7 @@ export interface I18nResources {
                 customHint: string;
                 invalid: string;
                 add: string;
+                required: string;
                 fixed: string;
                 customPlaceholder: string;
             };

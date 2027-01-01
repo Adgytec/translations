@@ -1,7 +1,7 @@
 {
     "name-already-exists": "This name is already in use.",
     "space-not-found": "The space was not found.",
-    "space-not-empty": "The space still has content. Remove its collections and datasets first.",
+    "space-not-empty": "The space still has content. Empty the space first.",
     "limit-reached": "This workspace has reached its limit ({{limit}}).",
     "collection-not-found": "The collection was not found.",
     "item-type-not-allowed": "This collection does not accept this type of file.",
